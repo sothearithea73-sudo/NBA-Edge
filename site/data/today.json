@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-11-29T22:00:22.430694+00:00",
- "generated_local": "Mon 30 Nov, 8:00am",
+ "generated_at": "2026-11-29T23:58:50.643177+00:00",
+ "generated_local": "Mon 30 Nov, 9:58am",
  "mode": "pretip",
  "timezone": "Australia/Brisbane",
  "slate_date": "2026-11-29",
  "sources": {
   "schedule": {
    "ok": true,
-   "updated": "2026-11-29T22:00:22.430694+00:00",
+   "updated": "2026-11-29T23:58:50.643177+00:00",
    "message": "1666 games loaded"
   },
   "box_scores": {
    "ok": true,
-   "updated": "2026-11-29T22:00:22.430694+00:00",
-   "message": "286 games of player data"
+   "updated": "2026-11-29T23:58:50.643177+00:00",
+   "message": "289 games of player data"
   },
   "injuries": {
    "ok": true,
-   "updated": "2026-11-29T22:00:22.430694+00:00",
-   "message": "103 players listed"
+   "updated": "2026-11-29T23:58:50.643177+00:00",
+   "message": "98 players listed"
   },
   "odds": {
    "ok": true,
@@ -27,18 +27,16 @@
    "message": "daily odds-call limit (4) reached, using last saved odds"
   }
  },
- "warnings": [
-  "Stakes scaled to 63% to stay under the daily exposure limit."
- ],
+ "warnings": [],
  "games": [
   {
    "id": "401910054",
    "tip_utc": "2026-11-29T20:30:00+00:00",
    "tip_local": "Mon 30 Nov, 6:30am",
    "et_date": "2026-11-29",
-   "state": "in",
-   "status_text": "9:30 - 3rd",
-   "score": "68-63",
+   "state": "post",
+   "status_text": "Final",
+   "score": "124-119",
    "home": {
     "abbr": "CLE",
     "name": "Cleveland Cavaliers",
@@ -472,7 +470,7 @@
       "price": 2.6,
       "book": "SportsBet",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     },
     {
@@ -518,7 +516,7 @@
       "price": 1.85,
       "book": "Unibet",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     },
     {
@@ -564,7 +562,7 @@
       "price": 1.87,
       "book": "PointsBet (AU)",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     }
    ],
@@ -589,9 +587,9 @@
    "tip_utc": "2026-11-29T21:00:00+00:00",
    "tip_local": "Mon 30 Nov, 7:00am",
    "et_date": "2026-11-29",
-   "state": "in",
-   "status_text": "2:52 - 2nd",
-   "score": "54-36",
+   "state": "post",
+   "status_text": "Final",
+   "score": "103-95",
    "home": {
     "abbr": "MEM",
     "name": "Memphis Grizzlies",
@@ -1057,7 +1055,7 @@
       "price": 2.82,
       "book": "Betfair",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     },
     {
@@ -1103,7 +1101,7 @@
       "price": 2.0,
       "book": "PointsBet (AU)",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     },
     {
@@ -1149,7 +1147,7 @@
       "price": 1.95,
       "book": "PlayUp",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     }
    ],
@@ -1174,9 +1172,9 @@
    "tip_utc": "2026-11-29T21:00:00+00:00",
    "tip_local": "Mon 30 Nov, 7:00am",
    "et_date": "2026-11-29",
-   "state": "in",
-   "status_text": "4:17 - 2nd",
-   "score": "44-49",
+   "state": "post",
+   "status_text": "Final",
+   "score": "105-126",
    "home": {
     "abbr": "SA",
     "name": "San Antonio Spurs",
@@ -1639,7 +1637,7 @@
       "price": 1.63,
       "book": "Betfair",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     },
     {
@@ -1685,7 +1683,7 @@
       "price": 1.93,
       "book": "Unibet",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     },
     {
@@ -1731,7 +1729,7 @@
       "price": 1.91,
       "book": "PlayUp",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "Game finished"
      }
     }
    ],
@@ -1756,9 +1754,9 @@
    "tip_utc": "2026-11-29T22:00:00+00:00",
    "tip_local": "Mon 30 Nov, 8:00am",
    "et_date": "2026-11-29",
-   "state": "pre",
-   "status_text": "11/29 - 5:00 PM EST",
-   "score": null,
+   "state": "in",
+   "status_text": "7:40 - 4th",
+   "score": "85-87",
    "home": {
     "abbr": "UTAH",
     "name": "Utah Jazz",
@@ -2193,13 +2191,13 @@
       "side": "home",
       "label": "UTAH",
       "line": null,
-      "verdict": "Pass",
+      "verdict": "No pick",
       "edge": 0.0131,
       "ev": 0.0562,
       "price": 2.7,
       "book": "Betfair",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "Game has started"
      }
     },
     {
@@ -2239,13 +2237,13 @@
       "side": "home",
       "label": "UTAH +4.5",
       "line": 4.5,
-      "verdict": "Lean",
+      "verdict": "No pick",
       "edge": 0.027,
       "ev": 0.0278,
       "price": 1.96,
       "book": "SportsBet",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "Game has started"
      }
     },
     {
@@ -2285,13 +2283,13 @@
       "side": "over",
       "label": "Over 221.5",
       "line": 221.5,
-      "verdict": "Value bet",
+      "verdict": "No pick",
       "edge": 0.0562,
       "ev": 0.0745,
       "price": 1.9,
       "book": "PointsBet (AU)",
-      "stake_pct": 0.0126,
-      "reason": ""
+      "stake_pct": 0.0,
+      "reason": "Game has started"
      }
     }
    ],
@@ -2316,9 +2314,9 @@
    "tip_utc": "2026-11-29T23:00:00+00:00",
    "tip_local": "Mon 30 Nov, 9:00am",
    "et_date": "2026-11-29",
-   "state": "pre",
-   "status_text": "11/29 - 6:00 PM EST",
-   "score": null,
+   "state": "in",
+   "status_text": "3:56 - 2nd",
+   "score": "44-41",
    "home": {
     "abbr": "DET",
     "name": "Detroit Pistons",
@@ -2837,13 +2835,13 @@
       "side": "home",
       "label": "DET",
       "line": null,
-      "verdict": "Lean",
+      "verdict": "No pick",
       "edge": 0.1328,
       "ev": 0.1977,
       "price": 1.6,
       "book": "Betfair",
       "stake_pct": 0.0,
-      "reason": "another bet on this game was stronger"
+      "reason": "Game has started"
      }
     },
     {
@@ -2883,13 +2881,13 @@
       "side": "home",
       "label": "DET -4.5",
       "line": -4.5,
-      "verdict": "Lean",
+      "verdict": "No pick",
       "edge": 0.1399,
       "ev": 0.235,
       "price": 1.93,
       "book": "PlayUp",
       "stake_pct": 0.0,
-      "reason": "another bet on this game was stronger"
+      "reason": "Game has started"
      }
     },
     {
@@ -2929,13 +2927,13 @@
       "side": "over",
       "label": "Over 205.5",
       "line": 205.5,
-      "verdict": "Value bet",
+      "verdict": "No pick",
       "edge": 0.1392,
       "ev": 0.2414,
       "price": 1.95,
       "book": "PointsBet (AU)",
-      "stake_pct": 0.0126,
-      "reason": ""
+      "stake_pct": 0.0,
+      "reason": "Game has started"
      }
     }
    ],
@@ -2960,9 +2958,9 @@
    "tip_utc": "2026-11-29T23:00:00+00:00",
    "tip_local": "Mon 30 Nov, 9:00am",
    "et_date": "2026-11-29",
-   "state": "pre",
-   "status_text": "11/29 - 6:00 PM EST",
-   "score": null,
+   "state": "in",
+   "status_text": "3:02 - 2nd",
+   "score": "60-45",
    "home": {
     "abbr": "NY",
     "name": "New York Knicks",
@@ -3429,13 +3427,13 @@
       "side": "home",
       "label": "NY",
       "line": null,
-      "verdict": "Lean",
+      "verdict": "No pick",
       "edge": 0.0875,
       "ev": 0.0895,
       "price": 1.5,
       "book": "Bet Right",
       "stake_pct": 0.0,
-      "reason": "another bet on this game was stronger"
+      "reason": "Game has started"
      }
     },
     {
@@ -3475,13 +3473,13 @@
       "side": "home",
       "label": "NY -5.5",
       "line": -5.5,
-      "verdict": "Value bet",
+      "verdict": "No pick",
       "edge": 0.0816,
       "ev": 0.1342,
       "price": 1.95,
       "book": "PlayUp",
-      "stake_pct": 0.0126,
-      "reason": ""
+      "stake_pct": 0.0,
+      "reason": "Game has started"
      }
     },
     {
@@ -3521,13 +3519,13 @@
       "side": "under",
       "label": "Under 217.5",
       "line": 217.5,
-      "verdict": "Pass",
+      "verdict": "No pick",
       "edge": 0.0125,
       "ev": -0.011,
       "price": 1.95,
       "book": "PointsBet (AU)",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "Game has started"
      }
     }
    ],
@@ -3552,9 +3550,9 @@
    "tip_utc": "2026-11-29T23:00:00+00:00",
    "tip_local": "Mon 30 Nov, 9:00am",
    "et_date": "2026-11-29",
-   "state": "pre",
-   "status_text": "11/29 - 6:00 PM EST",
-   "score": null,
+   "state": "in",
+   "status_text": "3:51 - 2nd",
+   "score": "46-48",
    "home": {
     "abbr": "TOR",
     "name": "Toronto Raptors",
@@ -4002,13 +4000,13 @@
       "side": "home",
       "label": "TOR",
       "line": null,
-      "verdict": "Value bet",
+      "verdict": "No pick",
       "edge": 0.1177,
       "ev": 0.2832,
       "price": 2.36,
       "book": "Betfair",
-      "stake_pct": 0.0126,
-      "reason": ""
+      "stake_pct": 0.0,
+      "reason": "Game has started"
      }
     },
     {
@@ -4048,13 +4046,13 @@
       "side": "home",
       "label": "TOR +2.5",
       "line": 2.5,
-      "verdict": "Lean",
+      "verdict": "No pick",
       "edge": 0.1188,
       "ev": 0.2016,
       "price": 1.95,
       "book": "PlayUp",
       "stake_pct": 0.0,
-      "reason": "another bet on this game was stronger"
+      "reason": "Game has started"
      }
     },
     {
@@ -4094,13 +4092,13 @@
       "side": "over",
       "label": "Over 223.5",
       "line": 223.5,
-      "verdict": "Lean",
+      "verdict": "No pick",
       "edge": 0.0808,
       "ev": 0.1094,
       "price": 1.91,
       "book": "TABtouch",
       "stake_pct": 0.0,
-      "reason": "another bet on this game was stronger"
+      "reason": "Game has started"
      }
     }
    ],
@@ -4125,9 +4123,9 @@
    "tip_utc": "2026-11-29T23:00:00+00:00",
    "tip_local": "Mon 30 Nov, 9:00am",
    "et_date": "2026-11-29",
-   "state": "pre",
-   "status_text": "11/29 - 6:00 PM EST",
-   "score": null,
+   "state": "in",
+   "status_text": "6:52 - 2nd",
+   "score": "34-37",
    "home": {
     "abbr": "POR",
     "name": "Portland Trail Blazers",
@@ -4181,19 +4179,19 @@
       "note": ""
      },
      {
-      "name": "Robert Williams III",
-      "status": "questionable",
-      "detail": "Williams (illness) is questionable for Sunday's game against the Pelicans.",
-      "impact": 0.15,
-      "exp_min": 16.2,
-      "note": ""
-     },
-     {
       "name": "Yang Hansen",
       "status": "out",
       "detail": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
       "impact": 0.17,
       "exp_min": 8.4,
+      "note": ""
+     },
+     {
+      "name": "Robert Williams III",
+      "status": "out",
+      "detail": "Williams (illness) is out for Sunday's game against the Pelicans.",
+      "impact": 0.36,
+      "exp_min": 16.2,
       "note": ""
      }
     ],
@@ -4297,8 +4295,8 @@
       "onoff": -4.03,
       "impact": -0.42,
       "played_share": 0.87,
-      "status": "questionable",
-      "detail": "Williams (illness) is questionable for Sunday's game against the Pelicans."
+      "status": "out",
+      "detail": "Williams (illness) is out for Sunday's game against the Pelicans."
      },
      {
       "name": "Chris Youngblood",
@@ -4351,7 +4349,7 @@
       "detail": ""
      }
     ],
-    "injury_adj": -3.46
+    "injury_adj": -3.25
    },
    "away": {
     "abbr": "NO",
@@ -4375,9 +4373,9 @@
     "injuries": [
      {
       "name": "Zion Williamson",
-      "status": "questionable",
-      "detail": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management.",
-      "impact": -2.06,
+      "status": "out",
+      "detail": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
+      "impact": -4.88,
       "exp_min": 33,
       "note": ""
      },
@@ -4412,10 +4410,6 @@
       "note": ""
      },
      {
-      "name": "Zion Williamson",
-      "note": "questionable"
-     },
-     {
       "name": "Trey Murphy III",
       "note": ""
      },
@@ -4426,6 +4420,10 @@
      {
       "name": "Jeremiah Fears",
       "note": ""
+     },
+     {
+      "name": "Saddiq Bey",
+      "note": "in for Zion Williamson"
      }
     ],
     "roster": [
@@ -4436,8 +4434,8 @@
       "onoff": 16.5,
       "impact": 5.63,
       "played_share": 0.87,
-      "status": "questionable",
-      "detail": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management."
+      "status": "out",
+      "detail": "Williamson (thigh) is out for Sunday's game against the Trail Blazers."
      },
      {
       "name": "Trey Murphy III",
@@ -4560,7 +4558,7 @@
       "detail": "Mathurin (foot) has been ruled out for Sunday's game against Portland."
      }
     ],
-    "injury_adj": -1.14
+    "injury_adj": -3.96
    },
    "projection": {
     "base_margin": 13.71,
@@ -4574,26 +4572,26 @@
      },
      {
       "label": "POR injuries / lineup",
-      "pts": -3.46,
+      "pts": -3.25,
       "favours": "NO",
-      "size": 3.46
+      "size": 3.25
      },
      {
       "label": "NO injuries / lineup",
-      "pts": 1.14,
+      "pts": 3.96,
       "favours": "POR",
-      "size": 1.14
+      "size": 3.96
      }
     ],
-    "margin": 11.79,
-    "total": 232.1,
-    "home_pts": 122.0,
-    "away_pts": 110.2,
-    "margin_lo": -4.2,
-    "margin_hi": 27.8,
-    "total_lo": 209.0,
-    "total_hi": 255.2,
-    "home_win_p": 0.8273,
+    "margin": 14.81,
+    "total": 231.6,
+    "home_pts": 123.2,
+    "away_pts": 108.4,
+    "margin_lo": -1.2,
+    "margin_hi": 30.8,
+    "total_lo": 208.5,
+    "total_hi": 254.7,
+    "home_win_p": 0.882,
     "interval": 0.8
    },
    "markets": [
@@ -4605,27 +4603,27 @@
        "side": "home",
        "label": "POR",
        "line": null,
-       "model_p": 0.8272,
+       "model_p": 0.882,
        "market_p": 0.7867,
-       "blend_p": 0.811,
-       "edge": 0.0243,
+       "blend_p": 0.8439,
+       "edge": 0.0571,
        "best_price": 1.24,
        "best_book": "PointsBet (AU)",
-       "ev": 0.0057,
-       "kelly": 0.0236,
+       "ev": 0.0464,
+       "kelly": 0.1933,
        "n_books": 13
       },
       {
        "side": "away",
        "label": "NO",
        "line": null,
-       "model_p": 0.1728,
+       "model_p": 0.118,
        "market_p": 0.2133,
-       "blend_p": 0.189,
-       "edge": -0.0243,
+       "blend_p": 0.1561,
+       "edge": -0.0571,
        "best_price": 5.0,
        "best_book": "SportsBet",
-       "ev": -0.0551,
+       "ev": -0.2193,
        "kelly": 0.0,
        "n_books": 13
       }
@@ -4634,13 +4632,13 @@
       "side": "home",
       "label": "POR",
       "line": null,
-      "verdict": "Lean",
-      "edge": 0.0243,
-      "ev": 0.0057,
+      "verdict": "No pick",
+      "edge": 0.0571,
+      "ev": 0.0464,
       "price": 1.24,
       "book": "PointsBet (AU)",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "Game has started"
      }
     },
     {
@@ -4651,27 +4649,27 @@
        "side": "home",
        "label": "POR -10.5",
        "line": -10.5,
-       "model_p": 0.5411,
+       "model_p": 0.6349,
        "market_p": 0.4987,
-       "blend_p": 0.5241,
-       "edge": 0.0255,
+       "blend_p": 0.5804,
+       "edge": 0.0817,
        "best_price": 1.94,
        "best_book": "PlayUp",
-       "ev": 0.0168,
-       "kelly": 0.0179,
+       "ev": 0.126,
+       "kelly": 0.134,
        "n_books": 5
       },
       {
        "side": "away",
        "label": "NO +10.5",
        "line": 10.5,
-       "model_p": 0.4589,
+       "model_p": 0.3651,
        "market_p": 0.5013,
-       "blend_p": 0.4759,
-       "edge": -0.0255,
+       "blend_p": 0.4196,
+       "edge": -0.0817,
        "best_price": 1.9,
        "best_book": "PointsBet (AU)",
-       "ev": -0.0958,
+       "ev": -0.2028,
        "kelly": 0.0,
        "n_books": 5
       }
@@ -4680,13 +4678,13 @@
       "side": "home",
       "label": "POR -10.5",
       "line": -10.5,
-      "verdict": "Lean",
-      "edge": 0.0255,
-      "ev": 0.0168,
+      "verdict": "No pick",
+      "edge": 0.0817,
+      "ev": 0.126,
       "price": 1.94,
       "book": "PlayUp",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "Game has started"
      }
     },
     {
@@ -4697,27 +4695,27 @@
        "side": "over",
        "label": "Over 228.5",
        "line": 228.5,
-       "model_p": 0.5793,
+       "model_p": 0.5684,
        "market_p": 0.5007,
-       "blend_p": 0.5478,
-       "edge": 0.0472,
+       "blend_p": 0.5413,
+       "edge": 0.0406,
        "best_price": 1.9,
        "best_book": "PlayUp",
-       "ev": 0.0409,
-       "kelly": 0.0454,
+       "ev": 0.0284,
+       "kelly": 0.0316,
        "n_books": 4
       },
       {
        "side": "under",
        "label": "Under 228.5",
        "line": 228.5,
-       "model_p": 0.4207,
+       "model_p": 0.4316,
        "market_p": 0.4993,
-       "blend_p": 0.4522,
-       "edge": -0.0472,
+       "blend_p": 0.4587,
+       "edge": -0.0406,
        "best_price": 1.92,
        "best_book": "PlayUp",
-       "ev": -0.1318,
+       "ev": -0.1193,
        "kelly": 0.0,
        "n_books": 4
       }
@@ -4726,19 +4724,17 @@
       "side": "over",
       "label": "Over 228.5",
       "line": 228.5,
-      "verdict": "Value bet",
-      "edge": 0.0472,
-      "ev": 0.0409,
+      "verdict": "No pick",
+      "edge": 0.0406,
+      "ev": 0.0284,
       "price": 1.9,
       "book": "PlayUp",
-      "stake_pct": 0.0072,
-      "reason": ""
+      "stake_pct": 0.0,
+      "reason": "Game has started"
      }
     }
    ],
-   "warnings": [
-    "Zion Williamson (NO) is questionable: worth ~2.1 pts. Re-check before tip-off."
-   ],
+   "warnings": [],
    "movement": {
     "open": {
      "home_p": 0.7792,
@@ -5355,7 +5351,7 @@
       "ev": 0.1225,
       "price": 1.9,
       "book": "SportsBet",
-      "stake_pct": 0.0126,
+      "stake_pct": 0.02,
       "reason": ""
      }
     }
@@ -5991,7 +5987,7 @@
       "ev": 0.0547,
       "price": 1.9,
       "book": "TAB",
-      "stake_pct": 0.0096,
+      "stake_pct": 0.0152,
       "reason": ""
      }
     }

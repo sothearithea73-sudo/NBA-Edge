@@ -4953,9 +4953,11 @@
    "close_fair_p": 0.513,
    "close_price": 1.91,
    "close_at": "2026-11-29T20:38:15.616432+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.86,
+   "clv": 0.0055,
+   "final": "MIA 124 - CLE 119",
+   "flat_profit": -1.0
   },
   "401910051:h2h:home": {
    "id": "401910051:h2h:home",
@@ -4980,9 +4982,11 @@
    "close_fair_p": 0.3614,
    "close_price": 2.82,
    "close_at": "2026-11-29T21:01:37.402787+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.86,
+   "clv": 0.0264,
+   "final": "LAL 103 - MEM 95",
+   "flat_profit": -1.0
   },
   "401910052:h2h:home": {
    "id": "401910052:h2h:home",
@@ -5007,9 +5011,11 @@
    "close_fair_p": 0.6079,
    "close_price": 1.63,
    "close_at": "2026-11-29T21:01:37.402787+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.525,
+   "clv": -0.0213,
+   "final": "BOS 105 - SA 126",
+   "flat_profit": 0.61
   },
   "401910053:totals:over": {
    "id": "401910053:totals:over",
@@ -5168,7 +5174,7 @@
    "close_line": 215.5,
    "close_fair_p": 0.5,
    "close_price": 1.9,
-   "close_at": "2026-11-29T22:00:22.430694+00:00",
+   "close_at": "2026-11-29T23:58:50.643177+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -5195,7 +5201,7 @@
    "close_line": 219.5,
    "close_fair_p": 0.5026,
    "close_price": 1.9,
-   "close_at": "2026-11-29T22:00:22.430694+00:00",
+   "close_at": "2026-11-29T23:58:50.643177+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -5223,9 +5229,11 @@
    "close_fair_p": 0.5105,
    "close_price": 1.93,
    "close_at": "2026-11-29T21:01:37.402787+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.818,
+   "clv": -0.0147,
+   "final": "BOS 105 - SA 126",
+   "flat_profit": 0.93
   },
   "401910056:spreads:home": {
    "id": "401910056:spreads:home",
