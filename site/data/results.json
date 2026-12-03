@@ -1,59 +1,113 @@
 {
  "overall": {
-  "bets": 201,
-  "pending": 11,
-  "wins": 91,
-  "losses": 110,
+  "bets": 212,
+  "pending": 2,
+  "wins": 97,
+  "losses": 115,
   "pushes": 0,
-  "staked_units": 233.36,
-  "profit_units": -15.0,
-  "roi": -0.0643,
-  "flat_roi": -0.0328,
-  "avg_clv": -0.0133,
-  "beat_close_pct": 0.328
+  "staked_units": 243.47,
+  "profit_units": -12.39,
+  "roi": -0.0509,
+  "flat_roi": -0.0228,
+  "avg_clv": -0.0129,
+  "beat_close_pct": 0.325
  },
  "by_market": {
-  "totals": {
-   "bets": 61,
-   "pending": 6,
-   "wins": 31,
-   "losses": 30,
-   "pushes": 0,
-   "staked_units": 65.23,
-   "profit_units": -2.9,
-   "roi": -0.0444,
-   "flat_roi": -0.0231,
-   "avg_clv": -0.0448,
-   "beat_close_pct": 0.131
-  },
   "h2h": {
-   "bets": 95,
-   "pending": 4,
-   "wins": 37,
-   "losses": 58,
+   "bets": 99,
+   "pending": 1,
+   "wins": 40,
+   "losses": 59,
    "pushes": 0,
-   "staked_units": 120.01,
-   "profit_units": -11.06,
-   "roi": -0.0921,
-   "flat_roi": -0.0456,
-   "avg_clv": 0.0179,
-   "beat_close_pct": 0.547
+   "staked_units": 124.82,
+   "profit_units": -7.6,
+   "roi": -0.0609,
+   "flat_roi": -0.014,
+   "avg_clv": 0.0173,
+   "beat_close_pct": 0.545
+  },
+  "totals": {
+   "bets": 67,
+   "pending": 1,
+   "wins": 34,
+   "losses": 33,
+   "pushes": 0,
+   "staked_units": 69.63,
+   "profit_units": -2.85,
+   "roi": -0.0409,
+   "flat_roi": -0.0239,
+   "avg_clv": -0.0416,
+   "beat_close_pct": 0.134
   },
   "spreads": {
-   "bets": 45,
-   "pending": 1,
+   "bets": 46,
+   "pending": 0,
    "wins": 23,
-   "losses": 22,
+   "losses": 23,
    "pushes": 0,
-   "staked_units": 48.12,
-   "profit_units": -1.04,
-   "roi": -0.0217,
-   "flat_roi": -0.0189,
-   "avg_clv": -0.0364,
-   "beat_close_pct": 0.133
+   "staked_units": 49.02,
+   "profit_units": -1.94,
+   "roi": -0.0396,
+   "flat_roi": -0.0402,
+   "avg_clv": -0.0361,
+   "beat_close_pct": 0.13
   }
  },
  "picks": [
+  {
+   "id": "401910087:h2h:home",
+   "game_id": "401910087",
+   "date": "2026-12-03",
+   "tip": "2026-12-04T01:00:00+00:00",
+   "matchup": "CLE @ CHI",
+   "market": "h2h",
+   "side": "home",
+   "label": "CHI",
+   "line": null,
+   "price": 2.58,
+   "book": "Betfair",
+   "model_p": 0.5462,
+   "blend_p": 0.4839,
+   "fair_p": 0.3905,
+   "edge": 0.0934,
+   "ev": 0.2485,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-03T21:43:02.598391+00:00",
+   "close_line": null,
+   "close_fair_p": 0.3905,
+   "close_price": 2.58,
+   "close_at": "2026-12-03T21:43:02.598391+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401910086:totals:over",
+   "game_id": "401910086",
+   "date": "2026-12-03",
+   "tip": "2026-12-04T00:30:00+00:00",
+   "matchup": "WSH @ MIA",
+   "market": "totals",
+   "side": "over",
+   "label": "Over 231.5",
+   "line": 231.5,
+   "price": 1.95,
+   "book": "SportsBet",
+   "model_p": 0.641,
+   "blend_p": 0.5799,
+   "fair_p": 0.4882,
+   "edge": 0.0917,
+   "ev": 0.1307,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-03T21:43:02.598391+00:00",
+   "close_line": 231.5,
+   "close_fair_p": 0.4882,
+   "close_price": 1.95,
+   "close_at": "2026-12-03T21:43:02.598391+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
   {
    "id": "401910084:totals:over",
    "game_id": "401910084",
@@ -77,9 +131,11 @@
    "close_fair_p": 0.5113,
    "close_price": 1.87,
    "close_at": "2026-12-03T02:38:36.936434+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.826,
+   "clv": 0.1679,
+   "final": "MIN 124 - LAC 122",
+   "flat_profit": 0.95
   },
   {
    "id": "401910084:h2h:away",
@@ -104,9 +160,11 @@
    "close_fair_p": 0.5949,
    "close_price": 1.67,
    "close_at": "2026-12-03T02:38:36.936434+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 1.34,
+   "clv": -0.0065,
+   "final": "MIN 124 - LAC 122",
+   "flat_profit": 0.67
   },
   {
    "id": "401910083:totals:over",
@@ -131,9 +189,11 @@
    "close_fair_p": 0.5026,
    "close_price": 1.9,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.89,
+   "clv": -0.0451,
+   "final": "SAC 101 - PHX 116",
+   "flat_profit": -1.0
   },
   {
    "id": "401910079:h2h:home",
@@ -158,9 +218,11 @@
    "close_fair_p": 0.5053,
    "close_price": 2.0,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.9,
+   "clv": 0.0005,
+   "final": "ORL 104 - DAL 96",
+   "flat_profit": -1.0
   },
   {
    "id": "401910080:h2h:home",
@@ -185,9 +247,11 @@
    "close_fair_p": 0.2842,
    "close_price": 3.75,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 2.34,
+   "clv": 0.0231,
+   "final": "NY 103 - MIL 114",
+   "flat_profit": 2.6
   },
   {
    "id": "401910081:spreads:away",
@@ -212,9 +276,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.95,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.9,
+   "clv": -0.02,
+   "final": "LAL 129 - NO 123",
+   "flat_profit": -1.0
   },
   {
    "id": "401910082:totals:over",
@@ -239,9 +305,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.92,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.503,
+   "clv": -0.025,
+   "final": "BKN 119 - OKC 111",
+   "flat_profit": 0.95
   },
   {
    "id": "401910088:totals:over",
@@ -266,9 +334,11 @@
    "close_fair_p": 0.4974,
    "close_price": 1.95,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.819,
+   "clv": -0.05,
+   "final": "TOR 109 - SA 120",
+   "flat_profit": 0.91
   },
   {
    "id": "401910078:totals:over",
@@ -293,9 +363,11 @@
    "close_fair_p": 0.5026,
    "close_price": 1.9,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.31,
+   "clv": -0.0601,
+   "final": "CHA 99 - BOS 105",
+   "flat_profit": -1.0
   },
   {
    "id": "401910076:totals:over",
@@ -320,9 +392,11 @@
    "close_fair_p": 0.4987,
    "close_price": 1.92,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.9,
+   "clv": -0.0425,
+   "final": "MEM 89 - DET 97",
+   "flat_profit": -1.0
   },
   {
    "id": "401910077:h2h:home",
@@ -376,9 +450,11 @@
    "close_fair_p": 0.5914,
    "close_price": 1.67,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.677,
+   "clv": -0.0124,
+   "final": "MEM 89 - DET 97",
+   "flat_profit": 0.67
   },
   {
    "id": "401910074:h2h:away",
@@ -6181,6 +6257,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-03T02:38:36.936434+00:00",
+ "generated_at": "2026-12-03T21:43:02.598391+00:00",
  "backtest": null
 }
