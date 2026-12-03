@@ -1,16 +1,16 @@
 {
  "overall": {
-  "bets": 200,
+  "bets": 201,
   "pending": 11,
-  "wins": 90,
+  "wins": 91,
   "losses": 110,
   "pushes": 0,
-  "staked_units": 232.46,
-  "profit_units": -17.29,
-  "roi": -0.0744,
-  "flat_roi": -0.0457,
-  "avg_clv": -0.0135,
-  "beat_close_pct": 0.325
+  "staked_units": 233.36,
+  "profit_units": -15.0,
+  "roi": -0.0643,
+  "flat_roi": -0.0328,
+  "avg_clv": -0.0133,
+  "beat_close_pct": 0.328
  },
  "by_market": {
   "totals": {
@@ -27,17 +27,17 @@
    "beat_close_pct": 0.131
   },
   "h2h": {
-   "bets": 94,
+   "bets": 95,
    "pending": 4,
-   "wins": 36,
+   "wins": 37,
    "losses": 58,
    "pushes": 0,
-   "staked_units": 119.11,
-   "profit_units": -13.35,
-   "roi": -0.1121,
-   "flat_roi": -0.0732,
-   "avg_clv": 0.0178,
-   "beat_close_pct": 0.543
+   "staked_units": 120.01,
+   "profit_units": -11.06,
+   "roi": -0.0921,
+   "flat_roi": -0.0456,
+   "avg_clv": 0.0179,
+   "beat_close_pct": 0.547
   },
   "spreads": {
    "bets": 45,
@@ -73,10 +73,37 @@
    "ev": 0.0733,
    "stake_pct": 0.0087,
    "flagged_at": "2026-12-02T21:47:32.941305+00:00",
-   "close_line": 216.5,
-   "close_fair_p": 0.4974,
-   "close_price": 1.95,
-   "close_at": "2026-12-02T23:39:22.366486+00:00",
+   "close_line": 220.5,
+   "close_fair_p": 0.5113,
+   "close_price": 1.87,
+   "close_at": "2026-12-03T02:38:36.936434+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401910084:h2h:away",
+   "game_id": "401910084",
+   "date": "2026-12-02",
+   "tip": "2026-12-03T03:30:00+00:00",
+   "matchup": "MIN @ LAC",
+   "market": "h2h",
+   "side": "away",
+   "label": "MIN",
+   "line": null,
+   "price": 1.67,
+   "book": "Betfair",
+   "model_p": 0.6892,
+   "blend_p": 0.6515,
+   "fair_p": 0.5949,
+   "edge": 0.0566,
+   "ev": 0.088,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-03T02:38:36.936434+00:00",
+   "close_line": null,
+   "close_fair_p": 0.5949,
+   "close_price": 1.67,
+   "close_at": "2026-12-03T02:38:36.936434+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -320,9 +347,11 @@
    "close_fair_p": 0.2903,
    "close_price": 3.6,
    "close_at": "2026-12-02T23:39:22.366486+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 2.295,
+   "clv": 0.0306,
+   "final": "DEN 103 - PHI 119",
+   "flat_profit": 2.55
   },
   {
    "id": "401910076:h2h:home",
@@ -6152,6 +6181,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-02T23:39:22.366486+00:00",
+ "generated_at": "2026-12-03T02:38:36.936434+00:00",
  "backtest": null
 }
