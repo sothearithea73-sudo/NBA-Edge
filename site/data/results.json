@@ -1,43 +1,43 @@
 {
  "overall": {
-  "bets": 215,
+  "bets": 217,
   "pending": 2,
-  "wins": 98,
-  "losses": 117,
+  "wins": 99,
+  "losses": 118,
   "pushes": 0,
-  "staked_units": 247.83,
-  "profit_units": -12.85,
-  "roi": -0.0519,
-  "flat_roi": -0.0274,
-  "avg_clv": -0.013,
-  "beat_close_pct": 0.326
+  "staked_units": 251.17,
+  "profit_units": -12.74,
+  "roi": -0.0507,
+  "flat_roi": -0.0271,
+  "avg_clv": -0.0131,
+  "beat_close_pct": 0.323
  },
  "by_market": {
-  "spreads": {
-   "bets": 46,
-   "pending": 1,
-   "wins": 23,
-   "losses": 23,
-   "pushes": 0,
-   "staked_units": 49.02,
-   "profit_units": -1.94,
-   "roi": -0.0396,
-   "flat_roi": -0.0402,
-   "avg_clv": -0.0361,
-   "beat_close_pct": 0.13
-  },
   "h2h": {
-   "bets": 100,
-   "pending": 1,
-   "wins": 40,
+   "bets": 101,
+   "pending": 2,
+   "wins": 41,
    "losses": 60,
    "pushes": 0,
-   "staked_units": 126.82,
-   "profit_units": -9.6,
-   "roi": -0.0757,
-   "flat_roi": -0.0239,
-   "avg_clv": 0.0172,
-   "beat_close_pct": 0.55
+   "staked_units": 128.53,
+   "profit_units": -7.85,
+   "roi": -0.0611,
+   "flat_roi": -0.0136,
+   "avg_clv": 0.0169,
+   "beat_close_pct": 0.545
+  },
+  "spreads": {
+   "bets": 47,
+   "pending": 0,
+   "wins": 23,
+   "losses": 24,
+   "pushes": 0,
+   "staked_units": 50.65,
+   "profit_units": -3.57,
+   "roi": -0.0705,
+   "flat_roi": -0.0606,
+   "avg_clv": -0.0359,
+   "beat_close_pct": 0.128
   },
   "totals": {
    "bets": 69,
@@ -54,6 +54,60 @@
   }
  },
  "picks": [
+  {
+   "id": "401909453:h2h:away",
+   "game_id": "401909453",
+   "date": "2026-12-05",
+   "tip": "2026-12-06T03:00:00+00:00",
+   "matchup": "MEM @ POR",
+   "market": "h2h",
+   "side": "away",
+   "label": "MEM",
+   "line": null,
+   "price": 2.72,
+   "book": "Betfair",
+   "model_p": 0.4754,
+   "blend_p": 0.4334,
+   "fair_p": 0.3705,
+   "edge": 0.063,
+   "ev": 0.179,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-05T20:39:14.488896+00:00",
+   "close_line": null,
+   "close_fair_p": 0.3705,
+   "close_price": 2.72,
+   "close_at": "2026-12-05T20:39:14.488896+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401909452:h2h:home",
+   "game_id": "401909452",
+   "date": "2026-12-05",
+   "tip": "2026-12-06T00:30:00+00:00",
+   "matchup": "BOS @ DET",
+   "market": "h2h",
+   "side": "home",
+   "label": "DET",
+   "line": null,
+   "price": 3.0,
+   "book": "TABtouch",
+   "model_p": 0.6041,
+   "blend_p": 0.5019,
+   "fair_p": 0.3486,
+   "edge": 0.1533,
+   "ev": 0.5057,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-05T20:39:14.488896+00:00",
+   "close_line": null,
+   "close_fair_p": 0.3486,
+   "close_price": 3.0,
+   "close_at": "2026-12-05T20:39:14.488896+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
   {
    "id": "401909451:spreads:away",
    "game_id": "401909451",
@@ -77,9 +131,11 @@
    "close_fair_p": 0.5066,
    "close_price": 1.92,
    "close_at": "2026-12-05T01:40:52.086526+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.63,
+   "clv": -0.0273,
+   "final": "SA 129 - DAL 122",
+   "flat_profit": -1.0
   },
   {
    "id": "401909450:h2h:home",
@@ -104,9 +160,11 @@
    "close_fair_p": 0.4861,
    "close_price": 2.04,
    "close_at": "2026-12-04T23:07:53.298615+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 1.744,
+   "clv": -0.0181,
+   "final": "PHI 98 - ATL 107",
+   "flat_profit": 1.02
   },
   {
    "id": "401910089:totals:under",
@@ -6344,6 +6402,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-05T01:40:52.086526+00:00",
+ "generated_at": "2026-12-05T20:39:14.488896+00:00",
  "backtest": null
 }
