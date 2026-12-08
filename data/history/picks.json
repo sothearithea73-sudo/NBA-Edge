@@ -6374,9 +6374,11 @@
    "close_fair_p": 0.5105,
    "close_price": 1.87,
    "close_at": "2026-12-06T20:38:00.306796+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 1.209,
+   "clv": -0.0454,
+   "final": "PHX 110 - HOU 121",
+   "flat_profit": 0.87
   },
   "401937097:h2h:away": {
    "id": "401937097:h2h:away",
@@ -6401,9 +6403,11 @@
    "close_fair_p": 0.4286,
    "close_price": 2.32,
    "close_at": "2026-12-06T20:38:00.306796+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.39,
+   "clv": -0.0056,
+   "final": "MIL 109 - UTAH 136",
+   "flat_profit": -1.0
   },
   "401937098:h2h:home": {
    "id": "401937098:h2h:home",
@@ -6428,9 +6432,11 @@
    "close_fair_p": 0.5197,
    "close_price": 1.88,
    "close_at": "2026-12-06T22:49:14.445957+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.39,
+   "clv": 0.0342,
+   "final": "ORL 118 - CLE 105",
+   "flat_profit": -1.0
   },
   "401937099:totals:over": {
    "id": "401937099:totals:over",
@@ -6455,9 +6461,11 @@
    "close_fair_p": 0.5013,
    "close_price": 1.9,
    "close_at": "2026-12-06T22:49:14.445957+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.864,
+   "clv": -0.0475,
+   "final": "WSH 115 - NY 112",
+   "flat_profit": 0.9
   },
   "401937100:totals:over": {
    "id": "401937100:totals:over",
@@ -6482,9 +6490,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.94,
    "close_at": "2026-12-06T22:49:14.445957+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.39,
+   "clv": -0.035,
+   "final": "LAC 104 - MIN 105",
+   "flat_profit": -1.0
   },
   "401937101:spreads:away": {
    "id": "401937101:spreads:away",
@@ -6509,9 +6519,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.91,
    "close_at": "2026-12-06T22:49:14.445957+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.783,
+   "clv": -0.045,
+   "final": "LAL 117 - OKC 113",
+   "flat_profit": 0.91
   },
   "401937102:spreads:away": {
    "id": "401937102:spreads:away",
@@ -6536,9 +6548,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.91,
    "close_at": "2026-12-06T22:49:14.445957+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.552,
+   "clv": -0.04,
+   "final": "SAC 102 - DEN 115",
+   "flat_profit": 0.92
   },
   "401937098:totals:over": {
    "id": "401937098:totals:over",
@@ -6563,9 +6577,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.91,
    "close_at": "2026-12-06T22:49:14.445957+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 1.82,
+   "clv": -0.045,
+   "final": "ORL 118 - CLE 105",
+   "flat_profit": 0.91
   },
   "401937101:h2h:away": {
    "id": "401937101:h2h:away",
@@ -6590,6 +6606,62 @@
    "close_fair_p": 0.4762,
    "close_price": 2.08,
    "close_at": "2026-12-06T22:49:14.445957+00:00",
+   "result": "win",
+   "profit_units": 1.361,
+   "clv": -0.0095,
+   "final": "LAL 117 - OKC 113",
+   "flat_profit": 1.08
+  },
+  "401937079:h2h:home": {
+   "id": "401937079:h2h:home",
+   "game_id": "401937079",
+   "date": "2026-12-08",
+   "tip": "2026-12-09T00:00:00+00:00",
+   "matchup": "BOS @ ATL",
+   "market": "h2h",
+   "side": "home",
+   "label": "ATL",
+   "line": null,
+   "price": 2.82,
+   "book": "Betfair",
+   "model_p": 0.4154,
+   "blend_p": 0.392,
+   "fair_p": 0.3568,
+   "edge": 0.0352,
+   "ev": 0.1054,
+   "stake_pct": 0.0145,
+   "flagged_at": "2026-12-08T06:36:50.166057+00:00",
+   "close_line": null,
+   "close_fair_p": 0.3568,
+   "close_price": 2.82,
+   "close_at": "2026-12-08T06:36:50.166057+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  "401937080:totals:over": {
+   "id": "401937080:totals:over",
+   "game_id": "401937080",
+   "date": "2026-12-08",
+   "tip": "2026-12-09T02:30:00+00:00",
+   "matchup": "SA @ MEM",
+   "market": "totals",
+   "side": "over",
+   "label": "Over 219.5",
+   "line": 219.5,
+   "price": 1.9,
+   "book": "PlayUp",
+   "model_p": 0.6264,
+   "blend_p": 0.5758,
+   "fair_p": 0.5,
+   "edge": 0.0758,
+   "ev": 0.094,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-08T06:36:50.166057+00:00",
+   "close_line": 219.5,
+   "close_fair_p": 0.5,
+   "close_price": 1.9,
+   "close_at": "2026-12-08T06:36:50.166057+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
