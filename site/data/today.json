@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-08T06:36:50.166057+00:00",
- "generated_local": "Tue 8 Dec, 4:36pm",
- "mode": "morning",
+ "generated_at": "2026-12-09T01:19:32.257346+00:00",
+ "generated_local": "Wed 9 Dec, 11:19am",
+ "mode": "pretip",
  "timezone": "Australia/Brisbane",
  "slate_date": "2026-12-08",
  "sources": {
   "schedule": {
    "ok": true,
-   "updated": "2026-12-08T06:36:50.166057+00:00",
-   "message": "1736 games loaded"
+   "updated": "2026-12-09T01:19:32.257346+00:00",
+   "message": "1740 games loaded"
   },
   "box_scores": {
    "ok": true,
-   "updated": "2026-12-08T06:36:50.166057+00:00",
+   "updated": "2026-12-09T01:19:32.257346+00:00",
    "message": "340 games of player data"
   },
   "injuries": {
    "ok": true,
-   "updated": "2026-12-08T06:36:50.166057+00:00",
-   "message": "93 players listed"
+   "updated": "2026-12-09T01:19:32.257346+00:00",
+   "message": "96 players listed"
   },
   "odds": {
    "ok": true,
-   "updated": "2026-12-08T06:36:50.166057+00:00",
-   "remaining": "440",
+   "updated": "2026-12-09T01:19:32.257346+00:00",
+   "remaining": "437",
    "message": "2 events"
   }
  },
@@ -34,9 +34,9 @@
    "tip_utc": "2026-12-09T00:00:00+00:00",
    "tip_local": "Wed 9 Dec, 10:00am",
    "et_date": "2026-12-08",
-   "state": "pre",
-   "status_text": "12/8 - 7:00 PM EST",
-   "score": null,
+   "state": "in",
+   "status_text": "Halftime",
+   "score": "62-45",
    "home": {
     "abbr": "ATL",
     "name": "Atlanta Hawks",
@@ -458,41 +458,41 @@
        "label": "ATL",
        "line": null,
        "model_p": 0.4154,
-       "market_p": 0.3568,
-       "blend_p": 0.392,
-       "edge": 0.0352,
-       "best_price": 2.82,
-       "best_book": "Betfair",
-       "ev": 0.1054,
-       "kelly": 0.0579,
-       "n_books": 12
+       "market_p": 0.1005,
+       "blend_p": 0.2895,
+       "edge": 0.1889,
+       "best_price": 11.0,
+       "best_book": "PointsBet (AU)",
+       "ev": 2.1841,
+       "kelly": 0.2184,
+       "n_books": 6
       },
       {
        "side": "away",
        "label": "BOS",
        "line": null,
        "model_p": 0.5846,
-       "market_p": 0.6432,
-       "blend_p": 0.608,
-       "edge": -0.0352,
-       "best_price": 1.53,
+       "market_p": 0.8995,
+       "blend_p": 0.7105,
+       "edge": -0.1889,
+       "best_price": 1.09,
        "best_book": "Betfair",
-       "ev": -0.0697,
+       "ev": -0.2255,
        "kelly": 0.0,
-       "n_books": 12
+       "n_books": 6
       }
      ],
      "pick": {
       "side": "home",
       "label": "ATL",
       "line": null,
-      "verdict": "Value bet",
-      "edge": 0.0352,
-      "ev": 0.1054,
-      "price": 2.82,
-      "book": "Betfair",
-      "stake_pct": 0.0145,
-      "reason": ""
+      "verdict": "No pick",
+      "edge": 0.1889,
+      "ev": 2.1841,
+      "price": 11.0,
+      "book": "PointsBet (AU)",
+      "stake_pct": 0.0,
+      "reason": "Game has started"
      }
     },
     {
@@ -501,44 +501,44 @@
      "sides": [
       {
        "side": "home",
-       "label": "ATL +5.5",
-       "line": 5.5,
-       "model_p": 0.5896,
-       "market_p": 0.5013,
-       "blend_p": 0.5543,
-       "edge": 0.0529,
-       "best_price": 1.9,
+       "label": "ATL +13.5",
+       "line": 13.5,
+       "model_p": 0.8069,
+       "market_p": 0.4953,
+       "blend_p": 0.6822,
+       "edge": 0.1869,
+       "best_price": 1.88,
        "best_book": "Unibet",
-       "ev": 0.0531,
-       "kelly": 0.059,
-       "n_books": 5
+       "ev": 0.2826,
+       "kelly": 0.3211,
+       "n_books": 2
       },
       {
        "side": "away",
-       "label": "BOS -5.5",
-       "line": -5.5,
-       "model_p": 0.4104,
-       "market_p": 0.4987,
-       "blend_p": 0.4457,
-       "edge": -0.0529,
-       "best_price": 1.94,
-       "best_book": "PlayUp",
-       "ev": -0.1353,
+       "label": "BOS -13.5",
+       "line": -13.5,
+       "model_p": 0.1931,
+       "market_p": 0.5047,
+       "blend_p": 0.3178,
+       "edge": -0.1869,
+       "best_price": 1.85,
+       "best_book": "Unibet",
+       "ev": -0.4121,
        "kelly": 0.0,
-       "n_books": 5
+       "n_books": 2
       }
      ],
      "pick": {
       "side": "home",
-      "label": "ATL +5.5",
-      "line": 5.5,
-      "verdict": "Lean",
-      "edge": 0.0529,
-      "ev": 0.0531,
-      "price": 1.9,
+      "label": "ATL +13.5",
+      "line": 13.5,
+      "verdict": "No pick",
+      "edge": 0.1869,
+      "ev": 0.2826,
+      "price": 1.88,
       "book": "Unibet",
       "stake_pct": 0.0,
-      "reason": "another bet on this game was stronger"
+      "reason": "Game has started"
      }
     },
     {
@@ -547,44 +547,44 @@
      "sides": [
       {
        "side": "over",
-       "label": "Over 216.5",
-       "line": 216.5,
-       "model_p": 0.5155,
-       "market_p": 0.4987,
-       "blend_p": 0.5088,
-       "edge": 0.0101,
-       "best_price": 1.92,
-       "best_book": "TABtouch",
-       "ev": -0.0231,
-       "kelly": 0.0,
-       "n_books": 4
+       "label": "Over 213.5",
+       "line": 213.5,
+       "model_p": 0.5814,
+       "market_p": 0.5028,
+       "blend_p": 0.55,
+       "edge": 0.0472,
+       "best_price": 1.89,
+       "best_book": "SportsBet",
+       "ev": 0.0394,
+       "kelly": 0.0443,
+       "n_books": 2
       },
       {
        "side": "under",
-       "label": "Under 216.5",
-       "line": 216.5,
-       "model_p": 0.4845,
-       "market_p": 0.5013,
-       "blend_p": 0.4912,
-       "edge": -0.0101,
-       "best_price": 1.9,
-       "best_book": "PlayUp",
-       "ev": -0.0667,
+       "label": "Under 213.5",
+       "line": 213.5,
+       "model_p": 0.4186,
+       "market_p": 0.4972,
+       "blend_p": 0.45,
+       "edge": -0.0472,
+       "best_price": 1.88,
+       "best_book": "TABtouch",
+       "ev": -0.1539,
        "kelly": 0.0,
-       "n_books": 4
+       "n_books": 2
       }
      ],
      "pick": {
       "side": "over",
-      "label": "Over 216.5",
-      "line": 216.5,
-      "verdict": "Pass",
-      "edge": 0.0101,
-      "ev": -0.0231,
-      "price": 1.92,
-      "book": "TABtouch",
+      "label": "Over 213.5",
+      "line": 213.5,
+      "verdict": "No pick",
+      "edge": 0.0472,
+      "ev": 0.0394,
+      "price": 1.89,
+      "book": "SportsBet",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "Game has started"
      }
     }
    ],
@@ -597,12 +597,12 @@
      "at": "2026-12-08T06:36:50.166057+00:00"
     },
     "now": {
-     "home_p": 0.3568,
-     "spread": 5.5,
-     "total": 216.5
+     "home_p": 0.1005,
+     "spread": 13.5,
+     "total": 213.5
     }
    },
-   "odds_updated": "2026-12-08T06:37:36Z"
+   "odds_updated": "2026-12-09T01:20:03Z"
   },
   {
    "id": "401937080",
@@ -641,19 +641,19 @@
       "note": ""
      },
      {
+      "name": "Ty Jerome",
+      "status": "out",
+      "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+      "impact": -0.25,
+      "exp_min": 28.2,
+      "note": ""
+     },
+     {
       "name": "Scotty Pippen Jr.",
       "status": "questionable",
       "detail": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
       "impact": -0.11,
       "exp_min": 16.2,
-      "note": ""
-     },
-     {
-      "name": "Ty Jerome",
-      "status": "questionable",
-      "detail": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-      "impact": -0.08,
-      "exp_min": 28.2,
       "note": ""
      },
      {
@@ -707,8 +707,8 @@
       "note": ""
      },
      {
-      "name": "Ty Jerome",
-      "note": "questionable"
+      "name": "Cam Spencer",
+      "note": "in for Ty Jerome"
      }
     ],
     "roster": [
@@ -739,8 +739,8 @@
       "onoff": 1.2,
       "impact": 0.34,
       "played_share": 0.73,
-      "status": "questionable",
-      "detail": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs."
+      "status": "out",
+      "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
      },
      {
       "name": "Cam Spencer",
@@ -843,7 +843,7 @@
       "detail": ""
      }
     ],
-    "injury_adj": -1.37
+    "injury_adj": -1.54
    },
    "away": {
     "abbr": "SA",
@@ -880,6 +880,14 @@
       "impact": 0.0,
       "exp_min": 0,
       "note": "No minutes this season"
+     },
+     {
+      "name": "Luke Kornet",
+      "status": "out",
+      "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+      "impact": 3.38,
+      "exp_min": 14.9,
+      "note": ""
      }
     ],
     "lineup": [
@@ -1002,8 +1010,8 @@
       "onoff": -28.94,
       "impact": -3.38,
       "played_share": 1.0,
-      "status": "available",
-      "detail": ""
+      "status": "out",
+      "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports."
      },
      {
       "name": "Jordan McLaughlin",
@@ -1036,7 +1044,7 @@
       "detail": ""
      }
     ],
-    "injury_adj": 3.81
+    "injury_adj": 7.2
    },
    "projection": {
     "base_margin": -3.32,
@@ -1044,26 +1052,26 @@
     "adjustments": [
      {
       "label": "MEM injuries / lineup",
-      "pts": -1.37,
+      "pts": -1.54,
       "favours": "SA",
-      "size": 1.37
+      "size": 1.54
      },
      {
       "label": "SA injuries / lineup",
-      "pts": -3.81,
+      "pts": -7.2,
       "favours": "SA",
-      "size": 3.81
+      "size": 7.2
      }
     ],
-    "margin": -8.51,
-    "total": 225.3,
-    "home_pts": 108.4,
-    "away_pts": 116.9,
-    "margin_lo": -24.5,
-    "margin_hi": 7.5,
-    "total_lo": 202.3,
-    "total_hi": 248.4,
-    "home_win_p": 0.2479,
+    "margin": -12.06,
+    "total": 226.0,
+    "home_pts": 107.0,
+    "away_pts": 119.0,
+    "margin_lo": -28.1,
+    "margin_hi": 4.0,
+    "total_lo": 202.9,
+    "total_hi": 249.0,
+    "home_win_p": 0.1673,
     "interval": 0.8
    },
    "markets": [
@@ -1075,42 +1083,42 @@
        "side": "home",
        "label": "MEM",
        "line": null,
-       "model_p": 0.248,
-       "market_p": 0.252,
-       "blend_p": 0.2496,
-       "edge": -0.0024,
-       "best_price": 4.0,
-       "best_book": "Swiftbet",
-       "ev": -0.0017,
+       "model_p": 0.1673,
+       "market_p": 0.2381,
+       "blend_p": 0.1956,
+       "edge": -0.0425,
+       "best_price": 4.7,
+       "best_book": "Betfair",
+       "ev": -0.0805,
        "kelly": 0.0,
-       "n_books": 12
+       "n_books": 13
       },
       {
        "side": "away",
        "label": "SA",
        "line": null,
-       "model_p": 0.752,
-       "market_p": 0.748,
-       "blend_p": 0.7504,
-       "edge": 0.0024,
-       "best_price": 1.32,
+       "model_p": 0.8327,
+       "market_p": 0.7619,
+       "blend_p": 0.8044,
+       "edge": 0.0425,
+       "best_price": 1.26,
        "best_book": "Betfair",
-       "ev": -0.0094,
-       "kelly": 0.0,
-       "n_books": 12
+       "ev": 0.0135,
+       "kelly": 0.0519,
+       "n_books": 13
       }
      ],
      "pick": {
       "side": "away",
       "label": "SA",
       "line": null,
-      "verdict": "Pass",
-      "edge": 0.0024,
-      "ev": -0.0094,
-      "price": 1.32,
+      "verdict": "Lean",
+      "edge": 0.0425,
+      "ev": 0.0135,
+      "price": 1.26,
       "book": "Betfair",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "another bet on this game was stronger"
      }
     },
     {
@@ -1119,44 +1127,44 @@
      "sides": [
       {
        "side": "home",
-       "label": "MEM +8.5",
-       "line": 8.5,
-       "model_p": 0.4997,
-       "market_p": 0.4947,
-       "blend_p": 0.4977,
-       "edge": 0.003,
-       "best_price": 1.93,
+       "label": "MEM +9.5",
+       "line": 9.5,
+       "model_p": 0.4189,
+       "market_p": 0.4961,
+       "blend_p": 0.4498,
+       "edge": -0.0463,
+       "best_price": 1.94,
        "best_book": "Unibet",
-       "ev": -0.0394,
+       "ev": -0.1275,
        "kelly": 0.0,
        "n_books": 5
       },
       {
        "side": "away",
-       "label": "SA -8.5",
-       "line": -8.5,
-       "model_p": 0.5003,
-       "market_p": 0.5053,
-       "blend_p": 0.5023,
-       "edge": -0.003,
+       "label": "SA -9.5",
+       "line": -9.5,
+       "model_p": 0.5811,
+       "market_p": 0.5039,
+       "blend_p": 0.5502,
+       "edge": 0.0463,
        "best_price": 1.9,
-       "best_book": "PlayUp",
-       "ev": -0.0456,
-       "kelly": 0.0,
+       "best_book": "SportsBet",
+       "ev": 0.0455,
+       "kelly": 0.0505,
        "n_books": 5
       }
      ],
      "pick": {
-      "side": "home",
-      "label": "MEM +8.5",
-      "line": 8.5,
-      "verdict": "Pass",
-      "edge": 0.003,
-      "ev": -0.0394,
-      "price": 1.93,
-      "book": "Unibet",
+      "side": "away",
+      "label": "SA -9.5",
+      "line": -9.5,
+      "verdict": "Lean",
+      "edge": 0.0463,
+      "ev": 0.0455,
+      "price": 1.9,
+      "book": "SportsBet",
       "stake_pct": 0.0,
-      "reason": ""
+      "reason": "another bet on this game was stronger"
      }
     },
     {
@@ -1165,42 +1173,42 @@
      "sides": [
       {
        "side": "over",
-       "label": "Over 219.5",
-       "line": 219.5,
-       "model_p": 0.6264,
-       "market_p": 0.5,
-       "blend_p": 0.5758,
-       "edge": 0.0758,
-       "best_price": 1.9,
-       "best_book": "PlayUp",
-       "ev": 0.094,
-       "kelly": 0.1045,
-       "n_books": 3
+       "label": "Over 216.5",
+       "line": 216.5,
+       "model_p": 0.7012,
+       "market_p": 0.5073,
+       "blend_p": 0.6236,
+       "edge": 0.1163,
+       "best_price": 1.89,
+       "best_book": "SportsBet",
+       "ev": 0.1787,
+       "kelly": 0.2007,
+       "n_books": 2
       },
       {
        "side": "under",
-       "label": "Under 219.5",
-       "line": 219.5,
-       "model_p": 0.3736,
-       "market_p": 0.5,
-       "blend_p": 0.4242,
-       "edge": -0.0758,
-       "best_price": 1.9,
+       "label": "Under 216.5",
+       "line": 216.5,
+       "model_p": 0.2988,
+       "market_p": 0.4927,
+       "blend_p": 0.3764,
+       "edge": -0.1163,
+       "best_price": 1.92,
        "best_book": "PlayUp",
-       "ev": -0.194,
+       "ev": -0.2774,
        "kelly": 0.0,
-       "n_books": 3
+       "n_books": 2
       }
      ],
      "pick": {
       "side": "over",
-      "label": "Over 219.5",
-      "line": 219.5,
+      "label": "Over 216.5",
+      "line": 216.5,
       "verdict": "Value bet",
-      "edge": 0.0758,
-      "ev": 0.094,
-      "price": 1.9,
-      "book": "PlayUp",
+      "edge": 0.1163,
+      "ev": 0.1787,
+      "price": 1.89,
+      "book": "SportsBet",
       "stake_pct": 0.02,
       "reason": ""
      }
@@ -1217,12 +1225,12 @@
      "at": "2026-12-08T06:36:50.166057+00:00"
     },
     "now": {
-     "home_p": 0.252,
-     "spread": 8.5,
-     "total": 219.5
+     "home_p": 0.2381,
+     "spread": 9.5,
+     "total": 216.5
     }
    },
-   "odds_updated": "2026-12-08T06:37:36Z"
+   "odds_updated": "2026-12-09T01:20:10Z"
   }
  ],
  "settings": {
