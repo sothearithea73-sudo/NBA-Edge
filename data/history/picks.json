@@ -6635,9 +6635,11 @@
    "close_fair_p": 0.3568,
    "close_price": 2.82,
    "close_at": "2026-12-08T06:36:50.166057+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.45,
+   "clv": 0.0062,
+   "final": "BOS 111 - ATL 97",
+   "flat_profit": -1.0
   },
   "401937080:totals:over": {
    "id": "401937080:totals:over",

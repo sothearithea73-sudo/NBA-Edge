@@ -1,16 +1,16 @@
 {
  "overall": {
-  "bets": 228,
-  "pending": 2,
+  "bets": 229,
+  "pending": 1,
   "wins": 106,
-  "losses": 122,
+  "losses": 123,
   "pushes": 0,
-  "staked_units": 266.41,
-  "profit_units": -8.88,
-  "roi": -0.0333,
-  "flat_roi": -0.0112,
-  "avg_clv": -0.013,
-  "beat_close_pct": 0.32
+  "staked_units": 267.86,
+  "profit_units": -10.33,
+  "roi": -0.0386,
+  "flat_roi": -0.0155,
+  "avg_clv": -0.0129,
+  "beat_close_pct": 0.323
  },
  "by_market": {
   "totals": {
@@ -27,17 +27,17 @@
    "beat_close_pct": 0.123
   },
   "h2h": {
-   "bets": 106,
-   "pending": 1,
+   "bets": 107,
+   "pending": 0,
    "wins": 43,
-   "losses": 63,
+   "losses": 64,
    "pushes": 0,
-   "staked_units": 136.57,
-   "profit_units": -7.83,
-   "roi": -0.0574,
-   "flat_roi": -0.0148,
-   "avg_clv": 0.0174,
-   "beat_close_pct": 0.547
+   "staked_units": 138.02,
+   "profit_units": -9.28,
+   "roi": -0.0673,
+   "flat_roi": -0.024,
+   "avg_clv": 0.0173,
+   "beat_close_pct": 0.551
   },
   "spreads": {
    "bets": 49,
@@ -104,9 +104,11 @@
    "close_fair_p": 0.3568,
    "close_price": 2.82,
    "close_at": "2026-12-08T06:36:50.166057+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.45,
+   "clv": 0.0062,
+   "final": "BOS 111 - ATL 97",
+   "flat_profit": -1.0
   },
   {
    "id": "401937102:spreads:away",
@@ -6721,6 +6723,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-09T01:19:32.257346+00:00",
+ "generated_at": "2026-12-09T04:27:36.234102+00:00",
  "backtest": null
 }
