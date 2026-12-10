@@ -1,920 +1,446 @@
 {
- "generated_at": "2026-12-09T04:27:36.234102+00:00",
- "generated_local": "Wed 9 Dec, 2:27pm",
+ "generated_at": "2026-12-10T08:40:27.420450+00:00",
+ "generated_local": "Thu 10 Dec, 6:40pm",
  "mode": "morning",
  "timezone": "Australia/Brisbane",
- "slate_date": "2026-12-08",
+ "slate_date": "2026-12-10",
  "sources": {
   "schedule": {
    "ok": true,
-   "updated": "2026-12-09T04:27:36.234102+00:00",
-   "message": "1740 games loaded"
+   "updated": "2026-12-10T08:40:27.420450+00:00",
+   "message": "1751 games loaded"
   },
   "box_scores": {
    "ok": true,
-   "updated": "2026-12-09T04:27:36.234102+00:00",
-   "message": "341 games of player data"
+   "updated": "2026-12-10T08:40:27.420450+00:00",
+   "message": "342 games of player data"
   },
   "injuries": {
    "ok": true,
-   "updated": "2026-12-09T04:27:36.234102+00:00",
+   "updated": "2026-12-10T08:40:27.420450+00:00",
    "message": "95 players listed"
   },
   "odds": {
    "ok": true,
-   "updated": "2026-12-09T04:27:36.234102+00:00",
-   "remaining": "434",
-   "message": "1 events"
+   "updated": "2026-12-10T08:40:27.420450+00:00",
+   "remaining": "431",
+   "message": "14 events"
   }
  },
- "warnings": [],
+ "warnings": [
+  "Stakes scaled to 48% to stay under the daily exposure limit."
+ ],
  "games": [
   {
-   "id": "401937079",
-   "tip_utc": "2026-12-09T00:00:00+00:00",
-   "tip_local": "Wed 9 Dec, 10:00am",
-   "et_date": "2026-12-08",
-   "state": "post",
-   "status_text": "Final",
-   "score": "111-97",
+   "id": "401937107",
+   "tip_utc": "2026-12-11T00:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 10:00am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 7:00 PM EST",
+   "score": null,
    "home": {
-    "abbr": "ATL",
-    "name": "Atlanta Hawks",
+    "abbr": "CHA",
+    "name": "Charlotte Hornets",
     "colors": [
-     "#E03A3E",
-     "#26282A"
+     "#1D1160",
+     "#00788C"
     ],
     "stats": {
-     "record": "14-8",
-     "last10": "7-3",
-     "last10_margin": 4.9,
-     "pace": 103.4,
-     "ortg": 111.2,
-     "drtg": 107.9,
-     "adj_off": 1.3,
-     "adj_def": 1.0,
-     "adj_net": 2.3,
-     "games": 22
+     "record": "5-16",
+     "last10": "1-9",
+     "last10_margin": -4.1,
+     "pace": 97.1,
+     "ortg": 105.8,
+     "drtg": 114.0,
+     "adj_off": -5.8,
+     "adj_def": 1.7,
+     "adj_net": -4.2,
+     "games": 21
     },
     "injuries": [
      {
-      "name": "Asa Newell",
+      "name": "Kon Knueppel",
       "status": "out",
-      "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports.",
-      "impact": -0.04,
-      "exp_min": 13.5,
-      "note": ""
-     },
-     {
-      "name": "Mouhamed Gueye",
-      "status": "out",
-      "detail": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
+      "detail": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
       "impact": 0.0,
-      "exp_min": 0,
-      "note": "No minutes this season"
-     },
-     {
-      "name": "Henri Veesaar",
-      "status": "out",
-      "detail": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
-      "impact": 0.0,
-      "exp_min": 0,
-      "note": "No minutes this season"
-     },
-     {
-      "name": "CJ McCollum",
-      "status": "out",
-      "detail": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
-      "impact": 0.03,
-      "exp_min": 26.7,
-      "note": ""
-     },
-     {
-      "name": "Luguentz Dort",
-      "status": "out",
-      "detail": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
-      "impact": 2.32,
-      "exp_min": 24.8,
+      "exp_min": 6,
       "note": ""
      }
     ],
     "lineup": [
      {
-      "name": "Onyeka Okongwu",
+      "name": "Moussa Diabate",
       "note": ""
      },
      {
-      "name": "Jalen Johnson",
+      "name": "Brandon Miller",
       "note": ""
      },
      {
-      "name": "Nickeil Alexander-Walker",
+      "name": "Naz Reid",
       "note": ""
      },
      {
-      "name": "Dyson Daniels",
+      "name": "Grayson Allen",
       "note": ""
      },
      {
-      "name": "Kingston Flemings",
+      "name": "Coby White",
       "note": ""
      }
     ],
     "roster": [
      {
-      "name": "Jalen Johnson",
-      "jersey": "1",
-      "mpg": 34.9,
-      "onoff": -12.58,
-      "impact": -4.75,
-      "played_share": 0.8,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Dyson Daniels",
-      "jersey": "5",
+      "name": "Naz Reid",
+      "jersey": "0",
       "mpg": 34.1,
-      "onoff": 14.41,
-      "impact": 5.55,
+      "onoff": 1.18,
+      "impact": 0.44,
       "played_share": 1.0,
       "status": "available",
       "detail": ""
      },
      {
-      "name": "Onyeka Okongwu",
-      "jersey": "17",
-      "mpg": 32,
-      "onoff": -3.38,
-      "impact": -1.2,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Nickeil Alexander-Walker",
-      "jersey": "7",
-      "mpg": 32,
-      "onoff": -4.79,
-      "impact": -1.71,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "CJ McCollum",
-      "jersey": "3",
-      "mpg": 26.7,
-      "onoff": -0.34,
-      "impact": -0.07,
-      "played_share": 0.47,
-      "status": "out",
-      "detail": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
-     },
-     {
-      "name": "Aaron Wiggins",
-      "jersey": "2",
-      "mpg": 25.4,
-      "onoff": 8.68,
-      "impact": 2.22,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Kingston Flemings",
-      "jersey": "4",
-      "mpg": 25,
-      "onoff": -14.42,
-      "impact": -3.08,
-      "played_share": 0.73,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Luguentz Dort",
-      "jersey": "0",
-      "mpg": 24.8,
-      "onoff": -9.49,
-      "impact": -2.32,
-      "played_share": 1.0,
-      "status": "out",
-      "detail": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days."
-     },
-     {
-      "name": "Corey Kispert",
-      "jersey": "24",
-      "mpg": 15.8,
-      "onoff": 20.23,
-      "impact": 1.69,
+      "name": "Moussa Diabate",
+      "jersey": "14",
+      "mpg": 31,
+      "onoff": -2.84,
+      "impact": -0.88,
       "played_share": 0.8,
       "status": "available",
       "detail": ""
      },
      {
-      "name": "Zuby Ejiofor",
-      "jersey": "20",
-      "mpg": 15.2,
-      "onoff": 15.73,
-      "impact": 1.35,
-      "played_share": 0.93,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Asa Newell",
-      "jersey": "14",
-      "mpg": 13.5,
-      "onoff": 13.04,
-      "impact": 0.31,
-      "played_share": 0.13,
-      "status": "out",
-      "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports."
-     },
-     {
-      "name": "Jock Landale",
-      "jersey": "31",
-      "mpg": 12,
-      "onoff": -20.93,
-      "impact": -1.01,
-      "played_share": 0.2,
-      "status": "available",
-      "detail": ""
-     }
-    ],
-    "injury_adj": 0.16
-   },
-   "away": {
-    "abbr": "BOS",
-    "name": "Boston Celtics",
-    "colors": [
-     "#007A33",
-     "#BA9653"
-    ],
-    "stats": {
-     "record": "15-8",
-     "last10": "4-6",
-     "last10_margin": 2.1,
-     "pace": 98.0,
-     "ortg": 113.5,
-     "drtg": 105.0,
-     "adj_off": -1.3,
-     "adj_def": 7.5,
-     "adj_net": 6.1,
-     "games": 23
-    },
-    "injuries": [],
-    "lineup": [
-     {
-      "name": "Paul George",
-      "note": ""
-     },
-     {
-      "name": "Jayson Tatum",
-      "note": ""
-     },
-     {
-      "name": "Neemias Queta",
-      "note": ""
-     },
-     {
-      "name": "Derrick White",
-      "note": ""
-     },
-     {
-      "name": "Jordan Walsh",
-      "note": ""
-     }
-    ],
-    "roster": [
-     {
-      "name": "Jayson Tatum",
-      "jersey": "0",
-      "mpg": 34.5,
-      "onoff": 3.61,
-      "impact": 1.42,
-      "played_share": 0.93,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Paul George",
-      "jersey": "13",
-      "mpg": 29.7,
-      "onoff": 14.24,
-      "impact": 4.31,
-      "played_share": 0.8,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Derrick White",
-      "jersey": "9",
-      "mpg": 29.4,
-      "onoff": 10.96,
-      "impact": 3.51,
-      "played_share": 0.93,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Payton Pritchard",
-      "jersey": "11",
-      "mpg": 28.8,
-      "onoff": -12.79,
-      "impact": -3.98,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Neemias Queta",
-      "jersey": "88",
-      "mpg": 23.9,
-      "onoff": 15.63,
-      "impact": 3.6,
-      "played_share": 0.93,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Sam Hauser",
-      "jersey": "30",
-      "mpg": 20.7,
-      "onoff": 12.5,
-      "impact": 2.39,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Baylor Scheierman",
-      "jersey": "55",
-      "mpg": 17.2,
-      "onoff": 1.72,
-      "impact": 0.26,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Mitchell Robinson",
-      "jersey": "4",
-      "mpg": 17,
-      "onoff": -19.93,
-      "impact": -2.38,
-      "played_share": 0.67,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Jordan Walsh",
-      "jersey": "27",
-      "mpg": 14.5,
-      "onoff": -9.19,
-      "impact": -0.95,
-      "played_share": 0.87,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Hugo Gonzalez",
-      "jersey": "28",
-      "mpg": 14.5,
-      "onoff": -9.8,
-      "impact": -1.03,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Luka Garza",
-      "jersey": "52",
-      "mpg": 12.3,
-      "onoff": 4.63,
-      "impact": 0.38,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Mike Conley",
-      "jersey": "45",
-      "mpg": 11.1,
-      "onoff": 6.21,
-      "impact": 0.19,
-      "played_share": 0.47,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Ron Harper Jr.",
-      "jersey": "8",
-      "mpg": 7.9,
-      "onoff": -23.43,
-      "impact": -0.57,
-      "played_share": 0.73,
-      "status": "available",
-      "detail": ""
-     }
-    ],
-    "injury_adj": 0.46
-   },
-   "projection": {
-    "base_margin": -2.38,
-    "home_court": 1.41,
-    "adjustments": [
-     {
-      "label": "ATL injuries / lineup",
-      "pts": 0.16,
-      "favours": "ATL",
-      "size": 0.16
-     },
-     {
-      "label": "BOS injuries / lineup",
-      "pts": -0.46,
-      "favours": "BOS",
-      "size": 0.46
-     }
-    ],
-    "margin": -2.67,
-    "total": 217.2,
-    "home_pts": 107.2,
-    "away_pts": 109.9,
-    "margin_lo": -18.7,
-    "margin_hi": 13.3,
-    "total_lo": 194.1,
-    "total_hi": 240.2,
-    "home_win_p": 0.4153,
-    "interval": 0.8
-   },
-   "markets": [],
-   "warnings": [],
-   "movement": {
-    "open": {
-     "home_p": 0.3568,
-     "spread": 5.5,
-     "total": 216.5,
-     "at": "2026-12-08T06:36:50.166057+00:00"
-    },
-    "now": {}
-   },
-   "odds_updated": null
-  },
-  {
-   "id": "401937080",
-   "tip_utc": "2026-12-09T02:30:00+00:00",
-   "tip_local": "Wed 9 Dec, 12:30pm",
-   "et_date": "2026-12-08",
-   "state": "in",
-   "status_text": "6:55 - 3rd",
-   "score": "74-58",
-   "home": {
-    "abbr": "MEM",
-    "name": "Memphis Grizzlies",
-    "colors": [
-     "#5D76A9",
-     "#12173F"
-    ],
-    "stats": {
-     "record": "16-8",
-     "last10": "6-4",
-     "last10_margin": 4.3,
-     "pace": 99.8,
-     "ortg": 115.9,
-     "drtg": 108.6,
-     "adj_off": 1.2,
-     "adj_def": 2.1,
-     "adj_net": 3.3,
-     "games": 24
-    },
-    "injuries": [
-     {
-      "name": "Ty Jerome",
-      "status": "out",
-      "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-      "impact": -0.25,
-      "exp_min": 28.2,
-      "note": ""
-     },
-     {
-      "name": "Richie Saunders",
-      "status": "out",
-      "detail": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
-      "impact": 0.0,
-      "exp_min": 0,
-      "note": "No minutes this season"
-     },
-     {
-      "name": "Cameron Boozer",
-      "status": "out",
-      "detail": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
-      "impact": 0.01,
-      "exp_min": 29.1,
-      "note": ""
-     },
-     {
-      "name": "GG Jackson",
-      "status": "out",
-      "detail": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months.",
-      "impact": 0.05,
-      "exp_min": 13.8,
-      "note": ""
-     },
-     {
-      "name": "Jerami Grant",
-      "status": "out",
-      "detail": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
-      "impact": 0.2,
-      "exp_min": 19.3,
-      "note": ""
-     }
-    ],
-    "lineup": [
-     {
-      "name": "Kris Murray",
-      "note": ""
-     },
-     {
-      "name": "Cedric Coward",
-      "note": ""
-     },
-     {
-      "name": "Jaylen Wells",
-      "note": ""
-     },
-     {
-      "name": "Zach Edey",
-      "note": ""
-     },
-     {
-      "name": "Cam Spencer",
-      "note": "in for Ty Jerome"
-     }
-    ],
-    "roster": [
-     {
-      "name": "Cedric Coward",
-      "jersey": "23",
-      "mpg": 29.1,
-      "onoff": 7.37,
-      "impact": 2.35,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Cameron Boozer",
-      "jersey": "27",
-      "mpg": 29.1,
-      "onoff": -0.07,
-      "impact": -0.02,
-      "played_share": 0.47,
-      "status": "out",
-      "detail": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports."
-     },
-     {
-      "name": "Ty Jerome",
-      "jersey": "2",
-      "mpg": 28.2,
-      "onoff": 1.2,
-      "impact": 0.34,
-      "played_share": 0.73,
-      "status": "out",
-      "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
-     },
-     {
-      "name": "Cam Spencer",
+      "name": "Brandon Miller",
       "jersey": "24",
-      "mpg": 26.6,
-      "onoff": 7.12,
-      "impact": 1.93,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Jaylen Wells",
-      "jersey": "0",
-      "mpg": 25.7,
-      "onoff": -2.02,
-      "impact": -0.56,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Taylor Hendricks",
-      "jersey": "22",
-      "mpg": 21.1,
-      "onoff": 2.89,
-      "impact": 0.46,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Zach Edey",
-      "jersey": "14",
-      "mpg": 19.6,
-      "onoff": 18.44,
-      "impact": 2.83,
-      "played_share": 0.67,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Jerami Grant",
-      "jersey": "3",
-      "mpg": 19.3,
-      "onoff": -3.49,
-      "impact": -0.5,
-      "played_share": 0.4,
-      "status": "out",
-      "detail": "Grant (calf) has been ruled out for Tuesday's game against the Spurs."
-     },
-     {
-      "name": "Javon Small",
-      "jersey": "10",
-      "mpg": 19,
-      "onoff": -8.81,
-      "impact": -1.18,
-      "played_share": 0.93,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Isaiah Stewart",
-      "jersey": "28",
-      "mpg": 18.9,
-      "onoff": -13.04,
-      "impact": -1.84,
-      "played_share": 0.73,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Kris Murray",
-      "jersey": "17",
-      "mpg": 18.7,
-      "onoff": 1.92,
-      "impact": 0.27,
-      "played_share": 0.93,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Olivier-Maxence Prosper",
-      "jersey": "18",
-      "mpg": 14.1,
-      "onoff": 0.72,
-      "impact": 0.05,
-      "played_share": 0.87,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Jahmai Mashack",
-      "jersey": "21",
-      "mpg": 13.9,
-      "onoff": 3.28,
-      "impact": 0.19,
-      "played_share": 0.67,
-      "status": "available",
-      "detail": ""
-     }
-    ],
-    "injury_adj": -0.01
-   },
-   "away": {
-    "abbr": "SA",
-    "name": "San Antonio Spurs",
-    "colors": [
-     "#1F1F1F",
-     "#C4CED4"
-    ],
-    "stats": {
-     "record": "19-5",
-     "last10": "7-3",
-     "last10_margin": 6.9,
-     "pace": 100.5,
-     "ortg": 117.2,
-     "drtg": 106.9,
-     "adj_off": 4.1,
-     "adj_def": 3.9,
-     "adj_net": 8.0,
-     "games": 24
-    },
-    "injuries": [
-     {
-      "name": "Dylan Harper",
-      "status": "questionable",
-      "detail": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
-      "impact": -1.04,
-      "exp_min": 30.1,
-      "note": ""
-     },
-     {
-      "name": "Tobias Harris",
-      "status": "out",
-      "detail": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-      "impact": 0.0,
-      "exp_min": 0,
-      "note": "No minutes this season"
-     },
-     {
-      "name": "Jayden Quaintance",
-      "status": "out",
-      "detail": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
-      "impact": 0.0,
-      "exp_min": 0,
-      "note": "No minutes this season"
-     },
-     {
-      "name": "Luke Kornet",
-      "status": "out",
-      "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-      "impact": 3.38,
-      "exp_min": 14.9,
-      "note": ""
-     }
-    ],
-    "lineup": [
-     {
-      "name": "Victor Wembanyama",
-      "note": ""
-     },
-     {
-      "name": "De'Aaron Fox",
-      "note": ""
-     },
-     {
-      "name": "Devin Vassell",
-      "note": ""
-     },
-     {
-      "name": "Stephon Castle",
-      "note": ""
-     },
-     {
-      "name": "Dylan Harper",
-      "note": "questionable"
-     }
-    ],
-    "roster": [
-     {
-      "name": "Stephon Castle",
-      "jersey": "5",
-      "mpg": 31.7,
-      "onoff": 6.19,
-      "impact": 2.21,
-      "played_share": 0.93,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Victor Wembanyama",
-      "jersey": "1",
-      "mpg": 31.4,
-      "onoff": 33.4,
-      "impact": 7.0,
-      "played_share": 0.87,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Devin Vassell",
-      "jersey": "24",
-      "mpg": 30.8,
-      "onoff": 7.78,
-      "impact": 2.65,
-      "played_share": 0.87,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Dylan Harper",
-      "jersey": "2",
       "mpg": 30.1,
-      "onoff": 20.02,
-      "impact": 6.24,
-      "played_share": 0.67,
-      "status": "questionable",
-      "detail": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes."
+      "onoff": 9.17,
+      "impact": 2.87,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
      },
      {
-      "name": "De'Aaron Fox",
+      "name": "Grayson Allen",
+      "jersey": "8",
+      "mpg": 27.7,
+      "onoff": 1.6,
+      "impact": 0.4,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Sion James",
       "jersey": "4",
-      "mpg": 29,
-      "onoff": 15.07,
-      "impact": 4.63,
-      "played_share": 0.8,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Julian Champagnie",
-      "jersey": "30",
-      "mpg": 28.4,
-      "onoff": -2.89,
-      "impact": -0.9,
+      "mpg": 24.9,
+      "onoff": -4.18,
+      "impact": -1.02,
       "played_share": 1.0,
       "status": "available",
       "detail": ""
      },
      {
-      "name": "Keldon Johnson",
+      "name": "Coby White",
       "jersey": "3",
-      "mpg": 23.9,
-      "onoff": -6.78,
-      "impact": -1.64,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Carter Bryant",
-      "jersey": "11",
-      "mpg": 15.5,
-      "onoff": -18.95,
-      "impact": -2.07,
-      "played_share": 1.0,
-      "status": "available",
-      "detail": ""
-     },
-     {
-      "name": "Harrison Barnes",
-      "jersey": "40",
-      "mpg": 14.9,
-      "onoff": -14.07,
-      "impact": -1.44,
+      "mpg": 24.1,
+      "onoff": 2.13,
+      "impact": 0.39,
       "played_share": 0.93,
       "status": "available",
       "detail": ""
      },
      {
-      "name": "Luke Kornet",
-      "jersey": "7",
-      "mpg": 14.9,
-      "onoff": -28.94,
-      "impact": -3.38,
-      "played_share": 1.0,
-      "status": "out",
-      "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports."
-     },
-     {
-      "name": "Jordan McLaughlin",
-      "jersey": "0",
-      "mpg": 11.8,
-      "onoff": -13.75,
-      "impact": -0.73,
-      "played_share": 0.8,
+      "name": "Dennis Schroder",
+      "jersey": "17",
+      "mpg": 23.5,
+      "onoff": -1.31,
+      "impact": -0.21,
+      "played_share": 0.27,
       "status": "available",
       "detail": ""
      },
      {
-      "name": "Tarris Reed Jr.",
-      "jersey": "10",
-      "mpg": 8.4,
-      "onoff": -24.51,
-      "impact": -0.56,
+      "name": "Grant Williams",
+      "jersey": "2",
+      "mpg": 21,
+      "onoff": 1.66,
+      "impact": 0.16,
       "played_share": 0.53,
       "status": "available",
       "detail": ""
      },
      {
-      "name": "Ja'Kobi Gillespie",
-      "jersey": "17",
-      "mpg": 8.3,
-      "onoff": -19.09,
-      "impact": -0.15,
-      "played_share": 0.2,
+      "name": "Ryan Kalkbrenner",
+      "jersey": "11",
+      "mpg": 18.2,
+      "onoff": 10.93,
+      "impact": 1.53,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Christian Anderson",
+      "jersey": "5",
+      "mpg": 18.1,
+      "onoff": 6.55,
+      "impact": 0.86,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tidjane Salaun",
+      "jersey": "31",
+      "mpg": 12.4,
+      "onoff": -7.47,
+      "impact": -0.55,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kon Knueppel",
+      "jersey": "7",
+      "mpg": 6,
+      "onoff": -8.1,
+      "impact": -0.01,
+      "played_share": 0.07,
+      "status": "out",
+      "detail": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports."
+     }
+    ],
+    "injury_adj": 0.39
+   },
+   "away": {
+    "abbr": "NY",
+    "name": "New York Knicks",
+    "colors": [
+     "#006BB6",
+     "#F58426"
+    ],
+    "stats": {
+     "record": "12-11",
+     "last10": "5-5",
+     "last10_margin": -0.8,
+     "pace": 97.8,
+     "ortg": 112.0,
+     "drtg": 108.9,
+     "adj_off": -2.4,
+     "adj_def": 5.8,
+     "adj_net": 3.4,
+     "games": 23
+    },
+    "injuries": [
+     {
+      "name": "Jordan Clarkson",
+      "status": "out",
+      "detail": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+      "impact": -0.24,
+      "exp_min": 9.5,
+      "note": ""
+     },
+     {
+      "name": "Dalton Knecht",
+      "status": "questionable",
+      "detail": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+      "impact": -0.05,
+      "exp_min": 5.3,
+      "note": ""
+     },
+     {
+      "name": "OG Anunoby",
+      "status": "questionable",
+      "detail": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
+      "impact": -0.04,
+      "exp_min": 35,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Mohamed Diawara",
+      "note": ""
+     },
+     {
+      "name": "Karl-Anthony Towns",
+      "note": ""
+     },
+     {
+      "name": "Josh Hart",
+      "note": ""
+     },
+     {
+      "name": "Mikal Bridges",
+      "note": ""
+     },
+     {
+      "name": "Jalen Brunson",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Jalen Brunson",
+      "jersey": "11",
+      "mpg": 35.3,
+      "onoff": -1.9,
+      "impact": -0.8,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "OG Anunoby",
+      "jersey": "8",
+      "mpg": 35,
+      "onoff": 0.66,
+      "impact": 0.24,
+      "played_share": 0.67,
+      "status": "questionable",
+      "detail": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets."
+     },
+     {
+      "name": "Karl-Anthony Towns",
+      "jersey": "32",
+      "mpg": 33.5,
+      "onoff": 15.66,
+      "impact": 5.82,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Josh Hart",
+      "jersey": "3",
+      "mpg": 31.4,
+      "onoff": -3.87,
+      "impact": -1.23,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Mikal Bridges",
+      "jersey": "25",
+      "mpg": 29.9,
+      "onoff": -11.74,
+      "impact": -3.81,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Landry Shamet",
+      "jersey": "44",
+      "mpg": 29.7,
+      "onoff": 19.56,
+      "impact": 6.26,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Miles McBride",
+      "jersey": "2",
+      "mpg": 17.3,
+      "onoff": -2.15,
+      "impact": -0.28,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Andre Drummond",
+      "jersey": "0",
+      "mpg": 14.1,
+      "onoff": -4.38,
+      "impact": -0.39,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tyler Kolek",
+      "jersey": "13",
+      "mpg": 12.3,
+      "onoff": 7.43,
+      "impact": 0.53,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jose Alvarado",
+      "jersey": "5",
+      "mpg": 12.1,
+      "onoff": -10.93,
+      "impact": -0.66,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Mohamed Diawara",
+      "jersey": "51",
+      "mpg": 11.9,
+      "onoff": 2.2,
+      "impact": 0.11,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Pacome Dadiet",
+      "jersey": "4",
+      "mpg": 11.8,
+      "onoff": -21.64,
+      "impact": -0.78,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "James Wiseman",
+      "jersey": "35",
+      "mpg": 11.3,
+      "onoff": -19.28,
+      "impact": -0.77,
+      "played_share": 0.6,
       "status": "available",
       "detail": ""
      }
     ],
-    "injury_adj": 4.08
+    "injury_adj": -0.76
    },
    "projection": {
-    "base_margin": -3.32,
-    "home_court": 1.41,
+    "base_margin": -6.22,
+    "home_court": 1.31,
     "adjustments": [
      {
-      "label": "SA injuries / lineup",
-      "pts": -4.08,
-      "favours": "SA",
-      "size": 4.08
+      "label": "CHA injuries / lineup",
+      "pts": 0.39,
+      "favours": "CHA",
+      "size": 0.39
+     },
+     {
+      "label": "NY injuries / lineup",
+      "pts": 0.76,
+      "favours": "CHA",
+      "size": 0.76
      }
     ],
-    "margin": -7.41,
-    "total": 225.6,
-    "home_pts": 109.1,
-    "away_pts": 116.5,
-    "margin_lo": -23.4,
-    "margin_hi": 8.6,
-    "total_lo": 202.6,
-    "total_hi": 248.7,
-    "home_win_p": 0.2766,
+    "margin": -5.07,
+    "total": 209.6,
+    "home_pts": 102.3,
+    "away_pts": 107.4,
+    "margin_lo": -21.1,
+    "margin_hi": 10.9,
+    "total_lo": 186.6,
+    "total_hi": 232.7,
+    "home_win_p": 0.3424,
     "interval": 0.8
    },
    "markets": [
@@ -924,44 +450,44 @@
      "sides": [
       {
        "side": "home",
-       "label": "MEM",
+       "label": "CHA",
        "line": null,
-       "model_p": 0.2767,
-       "market_p": 0.0637,
-       "blend_p": 0.1915,
-       "edge": 0.1278,
-       "best_price": 26.0,
-       "best_book": "Betfair",
-       "ev": 3.978,
-       "kelly": 0.1591,
-       "n_books": 5
+       "model_p": 0.3425,
+       "market_p": 0.3689,
+       "blend_p": 0.3531,
+       "edge": -0.0158,
+       "best_price": 2.8,
+       "best_book": "Betr",
+       "ev": -0.0114,
+       "kelly": 0.0,
+       "n_books": 13
       },
       {
        "side": "away",
-       "label": "SA",
+       "label": "NY",
        "line": null,
-       "model_p": 0.7233,
-       "market_p": 0.9363,
-       "blend_p": 0.8085,
-       "edge": -0.1278,
-       "best_price": 1.03,
-       "best_book": "PointsBet (AU)",
-       "ev": -0.1672,
-       "kelly": 0.0,
-       "n_books": 5
+       "model_p": 0.6575,
+       "market_p": 0.6311,
+       "blend_p": 0.6469,
+       "edge": 0.0158,
+       "best_price": 1.56,
+       "best_book": "Betfair",
+       "ev": 0.0092,
+       "kelly": 0.0164,
+       "n_books": 13
       }
      ],
      "pick": {
-      "side": "home",
-      "label": "MEM",
+      "side": "away",
+      "label": "NY",
       "line": null,
-      "verdict": "No pick",
-      "edge": 0.1278,
-      "ev": 3.978,
-      "price": 26.0,
+      "verdict": "Lean",
+      "edge": 0.0158,
+      "ev": 0.0092,
+      "price": 1.56,
       "book": "Betfair",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": ""
      }
     },
     {
@@ -970,44 +496,44 @@
      "sides": [
       {
        "side": "home",
-       "label": "MEM +16.5",
-       "line": 16.5,
-       "model_p": 0.7664,
-       "market_p": 0.4824,
-       "blend_p": 0.6528,
-       "edge": 0.1704,
-       "best_price": 2.07,
-       "best_book": "SportsBet",
-       "ev": 0.3513,
-       "kelly": 0.3284,
-       "n_books": 3
+       "label": "CHA +4.5",
+       "line": 4.5,
+       "model_p": 0.4818,
+       "market_p": 0.4902,
+       "blend_p": 0.4852,
+       "edge": -0.005,
+       "best_price": 1.95,
+       "best_book": "PlayUp",
+       "ev": -0.0539,
+       "kelly": 0.0,
+       "n_books": 6
       },
       {
        "side": "away",
-       "label": "SA -16.5",
-       "line": -16.5,
-       "model_p": 0.2336,
-       "market_p": 0.5176,
-       "blend_p": 0.3472,
-       "edge": -0.1704,
-       "best_price": 1.8,
-       "best_book": "Unibet",
-       "ev": -0.3751,
+       "label": "NY -4.5",
+       "line": -4.5,
+       "model_p": 0.5182,
+       "market_p": 0.5098,
+       "blend_p": 0.5148,
+       "edge": 0.005,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": -0.0218,
        "kelly": 0.0,
-       "n_books": 3
+       "n_books": 6
       }
      ],
      "pick": {
-      "side": "home",
-      "label": "MEM +16.5",
-      "line": 16.5,
-      "verdict": "No pick",
-      "edge": 0.1704,
-      "ev": 0.3513,
-      "price": 2.07,
+      "side": "away",
+      "label": "NY -4.5",
+      "line": -4.5,
+      "verdict": "Pass",
+      "edge": 0.005,
+      "ev": -0.0218,
+      "price": 1.9,
       "book": "SportsBet",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": ""
      }
     },
     {
@@ -1016,64 +542,7197 @@
      "sides": [
       {
        "side": "over",
-       "label": "Over 215.5",
-       "line": 215.5,
-       "model_p": 0.7126,
-       "market_p": 0.5108,
-       "blend_p": 0.6319,
-       "edge": 0.1211,
-       "best_price": 1.84,
-       "best_book": "SportsBet",
-       "ev": 0.1627,
-       "kelly": 0.1937,
-       "n_books": 2
+       "label": "Over 208.5",
+       "line": 208.5,
+       "model_p": 0.5244,
+       "market_p": 0.4974,
+       "blend_p": 0.5136,
+       "edge": 0.0162,
+       "best_price": 1.95,
+       "best_book": "TAB",
+       "ev": 0.0015,
+       "kelly": 0.0015,
+       "n_books": 3
       },
       {
        "side": "under",
-       "label": "Under 215.5",
-       "line": 215.5,
-       "model_p": 0.2874,
-       "market_p": 0.4892,
-       "blend_p": 0.3681,
-       "edge": -0.1211,
+       "label": "Under 208.5",
+       "line": 208.5,
+       "model_p": 0.4756,
+       "market_p": 0.5026,
+       "blend_p": 0.4864,
+       "edge": -0.0162,
        "best_price": 1.9,
-       "best_book": "SportsBet",
-       "ev": -0.3006,
+       "best_book": "PlayUp",
+       "ev": -0.0758,
        "kelly": 0.0,
-       "n_books": 2
+       "n_books": 3
       }
      ],
      "pick": {
       "side": "over",
-      "label": "Over 215.5",
-      "line": 215.5,
-      "verdict": "No pick",
-      "edge": 0.1211,
-      "ev": 0.1627,
-      "price": 1.84,
+      "label": "Over 208.5",
+      "line": 208.5,
+      "verdict": "Lean",
+      "edge": 0.0162,
+      "ev": 0.0015,
+      "price": 1.95,
+      "book": "TAB",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.3689,
+     "spread": 4.5,
+     "total": 208.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.3689,
+     "spread": 4.5,
+     "total": 208.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937108",
+   "tip_utc": "2026-12-11T00:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 10:00am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 7:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "ORL",
+    "name": "Orlando Magic",
+    "colors": [
+     "#0077C0",
+     "#C4CED4"
+    ],
+    "stats": {
+     "record": "11-10",
+     "last10": "7-3",
+     "last10_margin": 3.0,
+     "pace": 98.4,
+     "ortg": 109.9,
+     "drtg": 111.4,
+     "adj_off": -2.7,
+     "adj_def": 2.5,
+     "adj_net": -0.2,
+     "games": 21
+    },
+    "injuries": [
+     {
+      "name": "Izaiyah Nelson",
+      "status": "out",
+      "detail": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Noah Penda",
+      "status": "out",
+      "detail": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Jonathan Isaac",
+      "status": "out",
+      "detail": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Paolo Banchero",
+      "status": "out",
+      "detail": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+      "impact": -0.0,
+      "exp_min": 33.5,
+      "note": "Out for a while - already reflected in team ratings"
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Franz Wagner",
+      "note": ""
+     },
+     {
+      "name": "Wendell Carter Jr.",
+      "note": ""
+     },
+     {
+      "name": "Goga Bitadze",
+      "note": ""
+     },
+     {
+      "name": "Desmond Bane",
+      "note": ""
+     },
+     {
+      "name": "Jalen Suggs",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Franz Wagner",
+      "jersey": "22",
+      "mpg": 36.7,
+      "onoff": 15.57,
+      "impact": 6.65,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Desmond Bane",
+      "jersey": "3",
+      "mpg": 34.4,
+      "onoff": 7.65,
+      "impact": 2.94,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Paolo Banchero",
+      "jersey": "5",
+      "mpg": 33.5,
+      "onoff": -13.77,
+      "impact": -0.97,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports."
+     },
+     {
+      "name": "Anthony Black",
+      "jersey": "0",
+      "mpg": 33,
+      "onoff": 0.29,
+      "impact": 0.1,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Wendell Carter Jr.",
+      "jersey": "34",
+      "mpg": 32.3,
+      "onoff": 5.08,
+      "impact": 1.81,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tristan da Silva",
+      "jersey": "23",
+      "mpg": 30.1,
+      "onoff": 6.57,
+      "impact": 2.0,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jalen Suggs",
+      "jersey": "4",
+      "mpg": 27.3,
+      "onoff": -3.58,
+      "impact": -0.78,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Goga Bitadze",
+      "jersey": "35",
+      "mpg": 18.3,
+      "onoff": 9.11,
+      "impact": 1.16,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jase Richardson",
+      "jersey": "11",
+      "mpg": 14.7,
+      "onoff": -6.72,
+      "impact": -0.6,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Nikola Vucevic",
+      "jersey": "9",
+      "mpg": 14.6,
+      "onoff": -13.05,
+      "impact": -1.09,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jevon Carter",
+      "jersey": "2",
+      "mpg": 13.5,
+      "onoff": -5.27,
+      "impact": -0.4,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kevin Porter Jr.",
+      "jersey": "7",
+      "mpg": 13.5,
+      "onoff": 16.12,
+      "impact": 0.2,
+      "played_share": 0.13,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jamal Cain",
+      "jersey": "8",
+      "mpg": 13.3,
+      "onoff": -19.1,
+      "impact": -1.49,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -0.42
+   },
+   "away": {
+    "abbr": "CHI",
+    "name": "Chicago Bulls",
+    "colors": [
+     "#CE1141",
+     "#000000"
+    ],
+    "stats": {
+     "record": "8-14",
+     "last10": "5-5",
+     "last10_margin": -0.7,
+     "pace": 104.2,
+     "ortg": 110.0,
+     "drtg": 116.2,
+     "adj_off": 1.6,
+     "adj_def": -6.4,
+     "adj_net": -4.8,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Josh Giddey",
+      "status": "questionable",
+      "detail": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
+      "impact": 0.3,
+      "exp_min": 29.2,
+      "note": ""
+     },
+     {
+      "name": "Caleb Wilson",
+      "status": "out",
+      "detail": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
+      "impact": 0.39,
+      "exp_min": 23,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Jalen Smith",
+      "note": ""
+     },
+     {
+      "name": "Isaac Okoro",
+      "note": ""
+     },
+     {
+      "name": "Matas Buzelis",
+      "note": ""
+     },
+     {
+      "name": "Buddy Hield",
+      "note": ""
+     },
+     {
+      "name": "Tre Jones",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Matas Buzelis",
+      "jersey": "14",
+      "mpg": 30,
+      "onoff": -11.17,
+      "impact": -3.56,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Josh Giddey",
+      "jersey": "3",
+      "mpg": 29.2,
+      "onoff": -2.78,
+      "impact": -0.83,
+      "played_share": 0.87,
+      "status": "questionable",
+      "detail": "Giddey (hamstring) is probable for Thursday's game against Orlando."
+     },
+     {
+      "name": "Isaac Okoro",
+      "jersey": "35",
+      "mpg": 27.3,
+      "onoff": -9.0,
+      "impact": -2.41,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jalen Smith",
+      "jersey": "25",
+      "mpg": 26,
+      "onoff": -2.55,
+      "impact": -0.62,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Buddy Hield",
+      "jersey": "7",
+      "mpg": 23.3,
+      "onoff": -0.09,
+      "impact": -0.02,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Caleb Wilson",
+      "jersey": "8",
+      "mpg": 23,
+      "onoff": -12.04,
+      "impact": -1.95,
+      "played_share": 0.2,
+      "status": "out",
+      "detail": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports."
+     },
+     {
+      "name": "Tre Jones",
+      "jersey": "30",
+      "mpg": 21.4,
+      "onoff": 0.58,
+      "impact": 0.11,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Nic Claxton",
+      "jersey": "9",
+      "mpg": 20.5,
+      "onoff": 8.12,
+      "impact": 1.01,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Patrick Williams",
+      "jersey": "44",
+      "mpg": 19.7,
+      "onoff": 17.23,
+      "impact": 2.33,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jordan Hawkins",
+      "jersey": "15",
+      "mpg": 16.8,
+      "onoff": 15.32,
+      "impact": 1.34,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jaylin Sellers",
+      "jersey": "22",
+      "mpg": 16,
+      "onoff": 11.51,
+      "impact": 0.52,
+      "played_share": 0.27,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Zach Collins",
+      "jersey": "12",
+      "mpg": 13.6,
+      "onoff": 1.93,
+      "impact": 0.11,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Noa Essengue",
+      "jersey": "2",
+      "mpg": 13.3,
+      "onoff": 9.22,
+      "impact": 0.81,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 1.29
+   },
+   "projection": {
+    "base_margin": 5.9,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "ORL injuries / lineup",
+      "pts": -0.42,
+      "favours": "CHI",
+      "size": 0.42
+     },
+     {
+      "label": "CHI injuries / lineup",
+      "pts": -1.29,
+      "favours": "CHI",
+      "size": 1.29
+     }
+    ],
+    "margin": 4.18,
+    "total": 228.5,
+    "home_pts": 116.4,
+    "away_pts": 112.2,
+    "margin_lo": -11.8,
+    "margin_hi": 20.2,
+    "total_lo": 205.5,
+    "total_hi": 251.6,
+    "home_win_p": 0.6311,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "ORL",
+       "line": null,
+       "model_p": 0.631,
+       "market_p": 0.732,
+       "blend_p": 0.6714,
+       "edge": -0.0606,
+       "best_price": 1.34,
+       "best_book": "Betfair",
+       "ev": -0.1004,
+       "kelly": 0.0,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "CHI",
+       "line": null,
+       "model_p": 0.369,
+       "market_p": 0.268,
+       "blend_p": 0.3286,
+       "edge": 0.0606,
+       "best_price": 3.85,
+       "best_book": "Betfair",
+       "ev": 0.2653,
+       "kelly": 0.0931,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "CHI",
+      "line": null,
+      "verdict": "Value bet",
+      "edge": 0.0606,
+      "ev": 0.2653,
+      "price": 3.85,
+      "book": "Betfair",
+      "stake_pct": 0.0096,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "ORL -8.5",
+       "line": -8.5,
+       "model_p": 0.3648,
+       "market_p": 0.4901,
+       "blend_p": 0.4149,
+       "edge": -0.0752,
+       "best_price": 1.95,
+       "best_book": "PointsBet (AU)",
+       "ev": -0.1909,
+       "kelly": 0.0,
+       "n_books": 4
+      },
+      {
+       "side": "away",
+       "label": "CHI +8.5",
+       "line": 8.5,
+       "model_p": 0.6352,
+       "market_p": 0.5099,
+       "blend_p": 0.5851,
+       "edge": 0.0752,
+       "best_price": 1.9,
+       "best_book": "TAB",
+       "ev": 0.1116,
+       "kelly": 0.1241,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "CHI +8.5",
+      "line": 8.5,
+      "verdict": "Lean",
+      "edge": 0.0752,
+      "ev": 0.1116,
+      "price": 1.9,
+      "book": "TAB",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 220.5",
+       "line": 220.5,
+       "model_p": 0.6716,
+       "market_p": 0.5,
+       "blend_p": 0.603,
+       "edge": 0.103,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": 0.1457,
+       "kelly": 0.1619,
+       "n_books": 5
+      },
+      {
+       "side": "under",
+       "label": "Under 220.5",
+       "line": 220.5,
+       "model_p": 0.3284,
+       "market_p": 0.5,
+       "blend_p": 0.397,
+       "edge": -0.103,
+       "best_price": 1.91,
+       "best_book": "PlayUp",
+       "ev": -0.2417,
+       "kelly": 0.0,
+       "n_books": 5
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 220.5",
+      "line": 220.5,
+      "verdict": "Lean",
+      "edge": 0.103,
+      "ev": 0.1457,
+      "price": 1.9,
       "book": "SportsBet",
       "stake_pct": 0.0,
-      "reason": "Game has started"
+      "reason": "another bet on this game was stronger"
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.732,
+     "spread": -8.5,
+     "total": 220.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.732,
+     "spread": -8.5,
+     "total": 220.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937109",
+   "tip_utc": "2026-12-11T00:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 10:00am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 7:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "WSH",
+    "name": "Washington Wizards",
+    "colors": [
+     "#002B5C",
+     "#E31837"
+    ],
+    "stats": {
+     "record": "8-15",
+     "last10": "4-6",
+     "last10_margin": -6.9,
+     "pace": 100.5,
+     "ortg": 109.6,
+     "drtg": 115.8,
+     "adj_off": -1.0,
+     "adj_def": -4.8,
+     "adj_net": -5.8,
+     "games": 23
+    },
+    "injuries": [
+     {
+      "name": "Tristan Vukcevic",
+      "status": "out",
+      "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Felix Okpara",
+      "status": "out",
+      "detail": "Okpara (illness) is available for Friday's game against Toronto.",
+      "impact": -0.0,
+      "exp_min": 2,
+      "note": ""
+     },
+     {
+      "name": "Justin Champagnie",
+      "status": "out",
+      "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
+      "impact": 0.0,
+      "exp_min": 18.5,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Jamir Watkins",
+      "status": "out",
+      "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Anthony Davis",
+      "note": ""
+     },
+     {
+      "name": "AJ Dybantsa",
+      "note": ""
+     },
+     {
+      "name": "Kyshawn George",
+      "note": ""
+     },
+     {
+      "name": "Alex Sarr",
+      "note": ""
+     },
+     {
+      "name": "Trae Young",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Anthony Davis",
+      "jersey": "23",
+      "mpg": 35.9,
+      "onoff": 12.64,
+      "impact": 5.08,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "AJ Dybantsa",
+      "jersey": "4",
+      "mpg": 35.5,
+      "onoff": 0.44,
+      "impact": 0.17,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kyshawn George",
+      "jersey": "18",
+      "mpg": 34.5,
+      "onoff": 7.89,
+      "impact": 3.2,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Trae Young",
+      "jersey": "3",
+      "mpg": 33.2,
+      "onoff": 5.04,
+      "impact": 1.97,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Alex Sarr",
+      "jersey": "20",
+      "mpg": 26.7,
+      "onoff": -0.62,
+      "impact": -0.17,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bilal Coulibaly",
+      "jersey": "0",
+      "mpg": 23.4,
+      "onoff": -10.51,
+      "impact": -2.44,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tre Johnson",
+      "jersey": "12",
+      "mpg": 19.1,
+      "onoff": -1.36,
+      "impact": -0.22,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Justin Champagnie",
+      "jersey": "9",
+      "mpg": 18.5,
+      "onoff": 35.82,
+      "impact": 1.52,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+     },
+     {
+      "name": "Khris Middleton",
+      "jersey": "22",
+      "mpg": 15.3,
+      "onoff": -8.73,
+      "impact": -0.75,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Will Riley",
+      "jersey": "27",
+      "mpg": 11.4,
+      "onoff": -12.2,
+      "impact": -0.69,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Deandre Ayton",
+      "jersey": "8",
+      "mpg": 10.7,
+      "onoff": -10.06,
+      "impact": -0.7,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tre Mann",
+      "jersey": "1",
+      "mpg": 6,
+      "onoff": -13.46,
+      "impact": -0.14,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Felix Okpara",
+      "jersey": "34",
+      "mpg": 2,
+      "onoff": 54.49,
+      "impact": 0.02,
+      "played_share": 0.07,
+      "status": "out",
+      "detail": "Okpara (illness) is available for Friday's game against Toronto."
+     }
+    ],
+    "injury_adj": 0.43
+   },
+   "away": {
+    "abbr": "IND",
+    "name": "Indiana Pacers",
+    "colors": [
+     "#002D62",
+     "#FDBB30"
+    ],
+    "stats": {
+     "record": "9-14",
+     "last10": "4-6",
+     "last10_margin": -0.5,
+     "pace": 101.6,
+     "ortg": 111.5,
+     "drtg": 112.9,
+     "adj_off": 0.3,
+     "adj_def": -1.7,
+     "adj_net": -1.4,
+     "games": 23
+    },
+    "injuries": [
+     {
+      "name": "Quenton Jackson",
+      "status": "out",
+      "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+      "impact": -0.53,
+      "exp_min": 20.5,
+      "note": ""
+     },
+     {
+      "name": "Johnny Furphy",
+      "status": "out",
+      "detail": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Ben Sheppard",
+      "status": "out",
+      "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
+      "impact": -0.0,
+      "exp_min": 12.0,
+      "note": "Out for a while - already reflected in team ratings"
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Pascal Siakam",
+      "note": ""
+     },
+     {
+      "name": "Ivica Zubac",
+      "note": ""
+     },
+     {
+      "name": "Andrew Nembhard",
+      "note": ""
+     },
+     {
+      "name": "Aaron Nesmith",
+      "note": ""
+     },
+     {
+      "name": "Tyrese Haliburton",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Andrew Nembhard",
+      "jersey": "2",
+      "mpg": 32.3,
+      "onoff": 4.21,
+      "impact": 1.43,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Pascal Siakam",
+      "jersey": "43",
+      "mpg": 31.5,
+      "onoff": 4.16,
+      "impact": 1.47,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Aaron Nesmith",
+      "jersey": "23",
+      "mpg": 30.5,
+      "onoff": -8.29,
+      "impact": -2.55,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kelly Oubre Jr.",
+      "jersey": "10",
+      "mpg": 26.7,
+      "onoff": -0.77,
+      "impact": -0.2,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ivica Zubac",
+      "jersey": "40",
+      "mpg": 25.6,
+      "onoff": -5.04,
+      "impact": -1.15,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Quenton Jackson",
+      "jersey": "29",
+      "mpg": 20.5,
+      "onoff": 3.41,
+      "impact": 0.61,
+      "played_share": 0.87,
+      "status": "out",
+      "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
+     },
+     {
+      "name": "Obi Toppin",
+      "jersey": "1",
+      "mpg": 19.3,
+      "onoff": 0.89,
+      "impact": 0.14,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tyrese Haliburton",
+      "jersey": "0",
+      "mpg": 18.5,
+      "onoff": 16.06,
+      "impact": 1.36,
+      "played_share": 0.13,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Braden Smith",
+      "jersey": "3",
+      "mpg": 16.8,
+      "onoff": -1.43,
+      "impact": -0.14,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "T.J. McConnell",
+      "jersey": "9",
+      "mpg": 14.3,
+      "onoff": -14.21,
+      "impact": -0.81,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jalen Slawson",
+      "jersey": "18",
+      "mpg": 12.6,
+      "onoff": 7.38,
+      "impact": 0.62,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jarace Walker",
+      "jersey": "5",
+      "mpg": 12,
+      "onoff": -5.7,
+      "impact": -0.52,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ben Sheppard",
+      "jersey": "26",
+      "mpg": 12.0,
+      "onoff": -6.68,
+      "impact": -0.03,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
+     }
+    ],
+    "injury_adj": 0.27
+   },
+   "projection": {
+    "base_margin": -3.05,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "WSH injuries / lineup",
+      "pts": 0.43,
+      "favours": "WSH",
+      "size": 0.43
+     },
+     {
+      "label": "IND injuries / lineup",
+      "pts": -0.27,
+      "favours": "IND",
+      "size": 0.27
+     }
+    ],
+    "margin": -2.9,
+    "total": 231.4,
+    "home_pts": 114.3,
+    "away_pts": 117.2,
+    "margin_lo": -18.9,
+    "margin_hi": 13.1,
+    "total_lo": 208.4,
+    "total_hi": 254.5,
+    "home_win_p": 0.4084,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "WSH",
+       "line": null,
+       "model_p": 0.4083,
+       "market_p": 0.3627,
+       "blend_p": 0.3901,
+       "edge": 0.0273,
+       "best_price": 2.74,
+       "best_book": "Betfair",
+       "ev": 0.0688,
+       "kelly": 0.0395,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "IND",
+       "line": null,
+       "model_p": 0.5917,
+       "market_p": 0.6373,
+       "blend_p": 0.6099,
+       "edge": -0.0273,
+       "best_price": 1.56,
+       "best_book": "Betfair",
+       "ev": -0.0485,
+       "kelly": 0.0,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "WSH",
+      "line": null,
+      "verdict": "Lean",
+      "edge": 0.0273,
+      "ev": 0.0688,
+      "price": 2.74,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "WSH +5.5",
+       "line": 5.5,
+       "model_p": 0.5824,
+       "market_p": 0.502,
+       "blend_p": 0.5502,
+       "edge": 0.0483,
+       "best_price": 1.93,
+       "best_book": "Unibet",
+       "ev": 0.0619,
+       "kelly": 0.0666,
+       "n_books": 4
+      },
+      {
+       "side": "away",
+       "label": "IND -5.5",
+       "line": -5.5,
+       "model_p": 0.4176,
+       "market_p": 0.498,
+       "blend_p": 0.4498,
+       "edge": -0.0483,
+       "best_price": 1.95,
+       "best_book": "SportsBet",
+       "ev": -0.1229,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "WSH +5.5",
+      "line": 5.5,
+      "verdict": "Value bet",
+      "edge": 0.0483,
+      "ev": 0.0619,
+      "price": 1.93,
+      "book": "Unibet",
+      "stake_pct": 0.008,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 232.5",
+       "line": 232.5,
+       "model_p": 0.4756,
+       "market_p": 0.5,
+       "blend_p": 0.4854,
+       "edge": -0.0146,
+       "best_price": 1.91,
+       "best_book": "SportsBet",
+       "ev": -0.0729,
+       "kelly": 0.0,
+       "n_books": 5
+      },
+      {
+       "side": "under",
+       "label": "Under 232.5",
+       "line": 232.5,
+       "model_p": 0.5244,
+       "market_p": 0.5,
+       "blend_p": 0.5146,
+       "edge": 0.0146,
+       "best_price": 1.92,
+       "best_book": "TABtouch",
+       "ev": -0.0119,
+       "kelly": 0.0,
+       "n_books": 5
+      }
+     ],
+     "pick": {
+      "side": "under",
+      "label": "Under 232.5",
+      "line": 232.5,
+      "verdict": "Pass",
+      "edge": 0.0146,
+      "ev": -0.0119,
+      "price": 1.92,
+      "book": "TABtouch",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.3627,
+     "spread": 5.5,
+     "total": 232.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.3627,
+     "spread": 5.5,
+     "total": 232.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401938680",
+   "tip_utc": "2026-12-11T00:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 10:00am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 7:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "colors": [
+     "#006BB6",
+     "#ED174C"
+    ],
+    "stats": {
+     "record": "18-6",
+     "last10": "7-3",
+     "last10_margin": 0.9,
+     "pace": 100.0,
+     "ortg": 112.9,
+     "drtg": 111.3,
+     "adj_off": 0.1,
+     "adj_def": 0.5,
+     "adj_net": 0.6,
+     "games": 24
+    },
+    "injuries": [
+     {
+      "name": "Jaylen Brown",
+      "status": "out",
+      "detail": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
+      "impact": -0.34,
+      "exp_min": 30.2,
+      "note": ""
+     },
+     {
+      "name": "Adem Bona",
+      "status": "questionable",
+      "detail": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
+      "impact": -0.04,
+      "exp_min": 15.6,
+      "note": ""
+     },
+     {
+      "name": "Ariel Hukporti",
+      "status": "out",
+      "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Dean Wade",
+      "status": "out",
+      "detail": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
+      "impact": 0.08,
+      "exp_min": 27.1,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "LeBron James",
+      "note": ""
+     },
+     {
+      "name": "Dominick Barlow",
+      "note": ""
+     },
+     {
+      "name": "Joel Embiid",
+      "note": ""
+     },
+     {
+      "name": "Tyrese Maxey",
+      "note": ""
+     },
+     {
+      "name": "VJ Edgecombe",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Tyrese Maxey",
+      "jersey": "0",
+      "mpg": 34.4,
+      "onoff": 1.08,
+      "impact": 0.45,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "VJ Edgecombe",
+      "jersey": "77",
+      "mpg": 34.4,
+      "onoff": 17.14,
+      "impact": 6.96,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "LeBron James",
+      "jersey": "23",
+      "mpg": 32.6,
+      "onoff": 1.67,
+      "impact": 0.56,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Joel Embiid",
+      "jersey": "21",
+      "mpg": 31.3,
+      "onoff": 12.45,
+      "impact": 3.87,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jaylen Brown",
+      "jersey": "7",
+      "mpg": 30.2,
+      "onoff": 2.18,
+      "impact": 0.65,
+      "played_share": 0.53,
+      "status": "out",
+      "detail": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports."
+     },
+     {
+      "name": "Dean Wade",
+      "jersey": "45",
+      "mpg": 27.1,
+      "onoff": -0.66,
+      "impact": -0.15,
+      "played_share": 0.53,
+      "status": "out",
+      "detail": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons."
+     },
+     {
+      "name": "Kentavious Caldwell-Pope",
+      "jersey": "1",
+      "mpg": 24.7,
+      "onoff": -2.91,
+      "impact": -0.73,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Anfernee Simons",
+      "jersey": "5",
+      "mpg": 21.3,
+      "onoff": -1.81,
+      "impact": -0.38,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Dominick Barlow",
+      "jersey": "25",
+      "mpg": 19.3,
+      "onoff": 10.16,
+      "impact": 0.66,
+      "played_share": 0.4,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jabari Walker",
+      "jersey": "33",
+      "mpg": 18,
+      "onoff": -1.59,
+      "impact": -0.2,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Adem Bona",
+      "jersey": "30",
+      "mpg": 15.6,
+      "onoff": -13.26,
+      "impact": -1.22,
+      "played_share": 0.47,
+      "status": "questionable",
+      "detail": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports."
+     },
+     {
+      "name": "Rayan Rupert",
+      "jersey": "12",
+      "mpg": 12.3,
+      "onoff": -37.35,
+      "impact": -0.59,
+      "played_share": 0.2,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Justin Edwards",
+      "jersey": "11",
+      "mpg": 9.5,
+      "onoff": -11.31,
+      "impact": -0.27,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 0.56
+   },
+   "away": {
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "colors": [
+     "#C8102E",
+     "#1D42BA"
+    ],
+    "stats": {
+     "record": "14-8",
+     "last10": "6-4",
+     "last10_margin": 4.5,
+     "pace": 99.1,
+     "ortg": 112.1,
+     "drtg": 107.1,
+     "adj_off": -1.4,
+     "adj_def": 5.3,
+     "adj_net": 3.9,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Paul Reed",
+      "status": "out",
+      "detail": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+      "impact": -3.01,
+      "exp_min": 24.4,
+      "note": ""
+     },
+     {
+      "name": "Javonte Green",
+      "status": "out",
+      "detail": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+      "impact": -0.44,
+      "exp_min": 18.2,
+      "note": ""
+     },
+     {
+      "name": "Jalen Duren",
+      "status": "out",
+      "detail": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
+      "impact": 0.0,
+      "exp_min": 19.0,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Taurean Prince",
+      "status": "out",
+      "detail": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
+      "impact": 0.01,
+      "exp_min": 8,
+      "note": ""
+     },
+     {
+      "name": "Cade Cunningham",
+      "status": "out",
+      "detail": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
+      "impact": 0.86,
+      "exp_min": 37,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Duncan Robinson",
+      "note": ""
+     },
+     {
+      "name": "John Collins",
+      "note": ""
+     },
+     {
+      "name": "Isaiah Joe",
+      "note": ""
+     },
+     {
+      "name": "Ausar Thompson",
+      "note": ""
+     },
+     {
+      "name": "Daniss Jenkins",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Cade Cunningham",
+      "jersey": "2",
+      "mpg": 37,
+      "onoff": -4.5,
+      "impact": -1.62,
+      "played_share": 0.53,
+      "status": "out",
+      "detail": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports."
+     },
+     {
+      "name": "Daniss Jenkins",
+      "jersey": "24",
+      "mpg": 34.6,
+      "onoff": 6.68,
+      "impact": 2.57,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ausar Thompson",
+      "jersey": "9",
+      "mpg": 31.4,
+      "onoff": -4.8,
+      "impact": -1.61,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kevin Huerter",
+      "jersey": "27",
+      "mpg": 30.6,
+      "onoff": -0.88,
+      "impact": -0.27,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Duncan Robinson",
+      "jersey": "55",
+      "mpg": 29.2,
+      "onoff": 8.72,
+      "impact": 2.26,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Isaiah Joe",
+      "jersey": "17",
+      "mpg": 27.7,
+      "onoff": -1.57,
+      "impact": -0.29,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "John Collins",
+      "jersey": "20",
+      "mpg": 25.9,
+      "onoff": -13.6,
+      "impact": -3.56,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Paul Reed",
+      "jersey": "7",
+      "mpg": 24.4,
+      "onoff": 13.56,
+      "impact": 3.23,
+      "played_share": 0.93,
+      "status": "out",
+      "detail": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
+     },
+     {
+      "name": "Jalen Duren",
+      "jersey": "0",
+      "mpg": 19.0,
+      "onoff": 9.28,
+      "impact": 0.22,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports."
+     },
+     {
+      "name": "Javonte Green",
+      "jersey": "31",
+      "mpg": 18.2,
+      "onoff": 2.89,
+      "impact": 0.44,
+      "played_share": 1.0,
+      "status": "out",
+      "detail": "Green (groin) has been ruled out for Thursday's game against the 76ers."
+     },
+     {
+      "name": "Ronald Holland II",
+      "jersey": "5",
+      "mpg": 16.1,
+      "onoff": -8.48,
+      "impact": -0.96,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Elijah Harkless",
+      "jersey": "94",
+      "mpg": 12.9,
+      "onoff": 15.77,
+      "impact": 0.7,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Chaz Lanier",
+      "jersey": "8",
+      "mpg": 11.4,
+      "onoff": 10.0,
+      "impact": 0.35,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -1.67
+   },
+   "projection": {
+    "base_margin": -1.91,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "PHI injuries / lineup",
+      "pts": 0.56,
+      "favours": "PHI",
+      "size": 0.56
+     },
+     {
+      "label": "DET injuries / lineup",
+      "pts": 1.67,
+      "favours": "PHI",
+      "size": 1.67
+     }
+    ],
+    "margin": 0.31,
+    "total": 218.2,
+    "home_pts": 109.2,
+    "away_pts": 108.9,
+    "margin_lo": -15.7,
+    "margin_hi": 16.3,
+    "total_lo": 195.1,
+    "total_hi": 241.2,
+    "home_win_p": 0.5098,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "PHI",
+       "line": null,
+       "model_p": 0.5099,
+       "market_p": 0.6386,
+       "blend_p": 0.5614,
+       "edge": -0.0772,
+       "best_price": 1.53,
+       "best_book": "Betfair",
+       "ev": -0.1411,
+       "kelly": 0.0,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "DET",
+       "line": null,
+       "model_p": 0.4901,
+       "market_p": 0.3614,
+       "blend_p": 0.4386,
+       "edge": 0.0772,
+       "best_price": 2.84,
+       "best_book": "Betfair",
+       "ev": 0.2457,
+       "kelly": 0.1336,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "DET",
+      "line": null,
+      "verdict": "Value bet",
+      "edge": 0.0772,
+      "ev": 0.2457,
+      "price": 2.84,
+      "book": "Betfair",
+      "stake_pct": 0.0096,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "PHI -5.5",
+       "line": -5.5,
+       "model_p": 0.339,
+       "market_p": 0.5,
+       "blend_p": 0.4034,
+       "edge": -0.0966,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": -0.2335,
+       "kelly": 0.0,
+       "n_books": 4
+      },
+      {
+       "side": "away",
+       "label": "DET +5.5",
+       "line": 5.5,
+       "model_p": 0.661,
+       "market_p": 0.5,
+       "blend_p": 0.5966,
+       "edge": 0.0966,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": 0.1335,
+       "kelly": 0.1484,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "DET +5.5",
+      "line": 5.5,
+      "verdict": "Lean",
+      "edge": 0.0966,
+      "ev": 0.1335,
+      "price": 1.9,
+      "book": "SportsBet",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 214.5",
+       "line": 214.5,
+       "model_p": 0.5814,
+       "market_p": 0.5,
+       "blend_p": 0.5489,
+       "edge": 0.0489,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": 0.0428,
+       "kelly": 0.0476,
+       "n_books": 4
+      },
+      {
+       "side": "under",
+       "label": "Under 214.5",
+       "line": 214.5,
+       "model_p": 0.4186,
+       "market_p": 0.5,
+       "blend_p": 0.4511,
+       "edge": -0.0489,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": -0.1428,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 214.5",
+      "line": 214.5,
+      "verdict": "Lean",
+      "edge": 0.0489,
+      "ev": 0.0428,
+      "price": 1.9,
+      "book": "SportsBet",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.6386,
+     "spread": -5.5,
+     "total": 214.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.6386,
+     "spread": -5.5,
+     "total": 214.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937110",
+   "tip_utc": "2026-12-11T00:30:00+00:00",
+   "tip_local": "Fri 11 Dec, 10:30am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 7:30 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "BKN",
+    "name": "Brooklyn Nets",
+    "colors": [
+     "#111111",
+     "#777D84"
+    ],
+    "stats": {
+     "record": "7-15",
+     "last10": "4-6",
+     "last10_margin": -5.8,
+     "pace": 100.1,
+     "ortg": 110.7,
+     "drtg": 116.8,
+     "adj_off": -1.9,
+     "adj_def": -3.3,
+     "adj_net": -5.2,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Nolan Traore",
+      "status": "out",
+      "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+      "impact": 0.6,
+      "exp_min": 23.1,
+      "note": ""
+     },
+     {
+      "name": "Moritz Wagner",
+      "status": "out",
+      "detail": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+      "impact": 0.94,
+      "exp_min": 15.9,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Julius Randle",
+      "note": ""
+     },
+     {
+      "name": "Michael Porter Jr.",
+      "note": ""
+     },
+     {
+      "name": "Danny Wolf",
+      "note": ""
+     },
+     {
+      "name": "Day'Ron Sharpe",
+      "note": ""
+     },
+     {
+      "name": "Mikel Brown Jr.",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Michael Porter Jr.",
+      "jersey": "17",
+      "mpg": 34,
+      "onoff": 9.94,
+      "impact": 3.8,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Julius Randle",
+      "jersey": "30",
+      "mpg": 33.2,
+      "onoff": 7.12,
+      "impact": 2.71,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Day'Ron Sharpe",
+      "jersey": "20",
+      "mpg": 25.9,
+      "onoff": 15.32,
+      "impact": 3.95,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Mikel Brown Jr.",
+      "jersey": "0",
+      "mpg": 25.1,
+      "onoff": 1.8,
+      "impact": 0.4,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Danny Wolf",
+      "jersey": "2",
+      "mpg": 24.7,
+      "onoff": 10.4,
+      "impact": 2.14,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Nolan Traore",
+      "jersey": "10",
+      "mpg": 23.1,
+      "onoff": -7.82,
+      "impact": -1.29,
+      "played_share": 0.47,
+      "status": "out",
+      "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+     },
+     {
+      "name": "Egor Demin",
+      "jersey": "8",
+      "mpg": 22.9,
+      "onoff": 2.89,
+      "impact": 0.52,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Noah Clowney",
+      "jersey": "21",
+      "mpg": 22.5,
+      "onoff": -10.48,
+      "impact": -2.21,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Keon Ellis",
+      "jersey": "1",
+      "mpg": 17.3,
+      "onoff": 0.12,
+      "impact": 0.02,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Moritz Wagner",
+      "jersey": "13",
+      "mpg": 15.9,
+      "onoff": -13.13,
+      "impact": -1.42,
+      "played_share": 0.67,
+      "status": "out",
+      "detail": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans."
+     },
+     {
+      "name": "Grant Nelson",
+      "jersey": "16",
+      "mpg": 15.3,
+      "onoff": -8.28,
+      "impact": -0.4,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Terance Mann",
+      "jersey": "14",
+      "mpg": 10,
+      "onoff": 0.82,
+      "impact": 0.03,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Josh Minott",
+      "jersey": "00",
+      "mpg": 5.9,
+      "onoff": -17.5,
+      "impact": -0.25,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 1.66
+   },
+   "away": {
+    "abbr": "NO",
+    "name": "New Orleans Pelicans",
+    "colors": [
+     "#0C2340",
+     "#C8102E"
+    ],
+    "stats": {
+     "record": "7-17",
+     "last10": "3-7",
+     "last10_margin": -2.6,
+     "pace": 104.0,
+     "ortg": 110.0,
+     "drtg": 116.1,
+     "adj_off": 1.4,
+     "adj_def": -6.5,
+     "adj_net": -5.0,
+     "games": 24
+    },
+    "injuries": [
+     {
+      "name": "Bennedict Mathurin",
+      "status": "questionable",
+      "detail": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+      "impact": -0.19,
+      "exp_min": 12.2,
+      "note": ""
+     },
+     {
+      "name": "Julian Reese",
+      "status": "questionable",
+      "detail": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
+      "impact": -0.02,
+      "exp_min": 5.6,
+      "note": ""
+     },
+     {
+      "name": "Karlo Matkovic",
+      "status": "questionable",
+      "detail": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
+      "impact": 0.05,
+      "exp_min": 14.2,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Herbert Jones",
+      "note": ""
+     },
+     {
+      "name": "Zion Williamson",
+      "note": ""
+     },
+     {
+      "name": "Trey Murphy III",
+      "note": ""
+     },
+     {
+      "name": "Yves Missi",
+      "note": ""
+     },
+     {
+      "name": "Jeremiah Fears",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Zion Williamson",
+      "jersey": "1",
+      "mpg": 32.9,
+      "onoff": 16.21,
+      "impact": 5.97,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Trey Murphy III",
+      "jersey": "25",
+      "mpg": 32.6,
+      "onoff": -1.12,
+      "impact": -0.34,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jeremiah Fears",
+      "jersey": "0",
+      "mpg": 32.4,
+      "onoff": -0.12,
+      "impact": -0.05,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Saddiq Bey",
+      "jersey": "41",
+      "mpg": 32.2,
+      "onoff": 0.47,
+      "impact": 0.17,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jalen Green",
+      "jersey": "4",
+      "mpg": 28,
+      "onoff": 13.44,
+      "impact": 0.35,
+      "played_share": 0.07,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Herbert Jones",
+      "jersey": "2",
+      "mpg": 26.5,
+      "onoff": 11.3,
+      "impact": 2.98,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jordan Poole",
+      "jersey": "3",
+      "mpg": 24.1,
+      "onoff": -4.28,
+      "impact": -0.86,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Yves Missi",
+      "jersey": "21",
+      "mpg": 21.5,
+      "onoff": -3.83,
+      "impact": -0.51,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Derik Queen",
+      "jersey": "22",
+      "mpg": 21.3,
+      "onoff": -3.13,
+      "impact": -0.65,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Trendon Watford",
+      "jersey": "9",
+      "mpg": 19.5,
+      "onoff": 9.29,
+      "impact": 0.97,
+      "played_share": 0.4,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bryce McGowens",
+      "jersey": "11",
+      "mpg": 17.6,
+      "onoff": -0.23,
+      "impact": -0.02,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "DeAndre Jordan",
+      "jersey": "6",
+      "mpg": 16,
+      "onoff": 0.35,
+      "impact": 0.02,
+      "played_share": 0.27,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Karlo Matkovic",
+      "jersey": "17",
+      "mpg": 14.2,
+      "onoff": -1.7,
+      "impact": -0.18,
+      "played_share": 0.8,
+      "status": "questionable",
+      "detail": "Matkovic (Achilles) is probable for Thursday's game against the Nets."
+     }
+    ],
+    "injury_adj": 1.93
+   },
+   "projection": {
+    "base_margin": 1.12,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "BKN injuries / lineup",
+      "pts": 1.66,
+      "favours": "BKN",
+      "size": 1.66
+     },
+     {
+      "label": "NO injuries / lineup",
+      "pts": -1.93,
+      "favours": "NO",
+      "size": 1.93
+     }
+    ],
+    "margin": 0.85,
+    "total": 235.4,
+    "home_pts": 118.1,
+    "away_pts": 117.3,
+    "margin_lo": -15.2,
+    "margin_hi": 16.9,
+    "total_lo": 212.3,
+    "total_hi": 258.5,
+    "home_win_p": 0.527,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "BKN",
+       "line": null,
+       "model_p": 0.5271,
+       "market_p": 0.5078,
+       "blend_p": 0.5194,
+       "edge": 0.0116,
+       "best_price": 1.96,
+       "best_book": "Betfair",
+       "ev": 0.018,
+       "kelly": 0.0188,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "NO",
+       "line": null,
+       "model_p": 0.4729,
+       "market_p": 0.4922,
+       "blend_p": 0.4806,
+       "edge": -0.0116,
+       "best_price": 2.0,
+       "best_book": "Betfair",
+       "ev": -0.0388,
+       "kelly": 0.0,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "BKN",
+      "line": null,
+      "verdict": "Pass",
+      "edge": 0.0116,
+      "ev": 0.018,
+      "price": 1.96,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "BKN -1.5",
+       "line": -1.5,
+       "model_p": 0.4793,
+       "market_p": 0.4882,
+       "blend_p": 0.4828,
+       "edge": -0.0053,
+       "best_price": 2.0,
+       "best_book": "TAB",
+       "ev": -0.0344,
+       "kelly": 0.0,
+       "n_books": 4
+      },
+      {
+       "side": "away",
+       "label": "NO +1.5",
+       "line": 1.5,
+       "model_p": 0.5207,
+       "market_p": 0.5118,
+       "blend_p": 0.5172,
+       "edge": 0.0053,
+       "best_price": 1.87,
+       "best_book": "PointsBet (AU)",
+       "ev": -0.0329,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "NO +1.5",
+      "line": 1.5,
+      "verdict": "Pass",
+      "edge": 0.0053,
+      "ev": -0.0329,
+      "price": 1.87,
+      "book": "PointsBet (AU)",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 231.5",
+       "line": 231.5,
+       "model_p": 0.5858,
+       "market_p": 0.5,
+       "blend_p": 0.5515,
+       "edge": 0.0515,
+       "best_price": 1.93,
+       "best_book": "PlayUp",
+       "ev": 0.0643,
+       "kelly": 0.0692,
+       "n_books": 3
+      },
+      {
+       "side": "under",
+       "label": "Under 231.5",
+       "line": 231.5,
+       "model_p": 0.4142,
+       "market_p": 0.5,
+       "blend_p": 0.4485,
+       "edge": -0.0515,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": -0.1478,
+       "kelly": 0.0,
+       "n_books": 3
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 231.5",
+      "line": 231.5,
+      "verdict": "Value bet",
+      "edge": 0.0515,
+      "ev": 0.0643,
+      "price": 1.93,
+      "book": "PlayUp",
+      "stake_pct": 0.0083,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.5078,
+     "spread": -1.5,
+     "total": 231.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.5078,
+     "spread": -1.5,
+     "total": 231.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937111",
+   "tip_utc": "2026-12-11T00:30:00+00:00",
+   "tip_local": "Fri 11 Dec, 10:30am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 7:30 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "MIA",
+    "name": "Miami Heat",
+    "colors": [
+     "#98002E",
+     "#F9A01B"
+    ],
+    "stats": {
+     "record": "14-8",
+     "last10": "8-2",
+     "last10_margin": 3.7,
+     "pace": 103.4,
+     "ortg": 114.6,
+     "drtg": 114.5,
+     "adj_off": 5.1,
+     "adj_def": -4.9,
+     "adj_net": 0.3,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Giannis Antetokounmpo",
+      "status": "questionable",
+      "detail": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+      "impact": -1.26,
+      "exp_min": 32.8,
+      "note": ""
+     },
+     {
+      "name": "Klay Thompson",
+      "status": "questionable",
+      "detail": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+      "impact": -0.61,
+      "exp_min": 26.1,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Bobby Portis",
+      "note": ""
+     },
+     {
+      "name": "Bam Adebayo",
+      "note": ""
+     },
+     {
+      "name": "Klay Thompson",
+      "note": "questionable"
+     },
+     {
+      "name": "Davion Mitchell",
+      "note": ""
+     },
+     {
+      "name": "Pelle Larsson",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Davion Mitchell",
+      "jersey": "2",
+      "mpg": 36.9,
+      "onoff": 9.14,
+      "impact": 3.99,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bam Adebayo",
+      "jersey": "13",
+      "mpg": 34.5,
+      "onoff": 6.11,
+      "impact": 2.42,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Giannis Antetokounmpo",
+      "jersey": "7",
+      "mpg": 32.8,
+      "onoff": 9.68,
+      "impact": 3.43,
+      "played_share": 0.87,
+      "status": "questionable",
+      "detail": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports."
+     },
+     {
+      "name": "Pelle Larsson",
+      "jersey": "9",
+      "mpg": 27.1,
+      "onoff": -1.09,
+      "impact": -0.29,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Klay Thompson",
+      "jersey": "11",
+      "mpg": 26.1,
+      "onoff": 5.62,
+      "impact": 1.42,
+      "played_share": 0.93,
+      "status": "questionable",
+      "detail": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports."
+     },
+     {
+      "name": "Andrew Wiggins",
+      "jersey": "22",
+      "mpg": 24.3,
+      "onoff": -16.7,
+      "impact": -4.04,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ryan Conwell",
+      "jersey": "4",
+      "mpg": 24.1,
+      "onoff": 3.18,
+      "impact": 0.63,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bobby Portis",
+      "jersey": "95",
+      "mpg": 17.3,
+      "onoff": 8.22,
+      "impact": 1.21,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Nikola Jovic",
+      "jersey": "5",
+      "mpg": 14.4,
+      "onoff": -4.73,
+      "impact": -0.32,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Myron Gardner",
+      "jersey": "15",
+      "mpg": 13.1,
+      "onoff": -4.56,
+      "impact": -0.27,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Simone Fontecchio",
+      "jersey": "0",
+      "mpg": 12,
+      "onoff": -14.51,
+      "impact": -0.59,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Dru Smith",
+      "jersey": "12",
+      "mpg": 3.3,
+      "onoff": -6.03,
+      "impact": -0.04,
+      "played_share": 0.2,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Nick Richards",
+      "jersey": "8",
+      "mpg": 2.2,
+      "onoff": -21.79,
+      "impact": -0.03,
+      "played_share": 0.27,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -2.44
+   },
+   "away": {
+    "abbr": "CLE",
+    "name": "Cleveland Cavaliers",
+    "colors": [
+     "#860038",
+     "#FDBB30"
+    ],
+    "stats": {
+     "record": "10-13",
+     "last10": "4-6",
+     "last10_margin": -2.9,
+     "pace": 101.7,
+     "ortg": 114.5,
+     "drtg": 115.1,
+     "adj_off": 2.0,
+     "adj_def": -3.2,
+     "adj_net": -1.1,
+     "games": 23
+    },
+    "injuries": [
+     {
+      "name": "Meleek Thomas",
+      "status": "questionable",
+      "detail": "Thomas (illness) is questionable for Thursday's game in Miami.",
+      "impact": -0.31,
+      "exp_min": 23.4,
+      "note": ""
+     },
+     {
+      "name": "Norchad Omier",
+      "status": "out",
+      "detail": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+      "impact": -0.3,
+      "exp_min": 12.1,
+      "note": ""
+     },
+     {
+      "name": "Evan Mobley",
+      "status": "questionable",
+      "detail": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+      "impact": -0.15,
+      "exp_min": 30.5,
+      "note": ""
+     },
+     {
+      "name": "Nae'Qwan Tomlin",
+      "status": "out",
+      "detail": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Craig Porter Jr.",
+      "status": "out",
+      "detail": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+      "impact": 0.03,
+      "exp_min": 11,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Jarrett Allen",
+      "note": ""
+     },
+     {
+      "name": "James Harden",
+      "note": ""
+     },
+     {
+      "name": "Donovan Mitchell",
+      "note": ""
+     },
+     {
+      "name": "Peyton Watson",
+      "note": ""
+     },
+     {
+      "name": "Jaylon Tyson",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Donovan Mitchell",
+      "jersey": "45",
+      "mpg": 34.1,
+      "onoff": 0.92,
+      "impact": 0.36,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "James Harden",
+      "jersey": "1",
+      "mpg": 33.9,
+      "onoff": 2.87,
+      "impact": 1.1,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Evan Mobley",
+      "jersey": "4",
+      "mpg": 30.5,
+      "onoff": -2.57,
+      "impact": -0.64,
+      "played_share": 0.27,
+      "status": "questionable",
+      "detail": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+     },
+     {
+      "name": "Jarrett Allen",
+      "jersey": "31",
+      "mpg": 30.3,
+      "onoff": -2.23,
+      "impact": -0.68,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Peyton Watson",
+      "jersey": "8",
+      "mpg": 27.6,
+      "onoff": -1.63,
+      "impact": -0.44,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jaylon Tyson",
+      "jersey": "20",
+      "mpg": 26.2,
+      "onoff": 1.41,
+      "impact": 0.28,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Meleek Thomas",
+      "jersey": "15",
+      "mpg": 23.4,
+      "onoff": 3.5,
+      "impact": 0.71,
+      "played_share": 0.93,
+      "status": "questionable",
+      "detail": "Thomas (illness) is questionable for Thursday's game in Miami."
+     },
+     {
+      "name": "Sam Merrill",
+      "jersey": "5",
+      "mpg": 23.1,
+      "onoff": 3.52,
+      "impact": 0.68,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tyrese Proctor",
+      "jersey": "24",
+      "mpg": 22.8,
+      "onoff": -1.37,
+      "impact": -0.28,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Mario Hezonja",
+      "jersey": "33",
+      "mpg": 16.8,
+      "onoff": -9.91,
+      "impact": -1.37,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Thomas Bryant",
+      "jersey": "3",
+      "mpg": 15.6,
+      "onoff": 0.15,
+      "impact": 0.01,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Norchad Omier",
+      "jersey": "77",
+      "mpg": 12.1,
+      "onoff": 20.32,
+      "impact": 0.64,
+      "played_share": 0.47,
+      "status": "out",
+      "detail": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports."
+     },
+     {
+      "name": "Craig Porter Jr.",
+      "jersey": "9",
+      "mpg": 11,
+      "onoff": -0.89,
+      "impact": -0.04,
+      "played_share": 0.67,
+      "status": "out",
+      "detail": "Porter has been ruled out for Thursday's game in Miami due to an illness."
+     }
+    ],
+    "injury_adj": -0.5
+   },
+   "projection": {
+    "base_margin": 2.69,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "MIA injuries / lineup",
+      "pts": -2.44,
+      "favours": "CLE",
+      "size": 2.44
+     },
+     {
+      "label": "CLE injuries / lineup",
+      "pts": 0.5,
+      "favours": "MIA",
+      "size": 0.5
+     }
+    ],
+    "margin": 0.75,
+    "total": 240.0,
+    "home_pts": 120.4,
+    "away_pts": 119.6,
+    "margin_lo": -15.3,
+    "margin_hi": 16.8,
+    "total_lo": 217.0,
+    "total_hi": 263.1,
+    "home_win_p": 0.5238,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "MIA",
+       "line": null,
+       "model_p": 0.5239,
+       "market_p": 0.5288,
+       "blend_p": 0.5259,
+       "edge": -0.0029,
+       "best_price": 1.85,
+       "best_book": "Betfair",
+       "ev": -0.0271,
+       "kelly": 0.0,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "CLE",
+       "line": null,
+       "model_p": 0.4761,
+       "market_p": 0.4712,
+       "blend_p": 0.4741,
+       "edge": 0.0029,
+       "best_price": 2.14,
+       "best_book": "Betfair",
+       "ev": 0.0146,
+       "kelly": 0.0128,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "CLE",
+      "line": null,
+      "verdict": "Pass",
+      "edge": 0.0029,
+      "ev": 0.0146,
+      "price": 2.14,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "MIA -1.5",
+       "line": -1.5,
+       "model_p": 0.4761,
+       "market_p": 0.5,
+       "blend_p": 0.4856,
+       "edge": -0.0144,
+       "best_price": 1.91,
+       "best_book": "Unibet",
+       "ev": -0.0724,
+       "kelly": 0.0,
+       "n_books": 6
+      },
+      {
+       "side": "away",
+       "label": "CLE +1.5",
+       "line": 1.5,
+       "model_p": 0.5239,
+       "market_p": 0.5,
+       "blend_p": 0.5144,
+       "edge": 0.0144,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": -0.0227,
+       "kelly": 0.0,
+       "n_books": 6
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "CLE +1.5",
+      "line": 1.5,
+      "verdict": "Pass",
+      "edge": 0.0144,
+      "ev": -0.0227,
+      "price": 1.9,
+      "book": "SportsBet",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 235.5",
+       "line": 235.5,
+       "model_p": 0.5987,
+       "market_p": 0.5,
+       "blend_p": 0.5592,
+       "edge": 0.0592,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": 0.0625,
+       "kelly": 0.0695,
+       "n_books": 3
+      },
+      {
+       "side": "under",
+       "label": "Under 235.5",
+       "line": 235.5,
+       "model_p": 0.4013,
+       "market_p": 0.5,
+       "blend_p": 0.4408,
+       "edge": -0.0592,
+       "best_price": 1.91,
+       "best_book": "TABtouch",
+       "ev": -0.1581,
+       "kelly": 0.0,
+       "n_books": 3
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 235.5",
+      "line": 235.5,
+      "verdict": "Value bet",
+      "edge": 0.0592,
+      "ev": 0.0625,
+      "price": 1.9,
+      "book": "PointsBet (AU)",
+      "stake_pct": 0.0083,
+      "reason": ""
      }
     }
    ],
    "warnings": [
-    "Dylan Harper (SA) is questionable: worth ~1.0 pts. Re-check before tip-off."
+    "Giannis Antetokounmpo (MIA) is questionable: worth ~1.3 pts. Re-check before tip-off."
    ],
    "movement": {
     "open": {
-     "home_p": 0.252,
-     "spread": 8.5,
-     "total": 219.5,
-     "at": "2026-12-08T06:36:50.166057+00:00"
+     "home_p": 0.5288,
+     "spread": -1.5,
+     "total": 235.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
     },
     "now": {
-     "home_p": 0.0637,
-     "spread": 16.5,
-     "total": 215.5
+     "home_p": 0.5288,
+     "spread": -1.5,
+     "total": 235.5
     }
    },
-   "odds_updated": "2026-12-09T04:28:09Z"
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937112",
+   "tip_utc": "2026-12-11T01:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 11:00am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 8:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "MIL",
+    "name": "Milwaukee Bucks",
+    "colors": [
+     "#00471B",
+     "#EEE1C6"
+    ],
+    "stats": {
+     "record": "5-19",
+     "last10": "4-6",
+     "last10_margin": -3.8,
+     "pace": 101.4,
+     "ortg": 108.6,
+     "drtg": 118.0,
+     "adj_off": -0.9,
+     "adj_def": -5.1,
+     "adj_net": -6.0,
+     "games": 24
+    },
+    "injuries": [
+     {
+      "name": "Myles Turner",
+      "status": "out",
+      "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
+      "impact": 0.93,
+      "exp_min": 25,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Kyle Kuzma",
+      "note": ""
+     },
+     {
+      "name": "Jaime Jaquez Jr.",
+      "note": ""
+     },
+     {
+      "name": "Kel'el Ware",
+      "note": ""
+     },
+     {
+      "name": "Tyler Herro",
+      "note": ""
+     },
+     {
+      "name": "Ryan Rollins",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Tyler Herro",
+      "jersey": "11",
+      "mpg": 32.1,
+      "onoff": -1.78,
+      "impact": -0.64,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kyle Kuzma",
+      "jersey": "18",
+      "mpg": 27.8,
+      "onoff": -2.91,
+      "impact": -0.85,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ryan Rollins",
+      "jersey": "13",
+      "mpg": 27,
+      "onoff": 7.07,
+      "impact": 1.93,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jaime Jaquez Jr.",
+      "jersey": "24",
+      "mpg": 26.7,
+      "onoff": -2.5,
+      "impact": -0.7,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Brayden Burries",
+      "jersey": "0",
+      "mpg": 25.1,
+      "onoff": -0.45,
+      "impact": -0.11,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Myles Turner",
+      "jersey": "3",
+      "mpg": 25,
+      "onoff": -5.9,
+      "impact": -1.39,
+      "played_share": 0.67,
+      "status": "out",
+      "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
+     },
+     {
+      "name": "Kel'el Ware",
+      "jersey": "9",
+      "mpg": 22.9,
+      "onoff": 2.91,
+      "impact": 0.63,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ousmane Dieng",
+      "jersey": "21",
+      "mpg": 21.2,
+      "onoff": 6.67,
+      "impact": 0.82,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Nate Ament",
+      "jersey": "15",
+      "mpg": 19.5,
+      "onoff": -3.38,
+      "impact": -0.55,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Pete Nance",
+      "jersey": "35",
+      "mpg": 17,
+      "onoff": 22.27,
+      "impact": 1.31,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kasparas Jakucionis",
+      "jersey": "25",
+      "mpg": 14.1,
+      "onoff": -8.25,
+      "impact": -0.84,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "AJ Green",
+      "jersey": "20",
+      "mpg": 12.9,
+      "onoff": 1.25,
+      "impact": 0.12,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jericho Sims",
+      "jersey": "00",
+      "mpg": 12.4,
+      "onoff": 1.13,
+      "impact": 0.05,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 1.9
+   },
+   "away": {
+    "abbr": "TOR",
+    "name": "Toronto Raptors",
+    "colors": [
+     "#CE1141",
+     "#000000"
+    ],
+    "stats": {
+     "record": "9-13",
+     "last10": "4-6",
+     "last10_margin": 0.8,
+     "pace": 99.2,
+     "ortg": 113.5,
+     "drtg": 112.3,
+     "adj_off": 0.3,
+     "adj_def": 0.7,
+     "adj_net": 1.1,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "RJ Barrett",
+      "status": "questionable",
+      "detail": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
+      "impact": -0.08,
+      "exp_min": 35.7,
+      "note": ""
+     },
+     {
+      "name": "Kawhi Leonard",
+      "status": "out",
+      "detail": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+      "impact": 0.0,
+      "exp_min": 26.0,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Trayce Jackson-Davis",
+      "status": "out",
+      "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+      "impact": 0.15,
+      "exp_min": 10.2,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Scottie Barnes",
+      "note": ""
+     },
+     {
+      "name": "Allen Graves",
+      "note": ""
+     },
+     {
+      "name": "Jakob Poeltl",
+      "note": ""
+     },
+     {
+      "name": "Immanuel Quickley",
+      "note": ""
+     },
+     {
+      "name": "Ja'Kobe Walter",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Scottie Barnes",
+      "jersey": "4",
+      "mpg": 36.4,
+      "onoff": 5.22,
+      "impact": 1.92,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "RJ Barrett",
+      "jersey": "9",
+      "mpg": 35.7,
+      "onoff": -6.99,
+      "impact": -2.3,
+      "played_share": 0.47,
+      "status": "questionable",
+      "detail": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports."
+     },
+     {
+      "name": "Immanuel Quickley",
+      "jersey": "5",
+      "mpg": 32.9,
+      "onoff": 1.94,
+      "impact": 0.68,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ja'Kobe Walter",
+      "jersey": "14",
+      "mpg": 31.8,
+      "onoff": -8.1,
+      "impact": -2.86,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jakob Poeltl",
+      "jersey": "19",
+      "mpg": 27.7,
+      "onoff": -0.58,
+      "impact": -0.15,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kawhi Leonard",
+      "jersey": "2",
+      "mpg": 26.0,
+      "onoff": 5.61,
+      "impact": 0.24,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports."
+     },
+     {
+      "name": "Collin Murray-Boyles",
+      "jersey": "30",
+      "mpg": 25.2,
+      "onoff": 4.18,
+      "impact": 0.93,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jamal Shead",
+      "jersey": "1",
+      "mpg": 24.3,
+      "onoff": -7.82,
+      "impact": -1.83,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Allen Graves",
+      "jersey": "22",
+      "mpg": 22.7,
+      "onoff": 11.62,
+      "impact": 2.29,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jamison Battle",
+      "jersey": "77",
+      "mpg": 21.6,
+      "onoff": 0.51,
+      "impact": 0.1,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Alijah Martin",
+      "jersey": "55",
+      "mpg": 15.6,
+      "onoff": 1.45,
+      "impact": 0.14,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Trayce Jackson-Davis",
+      "jersey": "32",
+      "mpg": 10.2,
+      "onoff": -7.14,
+      "impact": -0.27,
+      "played_share": 0.53,
+      "status": "out",
+      "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
+     },
+     {
+      "name": "Nate Bittle",
+      "jersey": "12",
+      "mpg": 9,
+      "onoff": -17.28,
+      "impact": -0.05,
+      "played_share": 0.07,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 1.19
+   },
+   "projection": {
+    "base_margin": -5.79,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "MIL injuries / lineup",
+      "pts": 1.9,
+      "favours": "MIL",
+      "size": 1.9
+     },
+     {
+      "label": "TOR injuries / lineup",
+      "pts": -1.19,
+      "favours": "TOR",
+      "size": 1.19
+     }
+    ],
+    "margin": -5.08,
+    "total": 229.8,
+    "home_pts": 112.4,
+    "away_pts": 117.4,
+    "margin_lo": -21.1,
+    "margin_hi": 10.9,
+    "total_lo": 206.7,
+    "total_hi": 252.9,
+    "home_win_p": 0.3422,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "MIL",
+       "line": null,
+       "model_p": 0.3422,
+       "market_p": 0.308,
+       "blend_p": 0.3285,
+       "edge": 0.0205,
+       "best_price": 3.35,
+       "best_book": "Betfair",
+       "ev": 0.1006,
+       "kelly": 0.0428,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "TOR",
+       "line": null,
+       "model_p": 0.6578,
+       "market_p": 0.692,
+       "blend_p": 0.6715,
+       "edge": -0.0205,
+       "best_price": 1.44,
+       "best_book": "Unibet",
+       "ev": -0.0331,
+       "kelly": 0.0,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "MIL",
+      "line": null,
+      "verdict": "Lean",
+      "edge": 0.0205,
+      "ev": 0.1006,
+      "price": 3.35,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "MIL +6.5",
+       "line": 6.5,
+       "model_p": 0.5452,
+       "market_p": 0.4967,
+       "blend_p": 0.5258,
+       "edge": 0.0291,
+       "best_price": 1.94,
+       "best_book": "SportsBet",
+       "ev": 0.0201,
+       "kelly": 0.0214,
+       "n_books": 4
+      },
+      {
+       "side": "away",
+       "label": "TOR -6.5",
+       "line": -6.5,
+       "model_p": 0.4548,
+       "market_p": 0.5033,
+       "blend_p": 0.4742,
+       "edge": -0.0291,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": -0.099,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "MIL +6.5",
+      "line": 6.5,
+      "verdict": "Lean",
+      "edge": 0.0291,
+      "ev": 0.0201,
+      "price": 1.94,
+      "book": "SportsBet",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 226.5",
+       "line": 226.5,
+       "model_p": 0.5727,
+       "market_p": 0.5,
+       "blend_p": 0.5436,
+       "edge": 0.0436,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": 0.0329,
+       "kelly": 0.0366,
+       "n_books": 4
+      },
+      {
+       "side": "under",
+       "label": "Under 226.5",
+       "line": 226.5,
+       "model_p": 0.4273,
+       "market_p": 0.5,
+       "blend_p": 0.4564,
+       "edge": -0.0436,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": -0.1329,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 226.5",
+      "line": 226.5,
+      "verdict": "Value bet",
+      "edge": 0.0436,
+      "ev": 0.0329,
+      "price": 1.9,
+      "book": "PointsBet (AU)",
+      "stake_pct": 0.0044,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.308,
+     "spread": 6.5,
+     "total": 226.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.308,
+     "spread": 6.5,
+     "total": 226.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401938765",
+   "tip_utc": "2026-12-11T01:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 11:00am",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 8:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "DAL",
+    "name": "Dallas Mavericks",
+    "colors": [
+     "#00538C",
+     "#B8C4CA"
+    ],
+    "stats": {
+     "record": "12-10",
+     "last10": "5-5",
+     "last10_margin": -2.9,
+     "pace": 100.8,
+     "ortg": 111.1,
+     "drtg": 111.9,
+     "adj_off": 0.3,
+     "adj_def": -1.0,
+     "adj_net": -0.8,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Dereck Lively II",
+      "status": "out",
+      "detail": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Tarik Biberovic",
+      "status": "out",
+      "detail": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Sergio de Larrea",
+      "status": "out",
+      "detail": "De Larrea (knee) is out for Friday's game against the Suns.",
+      "impact": -0.0,
+      "exp_min": 11.8,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Walter Clayton Jr.",
+      "status": "questionable",
+      "detail": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
+      "impact": 0.24,
+      "exp_min": 18.9,
+      "note": ""
+     },
+     {
+      "name": "P.J. Washington",
+      "status": "questionable",
+      "detail": "Washington (illness) is questionable for Thursday's game against Portland.",
+      "impact": 0.7,
+      "exp_min": 29.1,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Daniel Gafford",
+      "note": ""
+     },
+     {
+      "name": "P.J. Washington",
+      "note": "questionable"
+     },
+     {
+      "name": "Cooper Flagg",
+      "note": ""
+     },
+     {
+      "name": "Zaccharie Risacher",
+      "note": ""
+     },
+     {
+      "name": "Kyrie Irving",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Cooper Flagg",
+      "jersey": "32",
+      "mpg": 34.5,
+      "onoff": 13.86,
+      "impact": 5.44,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kyrie Irving",
+      "jersey": "11",
+      "mpg": 32,
+      "onoff": 8.91,
+      "impact": 2.87,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "P.J. Washington",
+      "jersey": "25",
+      "mpg": 29.1,
+      "onoff": -6.17,
+      "impact": -1.9,
+      "played_share": 0.87,
+      "status": "questionable",
+      "detail": "Washington (illness) is questionable for Thursday's game against Portland."
+     },
+     {
+      "name": "Daniel Gafford",
+      "jersey": "21",
+      "mpg": 22.8,
+      "onoff": 2.76,
+      "impact": 0.6,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Zaccharie Risacher",
+      "jersey": "10",
+      "mpg": 22.2,
+      "onoff": -7.16,
+      "impact": -1.55,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Naji Marshall",
+      "jersey": "3",
+      "mpg": 22,
+      "onoff": -9.72,
+      "impact": -1.88,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Morez Johnson Jr.",
+      "jersey": "14",
+      "mpg": 18.9,
+      "onoff": 1.19,
+      "impact": 0.18,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Walter Clayton Jr.",
+      "jersey": "1",
+      "mpg": 18.9,
+      "onoff": -3.25,
+      "impact": -0.48,
+      "played_share": 1.0,
+      "status": "questionable",
+      "detail": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers."
+     },
+     {
+      "name": "Santi Aldama",
+      "jersey": "34",
+      "mpg": 14,
+      "onoff": 3.48,
+      "impact": 0.24,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Max Christie",
+      "jersey": "0",
+      "mpg": 13.8,
+      "onoff": 0.07,
+      "impact": 0.01,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Sergio de Larrea",
+      "jersey": "55",
+      "mpg": 11.8,
+      "onoff": -29.12,
+      "impact": -0.52,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "De Larrea (knee) is out for Friday's game against the Suns."
+     },
+     {
+      "name": "Marcus Sasser",
+      "jersey": "8",
+      "mpg": 7.7,
+      "onoff": -9.03,
+      "impact": -0.33,
+      "played_share": 0.4,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jett Howard",
+      "jersey": "9",
+      "mpg": 4.2,
+      "onoff": 33.73,
+      "impact": 0.14,
+      "played_share": 0.33,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 1.32
+   },
+   "away": {
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "colors": [
+     "#E03A3E",
+     "#000000"
+    ],
+    "stats": {
+     "record": "15-8",
+     "last10": "6-4",
+     "last10_margin": 4.1,
+     "pace": 101.3,
+     "ortg": 113.3,
+     "drtg": 107.9,
+     "adj_off": 1.1,
+     "adj_def": 2.9,
+     "adj_net": 4.0,
+     "games": 23
+    },
+    "injuries": [
+     {
+      "name": "Damian Lillard",
+      "status": "out",
+      "detail": "Lillard (calf) is out for Thursday's game against Dallas.",
+      "impact": -2.92,
+      "exp_min": 29.5,
+      "note": ""
+     },
+     {
+      "name": "Jrue Holiday",
+      "status": "out",
+      "detail": "Holiday (shoulder) is out for Thursday's game in Dallas.",
+      "impact": -1.03,
+      "exp_min": 28.9,
+      "note": ""
+     },
+     {
+      "name": "Yang Hansen",
+      "status": "questionable",
+      "detail": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+      "impact": -0.03,
+      "exp_min": 9.7,
+      "note": ""
+     },
+     {
+      "name": "Vit Krejci",
+      "status": "out",
+      "detail": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
+      "impact": -0.0,
+      "exp_min": 10.3,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Shaedon Sharpe",
+      "status": "out",
+      "detail": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Toumani Camara",
+      "note": ""
+     },
+     {
+      "name": "Deni Avdija",
+      "note": ""
+     },
+     {
+      "name": "Donovan Clingan",
+      "note": ""
+     },
+     {
+      "name": "Ja Morant",
+      "note": ""
+     },
+     {
+      "name": "Sidy Cissoko",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Toumani Camara",
+      "jersey": "33",
+      "mpg": 32.6,
+      "onoff": 4.5,
+      "impact": 1.66,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Deni Avdija",
+      "jersey": "8",
+      "mpg": 32.2,
+      "onoff": 11.6,
+      "impact": 4.15,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Damian Lillard",
+      "jersey": "0",
+      "mpg": 29.5,
+      "onoff": 15.02,
+      "impact": 4.37,
+      "played_share": 0.67,
+      "status": "out",
+      "detail": "Lillard (calf) is out for Thursday's game against Dallas."
+     },
+     {
+      "name": "Ja Morant",
+      "jersey": "1",
+      "mpg": 29,
+      "onoff": 2.7,
+      "impact": 0.44,
+      "played_share": 0.27,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jrue Holiday",
+      "jersey": "5",
+      "mpg": 28.9,
+      "onoff": 3.62,
+      "impact": 1.11,
+      "played_share": 0.93,
+      "status": "out",
+      "detail": "Holiday (shoulder) is out for Thursday's game in Dallas."
+     },
+     {
+      "name": "Donovan Clingan",
+      "jersey": "23",
+      "mpg": 28.5,
+      "onoff": 9.81,
+      "impact": 2.97,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Sidy Cissoko",
+      "jersey": "91",
+      "mpg": 27.5,
+      "onoff": -25.95,
+      "impact": -7.0,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Scoot Henderson",
+      "jersey": "00",
+      "mpg": 26.7,
+      "onoff": -2.25,
+      "impact": -0.61,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Robert Williams III",
+      "jersey": "35",
+      "mpg": 16.7,
+      "onoff": -3.46,
+      "impact": -0.39,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Chris Youngblood",
+      "jersey": "11",
+      "mpg": 15,
+      "onoff": -7.08,
+      "impact": -0.31,
+      "played_share": 0.27,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jayson Kent",
+      "jersey": "29",
+      "mpg": 11.7,
+      "onoff": -2.62,
+      "impact": -0.12,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Vit Krejci",
+      "jersey": "27",
+      "mpg": 10.3,
+      "onoff": -4.43,
+      "impact": -0.1,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports."
+     },
+     {
+      "name": "Micah Potter",
+      "jersey": "9",
+      "mpg": 9.8,
+      "onoff": -6.17,
+      "impact": -0.22,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -3.62
+   },
+   "projection": {
+    "base_margin": -3.46,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "DAL injuries / lineup",
+      "pts": 1.32,
+      "favours": "DAL",
+      "size": 1.32
+     },
+     {
+      "label": "POR injuries / lineup",
+      "pts": 3.62,
+      "favours": "DAL",
+      "size": 3.62
+     }
+    ],
+    "margin": 1.48,
+    "total": 224.6,
+    "home_pts": 113.0,
+    "away_pts": 111.5,
+    "margin_lo": -14.5,
+    "margin_hi": 17.5,
+    "total_lo": 201.5,
+    "total_hi": 247.6,
+    "home_win_p": 0.547,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "DAL",
+       "line": null,
+       "model_p": 0.5471,
+       "market_p": 0.5159,
+       "blend_p": 0.5346,
+       "edge": 0.0188,
+       "best_price": 1.92,
+       "best_book": "Betfair",
+       "ev": 0.0265,
+       "kelly": 0.0288,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "POR",
+       "line": null,
+       "model_p": 0.4529,
+       "market_p": 0.4841,
+       "blend_p": 0.4654,
+       "edge": -0.0188,
+       "best_price": 2.06,
+       "best_book": "Betfair",
+       "ev": -0.0413,
+       "kelly": 0.0,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "DAL",
+      "line": null,
+      "verdict": "Lean",
+      "edge": 0.0188,
+      "ev": 0.0265,
+      "price": 1.92,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "DAL -1.5",
+       "line": -1.5,
+       "model_p": 0.4994,
+       "market_p": 0.4947,
+       "blend_p": 0.4975,
+       "edge": 0.0028,
+       "best_price": 1.95,
+       "best_book": "TAB",
+       "ev": -0.0299,
+       "kelly": 0.0,
+       "n_books": 3
+      },
+      {
+       "side": "away",
+       "label": "POR +1.5",
+       "line": 1.5,
+       "model_p": 0.5006,
+       "market_p": 0.5053,
+       "blend_p": 0.5025,
+       "edge": -0.0028,
+       "best_price": 1.92,
+       "best_book": "PlayUp",
+       "ev": -0.0352,
+       "kelly": 0.0,
+       "n_books": 3
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "DAL -1.5",
+      "line": -1.5,
+      "verdict": "Pass",
+      "edge": 0.0028,
+      "ev": -0.0299,
+      "price": 1.95,
+      "book": "TAB",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 226.5",
+       "line": 226.5,
+       "model_p": 0.458,
+       "market_p": 0.5,
+       "blend_p": 0.4748,
+       "edge": -0.0252,
+       "best_price": 1.92,
+       "best_book": "PlayUp",
+       "ev": -0.0884,
+       "kelly": 0.0,
+       "n_books": 4
+      },
+      {
+       "side": "under",
+       "label": "Under 226.5",
+       "line": 226.5,
+       "model_p": 0.542,
+       "market_p": 0.5,
+       "blend_p": 0.5252,
+       "edge": 0.0252,
+       "best_price": 1.9,
+       "best_book": "PlayUp",
+       "ev": -0.0021,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "under",
+      "label": "Under 226.5",
+      "line": 226.5,
+      "verdict": "Pass",
+      "edge": 0.0252,
+      "ev": -0.0021,
+      "price": 1.9,
+      "book": "PlayUp",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.5159,
+     "spread": -1.5,
+     "total": 226.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.5159,
+     "spread": -1.5,
+     "total": 226.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937113",
+   "tip_utc": "2026-12-11T02:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 12:00pm",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 9:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "PHX",
+    "name": "Phoenix Suns",
+    "colors": [
+     "#1D1160",
+     "#E56020"
+    ],
+    "stats": {
+     "record": "10-12",
+     "last10": "5-5",
+     "last10_margin": 1.8,
+     "pace": 100.0,
+     "ortg": 112.2,
+     "drtg": 113.9,
+     "adj_off": -0.7,
+     "adj_def": -0.3,
+     "adj_net": -1.0,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Mark Williams",
+      "status": "out",
+      "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Dillon Brooks",
+      "note": ""
+     },
+     {
+      "name": "Miles Bridges",
+      "note": ""
+     },
+     {
+      "name": "Khaman Maluach",
+      "note": ""
+     },
+     {
+      "name": "Devin Booker",
+      "note": ""
+     },
+     {
+      "name": "Collin Gillespie",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Devin Booker",
+      "jersey": "15",
+      "mpg": 35,
+      "onoff": -17.87,
+      "impact": -7.0,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Dillon Brooks",
+      "jersey": "3",
+      "mpg": 29,
+      "onoff": -10.22,
+      "impact": -3.21,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Miles Bridges",
+      "jersey": "22",
+      "mpg": 27.7,
+      "onoff": -7.18,
+      "impact": -2.14,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jalen Green",
+      "jersey": "4",
+      "mpg": 26.8,
+      "onoff": -18.89,
+      "impact": -5.02,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Collin Gillespie",
+      "jersey": "12",
+      "mpg": 25.3,
+      "onoff": 10.12,
+      "impact": 2.57,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Oso Ighodaro",
+      "jersey": "11",
+      "mpg": 24.4,
+      "onoff": -9.71,
+      "impact": -2.18,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jordan Goodwin",
+      "jersey": "23",
+      "mpg": 21.2,
+      "onoff": 13.18,
+      "impact": 2.22,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Khaman Maluach",
+      "jersey": "10",
+      "mpg": 18.7,
+      "onoff": 0.94,
+      "impact": 0.15,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Luke Kennard",
+      "jersey": "8",
+      "mpg": 17.5,
+      "onoff": 17.3,
+      "impact": 2.36,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ryan Dunn",
+      "jersey": "0",
+      "mpg": 15,
+      "onoff": 12.41,
+      "impact": 1.38,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jamaree Bouyea",
+      "jersey": "17",
+      "mpg": 7.2,
+      "onoff": 5.76,
+      "impact": 0.07,
+      "played_share": 0.33,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Rasheer Fleming",
+      "jersey": "20",
+      "mpg": 5.8,
+      "onoff": 9.76,
+      "impact": 0.08,
+      "played_share": 0.33,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Koa Peat",
+      "jersey": "18",
+      "mpg": 4,
+      "onoff": 31.72,
+      "impact": 0.19,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -0.12
+   },
+   "away": {
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "colors": [
+     "#007AC1",
+     "#EF3B24"
+    ],
+    "stats": {
+     "record": "11-12",
+     "last10": "3-7",
+     "last10_margin": -1.1,
+     "pace": 100.5,
+     "ortg": 112.1,
+     "drtg": 110.5,
+     "adj_off": 0.4,
+     "adj_def": 1.9,
+     "adj_net": 2.3,
+     "games": 23
+    },
+    "injuries": [
+     {
+      "name": "Jalen Williams",
+      "status": "out",
+      "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
+      "impact": -0.0,
+      "exp_min": 31.7,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Thomas Sorber",
+      "status": "out",
+      "detail": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Cason Wallace",
+      "status": "out",
+      "detail": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
+      "impact": 0.0,
+      "exp_min": 16.3,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Chet Holmgren",
+      "status": "out",
+      "detail": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+      "impact": 0.0,
+      "exp_min": 30.0,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Jaylin Williams",
+      "status": "out",
+      "detail": "Williams (back) has been ruled out for Thursday's game against the Suns.",
+      "impact": 0.09,
+      "exp_min": 12.5,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Isaiah Hartenstein",
+      "note": ""
+     },
+     {
+      "name": "Alex Caruso",
+      "note": ""
+     },
+     {
+      "name": "Shai Gilgeous-Alexander",
+      "note": ""
+     },
+     {
+      "name": "Jared McCain",
+      "note": ""
+     },
+     {
+      "name": "Ajay Mitchell",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Shai Gilgeous-Alexander",
+      "jersey": "2",
+      "mpg": 34.7,
+      "onoff": 4.63,
+      "impact": 1.87,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jalen Williams",
+      "jersey": "8",
+      "mpg": 31.7,
+      "onoff": -0.7,
+      "impact": -0.06,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+     },
+     {
+      "name": "Ajay Mitchell",
+      "jersey": "25",
+      "mpg": 30.4,
+      "onoff": 5.78,
+      "impact": 1.85,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Chet Holmgren",
+      "jersey": "7",
+      "mpg": 30.0,
+      "onoff": 1.11,
+      "impact": 0.09,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+     },
+     {
+      "name": "Jared McCain",
+      "jersey": "3",
+      "mpg": 29.8,
+      "onoff": -7.93,
+      "impact": -2.55,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Isaiah Hartenstein",
+      "jersey": "55",
+      "mpg": 27.3,
+      "onoff": 1.24,
+      "impact": 0.36,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Aday Mara",
+      "jersey": "15",
+      "mpg": 25.3,
+      "onoff": -0.93,
+      "impact": -0.2,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kenrich Williams",
+      "jersey": "34",
+      "mpg": 24.1,
+      "onoff": -9.69,
+      "impact": -2.23,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Alex Caruso",
+      "jersey": "9",
+      "mpg": 22.2,
+      "onoff": 24.92,
+      "impact": 4.35,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bennett Stirtz",
+      "jersey": "14",
+      "mpg": 21.1,
+      "onoff": 6.47,
+      "impact": 1.21,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Micah Peavy",
+      "jersey": "16",
+      "mpg": 18.6,
+      "onoff": -9.04,
+      "impact": -1.18,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Cason Wallace",
+      "jersey": "22",
+      "mpg": 16.3,
+      "onoff": 3.4,
+      "impact": 0.09,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports."
+     },
+     {
+      "name": "Nique Clifford",
+      "jersey": "18",
+      "mpg": 15.7,
+      "onoff": -9.07,
+      "impact": -0.71,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 0.9
+   },
+   "projection": {
+    "base_margin": -1.98,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "PHX injuries / lineup",
+      "pts": -0.12,
+      "favours": "OKC",
+      "size": 0.12
+     },
+     {
+      "label": "OKC injuries / lineup",
+      "pts": -0.9,
+      "favours": "OKC",
+      "size": 0.9
+     }
+    ],
+    "margin": -3.01,
+    "total": 223.7,
+    "home_pts": 110.3,
+    "away_pts": 113.3,
+    "margin_lo": -19.0,
+    "margin_hi": 13.0,
+    "total_lo": 200.6,
+    "total_hi": 246.7,
+    "home_win_p": 0.4049,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "PHX",
+       "line": null,
+       "model_p": 0.4049,
+       "market_p": 0.4186,
+       "blend_p": 0.4104,
+       "edge": -0.0082,
+       "best_price": 2.4,
+       "best_book": "Betfair",
+       "ev": -0.0151,
+       "kelly": 0.0,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "OKC",
+       "line": null,
+       "model_p": 0.5951,
+       "market_p": 0.5814,
+       "blend_p": 0.5896,
+       "edge": 0.0082,
+       "best_price": 1.69,
+       "best_book": "Betfair",
+       "ev": -0.0035,
+       "kelly": 0.0,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "OKC",
+      "line": null,
+      "verdict": "Pass",
+      "edge": 0.0082,
+      "ev": -0.0035,
+      "price": 1.69,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "PHX +3.5",
+       "line": 3.5,
+       "model_p": 0.5156,
+       "market_p": 0.5147,
+       "blend_p": 0.5152,
+       "edge": 0.0006,
+       "best_price": 1.88,
+       "best_book": "PlayUp",
+       "ev": -0.0313,
+       "kelly": 0.0,
+       "n_books": 3
+      },
+      {
+       "side": "away",
+       "label": "OKC -3.5",
+       "line": -3.5,
+       "model_p": 0.4844,
+       "market_p": 0.4853,
+       "blend_p": 0.4848,
+       "edge": -0.0006,
+       "best_price": 1.94,
+       "best_book": "PlayUp",
+       "ev": -0.0596,
+       "kelly": 0.0,
+       "n_books": 3
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "PHX +3.5",
+      "line": 3.5,
+      "verdict": "Pass",
+      "edge": 0.0006,
+      "ev": -0.0313,
+      "price": 1.88,
+      "book": "PlayUp",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 220.5",
+       "line": 220.5,
+       "model_p": 0.5706,
+       "market_p": 0.5,
+       "blend_p": 0.5423,
+       "edge": 0.0423,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": 0.0304,
+       "kelly": 0.0338,
+       "n_books": 4
+      },
+      {
+       "side": "under",
+       "label": "Under 220.5",
+       "line": 220.5,
+       "model_p": 0.4294,
+       "market_p": 0.5,
+       "blend_p": 0.4577,
+       "edge": -0.0423,
+       "best_price": 1.91,
+       "best_book": "PlayUp",
+       "ev": -0.1259,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 220.5",
+      "line": 220.5,
+      "verdict": "Value bet",
+      "edge": 0.0423,
+      "ev": 0.0304,
+      "price": 1.9,
+      "book": "PointsBet (AU)",
+      "stake_pct": 0.004,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.4186,
+     "spread": 3.5,
+     "total": 220.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.4186,
+     "spread": 3.5,
+     "total": 220.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937114",
+   "tip_utc": "2026-12-11T03:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 1:00pm",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 10:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "colors": [
+     "#1D428A",
+     "#FFC72C"
+    ],
+    "stats": {
+     "record": "12-10",
+     "last10": "4-6",
+     "last10_margin": -11.2,
+     "pace": 100.5,
+     "ortg": 110.7,
+     "drtg": 111.5,
+     "adj_off": -1.7,
+     "adj_def": 0.3,
+     "adj_net": -1.4,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Kristaps Porzingis",
+      "status": "out",
+      "detail": "Porzingis announced on his social media that he's stepping away from basketball.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Moses Moody",
+      "status": "out",
+      "detail": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Jimmy Butler III",
+      "status": "out",
+      "detail": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Gary Payton II",
+      "status": "questionable",
+      "detail": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
+      "impact": 0.09,
+      "exp_min": 14.8,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Draymond Green",
+      "note": ""
+     },
+     {
+      "name": "Gui Santos",
+      "note": ""
+     },
+     {
+      "name": "Yaxel Lendeborg",
+      "note": ""
+     },
+     {
+      "name": "Stephen Curry",
+      "note": ""
+     },
+     {
+      "name": "Brandin Podziemski",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Brandin Podziemski",
+      "jersey": "2",
+      "mpg": 32.8,
+      "onoff": 0.23,
+      "impact": 0.08,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Yaxel Lendeborg",
+      "jersey": "1",
+      "mpg": 31.5,
+      "onoff": -21.32,
+      "impact": -7.0,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Stephen Curry",
+      "jersey": "30",
+      "mpg": 25.8,
+      "onoff": 22.27,
+      "impact": 3.96,
+      "played_share": 0.4,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Draymond Green",
+      "jersey": "23",
+      "mpg": 24.7,
+      "onoff": -9.41,
+      "impact": -2.18,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "De'Anthony Melton",
+      "jersey": "8",
+      "mpg": 23.5,
+      "onoff": -5.68,
+      "impact": -1.28,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Charles Bassey",
+      "jersey": "28",
+      "mpg": 19.7,
+      "onoff": -4.18,
+      "impact": -0.62,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Will Richard",
+      "jersey": "3",
+      "mpg": 19.1,
+      "onoff": -4.41,
+      "impact": -0.69,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Gui Santos",
+      "jersey": "15",
+      "mpg": 18.8,
+      "onoff": 2.24,
+      "impact": 0.33,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Georges Niang",
+      "jersey": "32",
+      "mpg": 17.7,
+      "onoff": 15.34,
+      "impact": 2.26,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Al Horford",
+      "jersey": "20",
+      "mpg": 15.2,
+      "onoff": 2.46,
+      "impact": 0.27,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Gary Payton II",
+      "jersey": "0",
+      "mpg": 14.8,
+      "onoff": -3.22,
+      "impact": -0.31,
+      "played_share": 0.8,
+      "status": "questionable",
+      "detail": "Payton (knee) is questionable for Thursday's game against the Nuggets."
+     },
+     {
+      "name": "Brandon Williams",
+      "jersey": "12",
+      "mpg": 14.1,
+      "onoff": 4.19,
+      "impact": 0.35,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Graham Ike",
+      "jersey": "45",
+      "mpg": 7.3,
+      "onoff": 6.58,
+      "impact": 0.17,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 2.59
+   },
+   "away": {
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "colors": [
+     "#0E2240",
+     "#FEC524"
+    ],
+    "stats": {
+     "record": "12-9",
+     "last10": "5-5",
+     "last10_margin": -2.8,
+     "pace": 100.5,
+     "ortg": 113.7,
+     "drtg": 114.0,
+     "adj_off": 2.1,
+     "adj_def": -1.6,
+     "adj_net": 0.5,
+     "games": 21
+    },
+    "injuries": [
+     {
+      "name": "Spencer Jones",
+      "status": "out",
+      "detail": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
+      "impact": 1.14,
+      "exp_min": 17.7,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Aaron Gordon",
+      "note": ""
+     },
+     {
+      "name": "Cameron Johnson",
+      "note": ""
+     },
+     {
+      "name": "Nikola Jokic",
+      "note": ""
+     },
+     {
+      "name": "Jamal Murray",
+      "note": ""
+     },
+     {
+      "name": "Christian Braun",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Nikola Jokic",
+      "jersey": "15",
+      "mpg": 36.9,
+      "onoff": 14.75,
+      "impact": 6.4,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jamal Murray",
+      "jersey": "27",
+      "mpg": 35.5,
+      "onoff": 24.56,
+      "impact": 7.0,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Christian Braun",
+      "jersey": "0",
+      "mpg": 32.2,
+      "onoff": 18.6,
+      "impact": 6.58,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Cameron Johnson",
+      "jersey": "23",
+      "mpg": 29.5,
+      "onoff": 10.57,
+      "impact": 3.03,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Aaron Gordon",
+      "jersey": "32",
+      "mpg": 28.3,
+      "onoff": 11.79,
+      "impact": 3.41,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "DeMar DeRozan",
+      "jersey": "10",
+      "mpg": 20.3,
+      "onoff": -13.8,
+      "impact": -2.39,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Julian Strawther",
+      "jersey": "1",
+      "mpg": 18.2,
+      "onoff": -8.27,
+      "impact": -0.41,
+      "played_share": 0.33,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Spencer Jones",
+      "jersey": "21",
+      "mpg": 17.7,
+      "onoff": -17.19,
+      "impact": -1.56,
+      "played_share": 0.73,
+      "status": "out",
+      "detail": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
+     },
+     {
+      "name": "Ryan Nembhard",
+      "jersey": "9",
+      "mpg": 15.3,
+      "onoff": 0.96,
+      "impact": 0.04,
+      "played_share": 0.4,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Trevon Brazile",
+      "jersey": "7",
+      "mpg": 15,
+      "onoff": -5.83,
+      "impact": -0.68,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Marvin Bagley III",
+      "jersey": "3",
+      "mpg": 12.3,
+      "onoff": -16.73,
+      "impact": -1.28,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tyus Jones",
+      "jersey": "5",
+      "mpg": 11.1,
+      "onoff": -29.21,
+      "impact": -1.56,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bryce Hopkins",
+      "jersey": "13",
+      "mpg": 11,
+      "onoff": -8.12,
+      "impact": -0.31,
+      "played_share": 0.33,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 0.8
+   },
+   "projection": {
+    "base_margin": -0.51,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "GS injuries / lineup",
+      "pts": 2.59,
+      "favours": "GS",
+      "size": 2.59
+     },
+     {
+      "label": "DEN injuries / lineup",
+      "pts": -0.8,
+      "favours": "DEN",
+      "size": 0.8
+     }
+    ],
+    "margin": 1.27,
+    "total": 227.9,
+    "home_pts": 114.6,
+    "away_pts": 113.3,
+    "margin_lo": -14.7,
+    "margin_hi": 17.3,
+    "total_lo": 204.8,
+    "total_hi": 250.9,
+    "home_win_p": 0.5405,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "GS",
+       "line": null,
+       "model_p": 0.5405,
+       "market_p": 0.483,
+       "blend_p": 0.5175,
+       "edge": 0.0345,
+       "best_price": 2.0,
+       "best_book": "Betr",
+       "ev": 0.035,
+       "kelly": 0.035,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "DEN",
+       "line": null,
+       "model_p": 0.4595,
+       "market_p": 0.517,
+       "blend_p": 0.4825,
+       "edge": -0.0345,
+       "best_price": 1.98,
+       "best_book": "Betfair",
+       "ev": -0.0446,
+       "kelly": 0.0,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "GS",
+      "line": null,
+      "verdict": "Lean",
+      "edge": 0.0345,
+      "ev": 0.035,
+      "price": 2.0,
+      "book": "Betr",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "GS +1.5",
+       "line": 1.5,
+       "model_p": 0.5877,
+       "market_p": 0.5132,
+       "blend_p": 0.5579,
+       "edge": 0.0447,
+       "best_price": 1.87,
+       "best_book": "PlayUp",
+       "ev": 0.0432,
+       "kelly": 0.0497,
+       "n_books": 3
+      },
+      {
+       "side": "away",
+       "label": "DEN -1.5",
+       "line": -1.5,
+       "model_p": 0.4123,
+       "market_p": 0.4868,
+       "blend_p": 0.4421,
+       "edge": -0.0447,
+       "best_price": 1.95,
+       "best_book": "SportsBet",
+       "ev": -0.1379,
+       "kelly": 0.0,
+       "n_books": 3
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "GS +1.5",
+      "line": 1.5,
+      "verdict": "Value bet",
+      "edge": 0.0447,
+      "ev": 0.0432,
+      "price": 1.87,
+      "book": "PlayUp",
+      "stake_pct": 0.0059,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 231.5",
+       "line": 231.5,
+       "model_p": 0.4207,
+       "market_p": 0.5,
+       "blend_p": 0.4524,
+       "edge": -0.0476,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": -0.1404,
+       "kelly": 0.0,
+       "n_books": 4
+      },
+      {
+       "side": "under",
+       "label": "Under 231.5",
+       "line": 231.5,
+       "model_p": 0.5793,
+       "market_p": 0.5,
+       "blend_p": 0.5476,
+       "edge": 0.0476,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": 0.0404,
+       "kelly": 0.0448,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "under",
+      "label": "Under 231.5",
+      "line": 231.5,
+      "verdict": "Lean",
+      "edge": 0.0476,
+      "ev": 0.0404,
+      "price": 1.9,
+      "book": "SportsBet",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.483,
+     "spread": 1.5,
+     "total": 231.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.483,
+     "spread": 1.5,
+     "total": 231.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937115",
+   "tip_utc": "2026-12-11T03:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 1:00pm",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 10:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "LAL",
+    "name": "Los Angeles Lakers",
+    "colors": [
+     "#552583",
+     "#FDB927"
+    ],
+    "stats": {
+     "record": "18-5",
+     "last10": "7-3",
+     "last10_margin": 2.7,
+     "pace": 100.9,
+     "ortg": 116.2,
+     "drtg": 110.6,
+     "adj_off": 2.3,
+     "adj_def": 1.2,
+     "adj_net": 3.5,
+     "games": 23
+    },
+    "injuries": [
+     {
+      "name": "Luka Doncic",
+      "status": "out",
+      "detail": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+      "impact": -6.53,
+      "exp_min": 36.8,
+      "note": ""
+     },
+     {
+      "name": "Adou Thiero",
+      "status": "questionable",
+      "detail": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
+      "impact": 0.01,
+      "exp_min": 7.2,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Jake LaRavia",
+      "note": ""
+     },
+     {
+      "name": "Walker Kessler",
+      "note": ""
+     },
+     {
+      "name": "Matisse Thybulle",
+      "note": ""
+     },
+     {
+      "name": "Austin Reaves",
+      "note": ""
+     },
+     {
+      "name": "Quentin Grimes",
+      "note": "in for Luka Doncic"
+     }
+    ],
+    "roster": [
+     {
+      "name": "Luka Doncic",
+      "jersey": "77",
+      "mpg": 36.8,
+      "onoff": 22.76,
+      "impact": 7.0,
+      "played_share": 0.93,
+      "status": "out",
+      "detail": "Doncic (calf) has been ruled out for Thursday's game against the Jazz."
+     },
+     {
+      "name": "Austin Reaves",
+      "jersey": "15",
+      "mpg": 36.3,
+      "onoff": 11.41,
+      "impact": 4.36,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Walker Kessler",
+      "jersey": "14",
+      "mpg": 32.1,
+      "onoff": 11.01,
+      "impact": 3.96,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Quentin Grimes",
+      "jersey": "5",
+      "mpg": 29.3,
+      "onoff": 7.6,
+      "impact": 2.3,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jake LaRavia",
+      "jersey": "12",
+      "mpg": 26.6,
+      "onoff": -2.31,
+      "impact": -0.62,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Matisse Thybulle",
+      "jersey": "4",
+      "mpg": 23.7,
+      "onoff": -4.26,
+      "impact": -1.0,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ziaire Williams",
+      "jersey": "11",
+      "mpg": 21.6,
+      "onoff": 0.33,
+      "impact": 0.06,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Sandro Mamukelashvili",
+      "jersey": "54",
+      "mpg": 20.1,
+      "onoff": 5.97,
+      "impact": 1.13,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Collin Sexton",
+      "jersey": "10",
+      "mpg": 17.6,
+      "onoff": -14.18,
+      "impact": -2.04,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jarred Vanderbilt",
+      "jersey": "2",
+      "mpg": 10.3,
+      "onoff": -7.74,
+      "impact": -0.41,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Adou Thiero",
+      "jersey": "1",
+      "mpg": 7.2,
+      "onoff": -25.16,
+      "impact": -0.33,
+      "played_share": 0.53,
+      "status": "questionable",
+      "detail": "Thiero (illness) is listed as questionable for Thursday's game against Utah."
+     }
+    ],
+    "injury_adj": -4.23
+   },
+   "away": {
+    "abbr": "UTAH",
+    "name": "Utah Jazz",
+    "colors": [
+     "#3E2680",
+     "#79A3DC"
+    ],
+    "stats": {
+     "record": "6-18",
+     "last10": "5-5",
+     "last10_margin": 2.6,
+     "pace": 101.6,
+     "ortg": 107.7,
+     "drtg": 112.9,
+     "adj_off": -1.2,
+     "adj_def": -1.8,
+     "adj_net": -3.0,
+     "games": 24
+    },
+    "injuries": [
+     {
+      "name": "Lauri Markkanen",
+      "status": "questionable",
+      "detail": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
+      "impact": -1.18,
+      "exp_min": 30.9,
+      "note": ""
+     },
+     {
+      "name": "Josh Green",
+      "status": "out",
+      "detail": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+      "impact": -0.87,
+      "exp_min": 21.6,
+      "note": ""
+     },
+     {
+      "name": "Svi Mykhailiuk",
+      "status": "out",
+      "detail": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+      "impact": -0.25,
+      "exp_min": 23.2,
+      "note": ""
+     },
+     {
+      "name": "Jaren Jackson Jr.",
+      "status": "out",
+      "detail": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+      "impact": -0.0,
+      "exp_min": 26.0,
+      "note": "Out for a while - already reflected in team ratings"
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Brice Sensabaugh",
+      "note": ""
+     },
+     {
+      "name": "Jusuf Nurkic",
+      "note": ""
+     },
+     {
+      "name": "Keyonte George",
+      "note": ""
+     },
+     {
+      "name": "Ace Bailey",
+      "note": ""
+     },
+     {
+      "name": "Darryn Peterson",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Keyonte George",
+      "jersey": "3",
+      "mpg": 35.5,
+      "onoff": -0.16,
+      "impact": -0.07,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Darryn Peterson",
+      "jersey": "22",
+      "mpg": 31.8,
+      "onoff": -3.45,
+      "impact": -1.27,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Ace Bailey",
+      "jersey": "19",
+      "mpg": 31,
+      "onoff": 3.89,
+      "impact": 1.39,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Lauri Markkanen",
+      "jersey": "23",
+      "mpg": 30.9,
+      "onoff": -12.59,
+      "impact": -2.36,
+      "played_share": 0.0,
+      "status": "questionable",
+      "detail": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers."
+     },
+     {
+      "name": "Jaren Jackson Jr.",
+      "jersey": "20",
+      "mpg": 26.0,
+      "onoff": -12.99,
+      "impact": -1.04,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City."
+     },
+     {
+      "name": "Brice Sensabaugh",
+      "jersey": "28",
+      "mpg": 23.9,
+      "onoff": -1.49,
+      "impact": -0.33,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Svi Mykhailiuk",
+      "jersey": "10",
+      "mpg": 23.2,
+      "onoff": 1.78,
+      "impact": 0.34,
+      "played_share": 0.73,
+      "status": "out",
+      "detail": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers."
+     },
+     {
+      "name": "Jaxson Hayes",
+      "jersey": "11",
+      "mpg": 22.9,
+      "onoff": -10.64,
+      "impact": -2.24,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Josh Green",
+      "jersey": "5",
+      "mpg": 21.6,
+      "onoff": 5.58,
+      "impact": 1.0,
+      "played_share": 0.87,
+      "status": "out",
+      "detail": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
+     },
+     {
+      "name": "Mo Bamba",
+      "jersey": "44",
+      "mpg": 20.1,
+      "onoff": 0.83,
+      "impact": 0.12,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jusuf Nurkic",
+      "jersey": "30",
+      "mpg": 20,
+      "onoff": 10.99,
+      "impact": 0.65,
+      "played_share": 0.33,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Josh Okogie",
+      "jersey": "21",
+      "mpg": 17.1,
+      "onoff": -3.72,
+      "impact": -0.54,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Cam Thomas",
+      "jersey": "24",
+      "mpg": 16.3,
+      "onoff": 8.55,
+      "impact": 0.22,
+      "played_share": 0.2,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -1.76
+   },
+   "projection": {
+    "base_margin": 7.86,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "LAL injuries / lineup",
+      "pts": -4.23,
+      "favours": "UTAH",
+      "size": 4.23
+     },
+     {
+      "label": "UTAH injuries / lineup",
+      "pts": 1.76,
+      "favours": "LAL",
+      "size": 1.76
+     }
+    ],
+    "margin": 5.39,
+    "total": 225.9,
+    "home_pts": 115.6,
+    "away_pts": 110.2,
+    "margin_lo": -10.6,
+    "margin_hi": 21.4,
+    "total_lo": 202.8,
+    "total_hi": 248.9,
+    "home_win_p": 0.6668,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "LAL",
+       "line": null,
+       "model_p": 0.6668,
+       "market_p": 0.6713,
+       "blend_p": 0.6686,
+       "edge": -0.0027,
+       "best_price": 1.45,
+       "best_book": "Betfair",
+       "ev": -0.0305,
+       "kelly": 0.0,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "UTAH",
+       "line": null,
+       "model_p": 0.3332,
+       "market_p": 0.3287,
+       "blend_p": 0.3314,
+       "edge": 0.0027,
+       "best_price": 3.15,
+       "best_book": "Betfair",
+       "ev": 0.0438,
+       "kelly": 0.0204,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "UTAH",
+      "line": null,
+      "verdict": "Pass",
+      "edge": 0.0027,
+      "ev": 0.0438,
+      "price": 3.15,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "LAL -6.5",
+       "line": -6.5,
+       "model_p": 0.4646,
+       "market_p": 0.4934,
+       "blend_p": 0.4761,
+       "edge": -0.0172,
+       "best_price": 1.95,
+       "best_book": "Unibet",
+       "ev": -0.0716,
+       "kelly": 0.0,
+       "n_books": 5
+      },
+      {
+       "side": "away",
+       "label": "UTAH +6.5",
+       "line": 6.5,
+       "model_p": 0.5354,
+       "market_p": 0.5066,
+       "blend_p": 0.5239,
+       "edge": 0.0172,
+       "best_price": 1.9,
+       "best_book": "SportsBet",
+       "ev": -0.0046,
+       "kelly": 0.0,
+       "n_books": 5
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "UTAH +6.5",
+      "line": 6.5,
+      "verdict": "Pass",
+      "edge": 0.0172,
+      "ev": -0.0046,
+      "price": 1.9,
+      "book": "SportsBet",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 222.5",
+       "line": 222.5,
+       "model_p": 0.5749,
+       "market_p": 0.4987,
+       "blend_p": 0.5444,
+       "edge": 0.0457,
+       "best_price": 1.92,
+       "best_book": "TABtouch",
+       "ev": 0.0453,
+       "kelly": 0.0492,
+       "n_books": 4
+      },
+      {
+       "side": "under",
+       "label": "Under 222.5",
+       "line": 222.5,
+       "model_p": 0.4251,
+       "market_p": 0.5013,
+       "blend_p": 0.4556,
+       "edge": -0.0457,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": -0.1344,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 222.5",
+      "line": 222.5,
+      "verdict": "Value bet",
+      "edge": 0.0457,
+      "ev": 0.0453,
+      "price": 1.92,
+      "book": "TABtouch",
+      "stake_pct": 0.0059,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [
+    "Lauri Markkanen (UTAH) is questionable: worth ~1.2 pts. Re-check before tip-off."
+   ],
+   "movement": {
+    "open": {
+     "home_p": 0.6713,
+     "spread": -6.5,
+     "total": 222.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.6713,
+     "spread": -6.5,
+     "total": 222.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937116",
+   "tip_utc": "2026-12-11T03:00:00+00:00",
+   "tip_local": "Fri 11 Dec, 1:00pm",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 10:00 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "SAC",
+    "name": "Sacramento Kings",
+    "colors": [
+     "#5A2D81",
+     "#63727A"
+    ],
+    "stats": {
+     "record": "2-20",
+     "last10": "1-9",
+     "last10_margin": -13.3,
+     "pace": 100.5,
+     "ortg": 105.4,
+     "drtg": 118.4,
+     "adj_off": -4.6,
+     "adj_def": -4.2,
+     "adj_net": -8.8,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Ben Simmons",
+      "status": "out",
+      "detail": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Zach LaVine",
+      "status": "out",
+      "detail": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",
+      "impact": 0.04,
+      "exp_min": 32.8,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Domantas Sabonis",
+      "note": ""
+     },
+     {
+      "name": "De'Andre Hunter",
+      "note": ""
+     },
+     {
+      "name": "Precious Achiuwa",
+      "note": ""
+     },
+     {
+      "name": "Keegan Murray",
+      "note": ""
+     },
+     {
+      "name": "Darius Acuff Jr.",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Darius Acuff Jr.",
+      "jersey": "5",
+      "mpg": 36.8,
+      "onoff": 2.74,
+      "impact": 1.21,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "De'Andre Hunter",
+      "jersey": "15",
+      "mpg": 36.4,
+      "onoff": -0.69,
+      "impact": -0.28,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Zach LaVine",
+      "jersey": "8",
+      "mpg": 32.8,
+      "onoff": -0.23,
+      "impact": -0.07,
+      "played_share": 0.6,
+      "status": "out",
+      "detail": "LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports."
+     },
+     {
+      "name": "Keegan Murray",
+      "jersey": "13",
+      "mpg": 32.2,
+      "onoff": -1.32,
+      "impact": -0.39,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Domantas Sabonis",
+      "jersey": "11",
+      "mpg": 30.4,
+      "onoff": -1.01,
+      "impact": -0.34,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Precious Achiuwa",
+      "jersey": "9",
+      "mpg": 19.8,
+      "onoff": -3.76,
+      "impact": -0.66,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Leaky Black",
+      "jersey": "19",
+      "mpg": 18.7,
+      "onoff": -1.79,
+      "impact": -0.24,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Emanuel Sharp",
+      "jersey": "34",
+      "mpg": 17.1,
+      "onoff": 10.37,
+      "impact": 1.44,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Dylan Cardwell",
+      "jersey": "32",
+      "mpg": 14,
+      "onoff": 11.66,
+      "impact": 0.88,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Maxime Raynaud",
+      "jersey": "42",
+      "mpg": 13,
+      "onoff": -22.63,
+      "impact": -0.25,
+      "played_share": 0.13,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Gabe Vincent",
+      "jersey": "10",
+      "mpg": 11.8,
+      "onoff": 2.57,
+      "impact": 0.06,
+      "played_share": 0.33,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Daeqwon Plowden",
+      "jersey": "29",
+      "mpg": 10.1,
+      "onoff": -6.79,
+      "impact": -0.31,
+      "played_share": 0.6,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -0.5
+   },
+   "away": {
+    "abbr": "MIN",
+    "name": "Minnesota Timberwolves",
+    "colors": [
+     "#0C2340",
+     "#78BE20"
+    ],
+    "stats": {
+     "record": "18-6",
+     "last10": "8-2",
+     "last10_margin": 6.5,
+     "pace": 102.1,
+     "ortg": 113.3,
+     "drtg": 104.2,
+     "adj_off": 1.7,
+     "adj_def": 3.9,
+     "adj_net": 5.6,
+     "games": 24
+    },
+    "injuries": [
+     {
+      "name": "LaMelo Ball",
+      "status": "out",
+      "detail": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+      "impact": -1.34,
+      "exp_min": 30.1,
+      "note": ""
+     },
+     {
+      "name": "Joan Beringer",
+      "status": "questionable",
+      "detail": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
+      "impact": -0.13,
+      "exp_min": 18.2,
+      "note": ""
+     },
+     {
+      "name": "Jaylen Clark",
+      "status": "out",
+      "detail": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+      "impact": -0.02,
+      "exp_min": 15.5,
+      "note": ""
+     },
+     {
+      "name": "Donte DiVincenzo",
+      "status": "out",
+      "detail": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Anthony Edwards",
+      "status": "out",
+      "detail": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
+      "impact": 0.0,
+      "exp_min": 33.8,
+      "note": "Out for a while - already reflected in team ratings"
+     },
+     {
+      "name": "Terrence Shannon Jr.",
+      "status": "questionable",
+      "detail": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
+      "impact": 1.4,
+      "exp_min": 26.1,
+      "note": ""
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Trey Lyles",
+      "note": ""
+     },
+     {
+      "name": "Jonathan Kuminga",
+      "note": ""
+     },
+     {
+      "name": "Rudy Gobert",
+      "note": ""
+     },
+     {
+      "name": "Ayo Dosunmu",
+      "note": ""
+     },
+     {
+      "name": "Terrence Shannon Jr.",
+      "note": "questionable"
+     }
+    ],
+    "roster": [
+     {
+      "name": "Jaden McDaniels",
+      "jersey": "3",
+      "mpg": 33.9,
+      "onoff": 5.8,
+      "impact": 2.3,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Anthony Edwards",
+      "jersey": "5",
+      "mpg": 33.8,
+      "onoff": 15.3,
+      "impact": 1.98,
+      "played_share": 0.0,
+      "status": "out",
+      "detail": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced."
+     },
+     {
+      "name": "Ayo Dosunmu",
+      "jersey": "13",
+      "mpg": 33.6,
+      "onoff": 8.26,
+      "impact": 3.27,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jonathan Kuminga",
+      "jersey": "24",
+      "mpg": 32.6,
+      "onoff": 6.2,
+      "impact": 2.31,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "LaMelo Ball",
+      "jersey": "1",
+      "mpg": 30.1,
+      "onoff": 6.77,
+      "impact": 2.01,
+      "played_share": 0.67,
+      "status": "out",
+      "detail": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento."
+     },
+     {
+      "name": "Rudy Gobert",
+      "jersey": "27",
+      "mpg": 29.1,
+      "onoff": -2.1,
+      "impact": -0.67,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Terrence Shannon Jr.",
+      "jersey": "4",
+      "mpg": 26.1,
+      "onoff": -12.74,
+      "impact": -3.22,
+      "played_share": 0.93,
+      "status": "questionable",
+      "detail": "Shannon (knee) is listed as questionable for Thursday's game against the Kings."
+     },
+     {
+      "name": "Trey Lyles",
+      "jersey": "41",
+      "mpg": 22.2,
+      "onoff": 2.8,
+      "impact": 0.58,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bones Hyland",
+      "jersey": "8",
+      "mpg": 19.2,
+      "onoff": -9.89,
+      "impact": -1.58,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Joan Beringer",
+      "jersey": "19",
+      "mpg": 18.2,
+      "onoff": 1.6,
+      "impact": 0.25,
+      "played_share": 1.0,
+      "status": "questionable",
+      "detail": "Beringer (knee) is listed as questionable for Thursday's game against the Kings."
+     },
+     {
+      "name": "Jaylen Clark",
+      "jersey": "7",
+      "mpg": 15.5,
+      "onoff": 1.24,
+      "impact": 0.09,
+      "played_share": 0.27,
+      "status": "out",
+      "detail": "Clark (hamstring) is out for Thursday's game in Sacramento."
+     },
+     {
+      "name": "Zyon Pullin",
+      "jersey": "15",
+      "mpg": 9.7,
+      "onoff": -5.77,
+      "impact": -0.13,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Cody Williams",
+      "jersey": "9",
+      "mpg": 6.4,
+      "onoff": -34.33,
+      "impact": -0.48,
+      "played_share": 0.53,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -0.13
+   },
+   "projection": {
+    "base_margin": -13.14,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "SAC injuries / lineup",
+      "pts": -0.5,
+      "favours": "MIN",
+      "size": 0.5
+     },
+     {
+      "label": "MIN injuries / lineup",
+      "pts": 0.13,
+      "favours": "SAC",
+      "size": 0.13
+     }
+    ],
+    "margin": -13.51,
+    "total": 222.8,
+    "home_pts": 104.6,
+    "away_pts": 118.1,
+    "margin_lo": -29.5,
+    "margin_hi": 2.5,
+    "total_lo": 199.7,
+    "total_hi": 245.8,
+    "home_win_p": 0.1399,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "SAC",
+       "line": null,
+       "model_p": 0.1399,
+       "market_p": 0.2315,
+       "blend_p": 0.1765,
+       "edge": -0.055,
+       "best_price": 4.5,
+       "best_book": "Betfair",
+       "ev": -0.2056,
+       "kelly": 0.0,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "MIN",
+       "line": null,
+       "model_p": 0.8601,
+       "market_p": 0.7685,
+       "blend_p": 0.8235,
+       "edge": 0.055,
+       "best_price": 1.28,
+       "best_book": "Unibet",
+       "ev": 0.054,
+       "kelly": 0.193,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "MIN",
+      "line": null,
+      "verdict": "Lean",
+      "edge": 0.055,
+      "ev": 0.054,
+      "price": 1.28,
+      "book": "Unibet",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "SAC +9.5",
+       "line": 9.5,
+       "model_p": 0.3742,
+       "market_p": 0.5,
+       "blend_p": 0.4245,
+       "edge": -0.0755,
+       "best_price": 1.92,
+       "best_book": "SportsBet",
+       "ev": -0.1849,
+       "kelly": 0.0,
+       "n_books": 4
+      },
+      {
+       "side": "away",
+       "label": "MIN -9.5",
+       "line": -9.5,
+       "model_p": 0.6258,
+       "market_p": 0.5,
+       "blend_p": 0.5755,
+       "edge": 0.0755,
+       "best_price": 1.93,
+       "best_book": "TABtouch",
+       "ev": 0.1107,
+       "kelly": 0.119,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "away",
+      "label": "MIN -9.5",
+      "line": -9.5,
+      "verdict": "Value bet",
+      "edge": 0.0755,
+      "ev": 0.1107,
+      "price": 1.93,
+      "book": "TABtouch",
+      "stake_pct": 0.0096,
+      "reason": ""
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 216.5",
+       "line": 216.5,
+       "model_p": 0.6368,
+       "market_p": 0.5026,
+       "blend_p": 0.5831,
+       "edge": 0.0805,
+       "best_price": 1.9,
+       "best_book": "PointsBet (AU)",
+       "ev": 0.108,
+       "kelly": 0.12,
+       "n_books": 3
+      },
+      {
+       "side": "under",
+       "label": "Under 216.5",
+       "line": 216.5,
+       "model_p": 0.3632,
+       "market_p": 0.4974,
+       "blend_p": 0.4169,
+       "edge": -0.0805,
+       "best_price": 1.95,
+       "best_book": "TAB",
+       "ev": -0.1871,
+       "kelly": 0.0,
+       "n_books": 3
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 216.5",
+      "line": 216.5,
+      "verdict": "Lean",
+      "edge": 0.0805,
+      "ev": 0.108,
+      "price": 1.9,
+      "book": "PointsBet (AU)",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    }
+   ],
+   "warnings": [
+    "Terrence Shannon Jr. (MIN) is questionable: worth ~1.4 pts. Re-check before tip-off."
+   ],
+   "movement": {
+    "open": {
+     "home_p": 0.2315,
+     "spread": 9.5,
+     "total": 216.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.2315,
+     "spread": 9.5,
+     "total": 216.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
+  },
+  {
+   "id": "401937117",
+   "tip_utc": "2026-12-11T03:30:00+00:00",
+   "tip_local": "Fri 11 Dec, 1:30pm",
+   "et_date": "2026-12-10",
+   "state": "pre",
+   "status_text": "12/10 - 10:30 PM EST",
+   "score": null,
+   "home": {
+    "abbr": "LAC",
+    "name": "Los Angeles Clippers",
+    "colors": [
+     "#C8102E",
+     "#1D428A"
+    ],
+    "stats": {
+     "record": "5-17",
+     "last10": "1-9",
+     "last10_margin": -7.3,
+     "pace": 100.6,
+     "ortg": 108.7,
+     "drtg": 114.3,
+     "adj_off": -2.0,
+     "adj_def": -0.7,
+     "adj_net": -2.7,
+     "games": 22
+    },
+    "injuries": [
+     {
+      "name": "Yanic Konan Niederhauser",
+      "status": "questionable",
+      "detail": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
+      "impact": -0.1,
+      "exp_min": 12.6,
+      "note": ""
+     },
+     {
+      "name": "Bradley Beal",
+      "status": "out",
+      "detail": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     },
+     {
+      "name": "Jordan Miller",
+      "status": "out",
+      "detail": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
+      "impact": 0.0,
+      "exp_min": 0,
+      "note": "No minutes this season"
+     }
+    ],
+    "lineup": [
+     {
+      "name": "Brandon Ingram",
+      "note": ""
+     },
+     {
+      "name": "Derrick Jones Jr.",
+      "note": ""
+     },
+     {
+      "name": "Rui Hachimura",
+      "note": ""
+     },
+     {
+      "name": "Brook Lopez",
+      "note": ""
+     },
+     {
+      "name": "Darius Garland",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Darius Garland",
+      "jersey": "10",
+      "mpg": 31.9,
+      "onoff": -12.8,
+      "impact": -4.62,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Brandon Ingram",
+      "jersey": "7",
+      "mpg": 31,
+      "onoff": 6.11,
+      "impact": 0.93,
+      "played_share": 0.4,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Rui Hachimura",
+      "jersey": "28",
+      "mpg": 30.1,
+      "onoff": -4.34,
+      "impact": -1.33,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Derrick Jones Jr.",
+      "jersey": "5",
+      "mpg": 27.9,
+      "onoff": -2.12,
+      "impact": -0.61,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Brook Lopez",
+      "jersey": "11",
+      "mpg": 25.3,
+      "onoff": 1.96,
+      "impact": 0.49,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Max Strus",
+      "jersey": "31",
+      "mpg": 24.7,
+      "onoff": -3.75,
+      "impact": -0.77,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kris Dunn",
+      "jersey": "8",
+      "mpg": 22.8,
+      "onoff": -0.76,
+      "impact": -0.17,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Keaton Wagler",
+      "jersey": "1",
+      "mpg": 19.3,
+      "onoff": -1.15,
+      "impact": -0.2,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Kobe Sanders",
+      "jersey": "4",
+      "mpg": 15.4,
+      "onoff": 5.32,
+      "impact": 0.67,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Gradey Dick",
+      "jersey": "9",
+      "mpg": 14.3,
+      "onoff": 9.55,
+      "impact": 0.85,
+      "played_share": 0.67,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Isaiah Jackson",
+      "jersey": "23",
+      "mpg": 14.1,
+      "onoff": -1.42,
+      "impact": -0.16,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Yanic Konan Niederhauser",
+      "jersey": "14",
+      "mpg": 12.6,
+      "onoff": -24.06,
+      "impact": -0.6,
+      "played_share": 0.33,
+      "status": "questionable",
+      "detail": "Niederhauser (toe) is questionable for Thursday's game against the Rockets."
+     },
+     {
+      "name": "Baba Miller",
+      "jersey": "18",
+      "mpg": 8.3,
+      "onoff": 9.15,
+      "impact": 0.3,
+      "played_share": 0.73,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": 0.77
+   },
+   "away": {
+    "abbr": "HOU",
+    "name": "Houston Rockets",
+    "colors": [
+     "#CE1141",
+     "#000000"
+    ],
+    "stats": {
+     "record": "18-5",
+     "last10": "8-2",
+     "last10_margin": 9.9,
+     "pace": 98.5,
+     "ortg": 120.2,
+     "drtg": 110.8,
+     "adj_off": 3.6,
+     "adj_def": 3.3,
+     "adj_net": 6.8,
+     "games": 23
+    },
+    "injuries": [],
+    "lineup": [
+     {
+      "name": "Kevin Durant",
+      "note": ""
+     },
+     {
+      "name": "Jabari Smith Jr.",
+      "note": ""
+     },
+     {
+      "name": "Alperen Sengun",
+      "note": ""
+     },
+     {
+      "name": "Fred VanVleet",
+      "note": ""
+     },
+     {
+      "name": "Amen Thompson",
+      "note": ""
+     }
+    ],
+    "roster": [
+     {
+      "name": "Kevin Durant",
+      "jersey": "7",
+      "mpg": 32.9,
+      "onoff": 10.55,
+      "impact": 4.05,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Alperen Sengun",
+      "jersey": "28",
+      "mpg": 32.9,
+      "onoff": 10.09,
+      "impact": 3.73,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Amen Thompson",
+      "jersey": "1",
+      "mpg": 32.7,
+      "onoff": -11.02,
+      "impact": -4.1,
+      "played_share": 0.93,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jabari Smith Jr.",
+      "jersey": "10",
+      "mpg": 31.5,
+      "onoff": 3.53,
+      "impact": 1.28,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Fred VanVleet",
+      "jersey": "5",
+      "mpg": 29.6,
+      "onoff": 6.79,
+      "impact": 2.03,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Tari Eason",
+      "jersey": "17",
+      "mpg": 23,
+      "onoff": -3.39,
+      "impact": -0.77,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Marcus Smart",
+      "jersey": "36",
+      "mpg": 21.2,
+      "onoff": -0.06,
+      "impact": -0.01,
+      "played_share": 0.8,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Reed Sheppard",
+      "jersey": "15",
+      "mpg": 19.1,
+      "onoff": 2.96,
+      "impact": 0.47,
+      "played_share": 1.0,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Steven Adams",
+      "jersey": "12",
+      "mpg": 13.9,
+      "onoff": -1.64,
+      "impact": -0.07,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Bogdan Bogdanovic",
+      "jersey": "31",
+      "mpg": 11.5,
+      "onoff": -9.32,
+      "impact": -0.66,
+      "played_share": 0.87,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Clint Capela",
+      "jersey": "30",
+      "mpg": 10,
+      "onoff": 2.91,
+      "impact": 0.09,
+      "played_share": 0.13,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Isaiah Crawford",
+      "jersey": "27",
+      "mpg": 5.9,
+      "onoff": -13.47,
+      "impact": -0.18,
+      "played_share": 0.47,
+      "status": "available",
+      "detail": ""
+     },
+     {
+      "name": "Jae'Sean Tate",
+      "jersey": "8",
+      "mpg": 4.7,
+      "onoff": -30.09,
+      "impact": -0.2,
+      "played_share": 0.4,
+      "status": "available",
+      "detail": ""
+     }
+    ],
+    "injury_adj": -0.37
+   },
+   "projection": {
+    "base_margin": -8.25,
+    "home_court": 1.31,
+    "adjustments": [
+     {
+      "label": "LAC injuries / lineup",
+      "pts": 0.77,
+      "favours": "LAC",
+      "size": 0.77
+     },
+     {
+      "label": "HOU injuries / lineup",
+      "pts": 0.37,
+      "favours": "LAC",
+      "size": 0.37
+     }
+    ],
+    "margin": -7.1,
+    "total": 224.6,
+    "home_pts": 108.7,
+    "away_pts": 115.8,
+    "margin_lo": -23.1,
+    "margin_hi": 8.9,
+    "total_lo": 201.5,
+    "total_hi": 247.6,
+    "home_win_p": 0.285,
+    "interval": 0.8
+   },
+   "markets": [
+    {
+     "market": "h2h",
+     "title": "Moneyline",
+     "sides": [
+      {
+       "side": "home",
+       "label": "LAC",
+       "line": null,
+       "model_p": 0.285,
+       "market_p": 0.2381,
+       "blend_p": 0.2662,
+       "edge": 0.0282,
+       "best_price": 4.4,
+       "best_book": "Betfair",
+       "ev": 0.1715,
+       "kelly": 0.0504,
+       "n_books": 13
+      },
+      {
+       "side": "away",
+       "label": "HOU",
+       "line": null,
+       "model_p": 0.715,
+       "market_p": 0.7619,
+       "blend_p": 0.7338,
+       "edge": -0.0282,
+       "best_price": 1.28,
+       "best_book": "Betfair",
+       "ev": -0.0608,
+       "kelly": 0.0,
+       "n_books": 13
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "LAC",
+      "line": null,
+      "verdict": "Lean",
+      "edge": 0.0282,
+      "ev": 0.1715,
+      "price": 4.4,
+      "book": "Betfair",
+      "stake_pct": 0.0,
+      "reason": ""
+     }
+    },
+    {
+     "market": "spreads",
+     "title": "Spread",
+     "sides": [
+      {
+       "side": "home",
+       "label": "LAC +9.5",
+       "line": 9.5,
+       "model_p": 0.5761,
+       "market_p": 0.5033,
+       "blend_p": 0.547,
+       "edge": 0.0437,
+       "best_price": 1.9,
+       "best_book": "Unibet",
+       "ev": 0.0393,
+       "kelly": 0.0437,
+       "n_books": 4
+      },
+      {
+       "side": "away",
+       "label": "HOU -9.5",
+       "line": -9.5,
+       "model_p": 0.4239,
+       "market_p": 0.4967,
+       "blend_p": 0.453,
+       "edge": -0.0437,
+       "best_price": 1.92,
+       "best_book": "SportsBet",
+       "ev": -0.1302,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "home",
+      "label": "LAC +9.5",
+      "line": 9.5,
+      "verdict": "Lean",
+      "edge": 0.0437,
+      "ev": 0.0393,
+      "price": 1.9,
+      "book": "Unibet",
+      "stake_pct": 0.0,
+      "reason": "another bet on this game was stronger"
+     }
+    },
+    {
+     "market": "totals",
+     "title": "Total",
+     "sides": [
+      {
+       "side": "over",
+       "label": "Over 221.5",
+       "line": 221.5,
+       "model_p": 0.5684,
+       "market_p": 0.5,
+       "blend_p": 0.541,
+       "edge": 0.041,
+       "best_price": 1.94,
+       "best_book": "SportsBet",
+       "ev": 0.0496,
+       "kelly": 0.0527,
+       "n_books": 4
+      },
+      {
+       "side": "under",
+       "label": "Under 221.5",
+       "line": 221.5,
+       "model_p": 0.4316,
+       "market_p": 0.5,
+       "blend_p": 0.459,
+       "edge": -0.041,
+       "best_price": 1.91,
+       "best_book": "PlayUp",
+       "ev": -0.1234,
+       "kelly": 0.0,
+       "n_books": 4
+      }
+     ],
+     "pick": {
+      "side": "over",
+      "label": "Over 221.5",
+      "line": 221.5,
+      "verdict": "Value bet",
+      "edge": 0.041,
+      "ev": 0.0496,
+      "price": 1.94,
+      "book": "SportsBet",
+      "stake_pct": 0.0063,
+      "reason": ""
+     }
+    }
+   ],
+   "warnings": [],
+   "movement": {
+    "open": {
+     "home_p": 0.2381,
+     "spread": 9.5,
+     "total": 221.5,
+     "at": "2026-12-10T08:40:27.420450+00:00"
+    },
+    "now": {
+     "home_p": 0.2381,
+     "spread": 9.5,
+     "total": 221.5
+    }
+   },
+   "odds_updated": "2026-12-10T08:41:01Z"
   }
  ],
  "settings": {
