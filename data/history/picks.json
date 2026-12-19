@@ -8230,9 +8230,11 @@
    "close_fair_p": 0.4,
    "close_price": 2.45,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 1.277,
+   "clv": 0.008,
+   "final": "OKC 109 - CHA 121",
+   "flat_profit": 1.52
   },
   "401910135:h2h:home": {
    "id": "401910135:h2h:home",
@@ -8257,9 +8259,11 @@
    "close_fair_p": 0.252,
    "close_price": 4.3,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 2.52,
+   "clv": 0.008,
+   "final": "NY 105 - WSH 108",
+   "flat_profit": 3.0
   },
   "401910139:h2h:away": {
    "id": "401910139:h2h:away",
@@ -8284,9 +8288,11 @@
    "close_fair_p": 0.5949,
    "close_price": 1.67,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.63,
+   "clv": 0.0054,
+   "final": "GS 112 - TOR 115",
+   "flat_profit": -1.0
   },
   "401910136:spreads:home": {
    "id": "401910136:spreads:home",
@@ -8311,9 +8317,11 @@
    "close_fair_p": 0.4895,
    "close_price": 1.95,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.798,
+   "clv": -0.0455,
+   "final": "UTAH 129 - BOS 144",
+   "flat_profit": 0.95
   },
   "401910137:h2h:home": {
    "id": "401910137:h2h:home",
@@ -8338,9 +8346,11 @@
    "close_fair_p": 0.4081,
    "close_price": 2.4,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.84,
+   "clv": -0.0124,
+   "final": "ORL 101 - BKN 97",
+   "flat_profit": -1.0
   },
   "401910138:h2h:home": {
    "id": "401910138:h2h:home",
@@ -8365,9 +8375,11 @@
    "close_fair_p": 0.5104,
    "close_price": 2.0,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.823,
+   "clv": 0.0106,
+   "final": "CLE 109 - DET 118",
+   "flat_profit": 0.98
   },
   "401910140:h2h:home": {
    "id": "401910140:h2h:home",
@@ -8392,9 +8404,11 @@
    "close_fair_p": 0.3541,
    "close_price": 2.94,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.84,
+   "clv": 0.034,
+   "final": "HOU 131 - MEM 104",
+   "flat_profit": -1.0
   },
   "401910141:h2h:home": {
    "id": "401910141:h2h:home",
@@ -8419,9 +8433,11 @@
    "close_fair_p": 0.3271,
    "close_price": 3.2,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.84,
+   "clv": 0.014,
+   "final": "PHX 119 - MIL 113",
+   "flat_profit": -1.0
   },
   "401910142:h2h:home": {
    "id": "401910142:h2h:home",
@@ -8446,9 +8462,11 @@
    "close_fair_p": 0.5366,
    "close_price": 1.84,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.84,
+   "clv": -0.0234,
+   "final": "LAL 131 - MIN 116",
+   "flat_profit": -1.0
   },
   "401910144:totals:over": {
    "id": "401910144:totals:over",
@@ -8473,9 +8491,11 @@
    "close_fair_p": 0.4987,
    "close_price": 1.92,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.68,
+   "clv": -0.0425,
+   "final": "CHI 111 - SA 107",
+   "flat_profit": -1.0
   },
   "401910137:spreads:home": {
    "id": "401910137:spreads:home",
@@ -8500,9 +8520,11 @@
    "close_fair_p": 0.5079,
    "close_price": 2.0,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.76,
+   "clv": 0.0158,
+   "final": "ORL 101 - BKN 97",
+   "flat_profit": -1.0
   },
   "401910134:spreads:away": {
    "id": "401910134:spreads:away",
@@ -8527,6 +8549,89 @@
    "close_fair_p": 0.5144,
    "close_price": 1.87,
    "close_at": "2026-12-18T23:43:41.602668+00:00",
+   "result": "loss",
+   "profit_units": -0.5,
+   "clv": -0.0381,
+   "final": "LAC 106 - MIA 117",
+   "flat_profit": -1.0
+  },
+  "401910145:h2h:home": {
+   "id": "401910145:h2h:home",
+   "game_id": "401910145",
+   "date": "2026-12-19",
+   "tip": "2026-12-19T23:00:00+00:00",
+   "matchup": "POR @ CHA",
+   "market": "h2h",
+   "side": "home",
+   "label": "CHA",
+   "line": null,
+   "price": 2.58,
+   "book": "Betfair",
+   "model_p": 0.4497,
+   "blend_p": 0.4286,
+   "fair_p": 0.397,
+   "edge": 0.0316,
+   "ev": 0.1059,
+   "stake_pct": 0.0168,
+   "flagged_at": "2026-12-19T22:11:37.004366+00:00",
+   "close_line": null,
+   "close_fair_p": 0.397,
+   "close_price": 2.58,
+   "close_at": "2026-12-19T22:11:37.004366+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  "401910146:h2h:home": {
+   "id": "401910146:h2h:home",
+   "game_id": "401910146",
+   "date": "2026-12-19",
+   "tip": "2026-12-20T00:00:00+00:00",
+   "matchup": "ORL @ ATL",
+   "market": "h2h",
+   "side": "home",
+   "label": "ATL",
+   "line": null,
+   "price": 1.64,
+   "book": "Betfair",
+   "model_p": 0.7771,
+   "blend_p": 0.7094,
+   "fair_p": 0.6079,
+   "edge": 0.1015,
+   "ev": 0.1635,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-19T22:11:37.004366+00:00",
+   "close_line": null,
+   "close_fair_p": 0.6079,
+   "close_price": 1.64,
+   "close_at": "2026-12-19T22:11:37.004366+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  "401910147:totals:over": {
+   "id": "401910147:totals:over",
+   "game_id": "401910147",
+   "date": "2026-12-19",
+   "tip": "2026-12-20T01:00:00+00:00",
+   "matchup": "CHI @ DAL",
+   "market": "totals",
+   "side": "over",
+   "label": "Over 226.5",
+   "line": 226.5,
+   "price": 1.9,
+   "book": "PointsBet (AU)",
+   "model_p": 0.6158,
+   "blend_p": 0.5695,
+   "fair_p": 0.5,
+   "edge": 0.0695,
+   "ev": 0.082,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-19T22:11:37.004366+00:00",
+   "close_line": 226.5,
+   "close_fair_p": 0.5,
+   "close_price": 1.9,
+   "close_at": "2026-12-19T22:11:37.004366+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
