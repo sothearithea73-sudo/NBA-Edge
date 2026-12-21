@@ -1,56 +1,56 @@
 {
  "overall": {
-  "bets": 299,
-  "pending": 10,
-  "wins": 142,
-  "losses": 157,
+  "bets": 303,
+  "pending": 6,
+  "wins": 144,
+  "losses": 159,
   "pushes": 0,
-  "staked_units": 340.59,
-  "profit_units": -10.97,
-  "roi": -0.0322,
-  "flat_roi": 0.0097,
-  "avg_clv": -0.0155,
-  "beat_close_pct": 0.318
+  "staked_units": 343.54,
+  "profit_units": -9.59,
+  "roi": -0.0279,
+  "flat_roi": 0.0158,
+  "avg_clv": -0.0156,
+  "beat_close_pct": 0.317
  },
  "by_market": {
   "h2h": {
-   "bets": 142,
-   "pending": 5,
-   "wins": 59,
+   "bets": 143,
+   "pending": 4,
+   "wins": 60,
    "losses": 83,
    "pushes": 0,
-   "staked_units": 178.99,
-   "profit_units": -9.67,
-   "roi": -0.054,
-   "flat_roi": 0.0039,
-   "avg_clv": 0.0107,
-   "beat_close_pct": 0.542
+   "staked_units": 179.87,
+   "profit_units": -7.07,
+   "roi": -0.0393,
+   "flat_roi": 0.0245,
+   "avg_clv": 0.0109,
+   "beat_close_pct": 0.545
   },
   "spreads": {
-   "bets": 58,
-   "pending": 2,
+   "bets": 59,
+   "pending": 1,
    "wins": 29,
-   "losses": 29,
+   "losses": 30,
    "pushes": 0,
-   "staked_units": 59.58,
-   "profit_units": -3.04,
-   "roi": -0.0511,
-   "flat_roi": -0.04,
-   "avg_clv": -0.0349,
-   "beat_close_pct": 0.121
+   "staked_units": 60.15,
+   "profit_units": -3.61,
+   "roi": -0.0601,
+   "flat_roi": -0.0563,
+   "avg_clv": -0.035,
+   "beat_close_pct": 0.119
   },
   "totals": {
-   "bets": 99,
-   "pending": 3,
-   "wins": 54,
-   "losses": 45,
+   "bets": 101,
+   "pending": 1,
+   "wins": 55,
+   "losses": 46,
    "pushes": 0,
-   "staked_units": 102.02,
-   "profit_units": 1.75,
-   "roi": 0.0171,
-   "flat_roi": 0.0473,
+   "staked_units": 103.52,
+   "profit_units": 1.09,
+   "roi": 0.0106,
+   "flat_roi": 0.0455,
    "avg_clv": -0.0416,
-   "beat_close_pct": 0.111
+   "beat_close_pct": 0.109
   }
  },
  "picks": [
@@ -74,9 +74,9 @@
    "stake_pct": 0.0077,
    "flagged_at": "2026-12-20T19:21:11.162394+00:00",
    "close_line": null,
-   "close_fair_p": 0.3827,
-   "close_price": 2.68,
-   "close_at": "2026-12-20T22:58:17.868757+00:00",
+   "close_fair_p": 0.3689,
+   "close_price": 2.72,
+   "close_at": "2026-12-21T02:08:31.216024+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -101,9 +101,9 @@
    "stake_pct": 0.0099,
    "flagged_at": "2026-12-20T22:52:58.259159+00:00",
    "close_line": 4.5,
-   "close_fair_p": 0.5,
-   "close_price": 1.93,
-   "close_at": "2026-12-20T22:58:17.868757+00:00",
+   "close_fair_p": 0.4915,
+   "close_price": 1.95,
+   "close_at": "2026-12-21T02:08:31.216024+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -239,9 +239,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.92,
    "close_at": "2026-12-20T22:58:17.868757+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.405,
+   "clv": -0.04,
+   "final": "UTAH 115 - CLE 119",
+   "flat_profit": 0.92
   },
   {
    "id": "401910153:spreads:home",
@@ -266,9 +268,11 @@
    "close_fair_p": 0.4987,
    "close_price": 1.92,
    "close_at": "2026-12-20T22:58:17.868757+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.57,
+   "clv": -0.0425,
+   "final": "SAC 107 - MIA 119",
+   "flat_profit": -1.0
   },
   {
    "id": "401910151:totals:over",
@@ -293,9 +297,11 @@
    "close_fair_p": 0.5066,
    "close_price": 1.9,
    "close_at": "2026-12-20T19:21:11.162394+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.06,
+   "clv": -0.0375,
+   "final": "PHX 105 - MEM 96",
+   "flat_profit": -1.0
   },
   {
    "id": "401910150:h2h:home",
@@ -320,9 +326,11 @@
    "close_fair_p": 0.2625,
    "close_price": 3.95,
    "close_at": "2026-12-20T19:21:11.162394+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 2.596,
+   "clv": 0.0369,
+   "final": "HOU 106 - TOR 108",
+   "flat_profit": 2.95
   },
   {
    "id": "401910149:h2h:home",
@@ -8996,6 +9004,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-20T22:58:17.868757+00:00",
+ "generated_at": "2026-12-21T02:08:31.216024+00:00",
  "backtest": null
 }

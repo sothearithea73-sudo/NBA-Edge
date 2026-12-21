@@ -8694,9 +8694,11 @@
    "close_fair_p": 0.2625,
    "close_price": 3.95,
    "close_at": "2026-12-20T19:21:11.162394+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 2.596,
+   "clv": 0.0369,
+   "final": "HOU 106 - TOR 108",
+   "flat_profit": 2.95
   },
   "401910151:totals:over": {
    "id": "401910151:totals:over",
@@ -8721,9 +8723,11 @@
    "close_fair_p": 0.5066,
    "close_price": 1.9,
    "close_at": "2026-12-20T19:21:11.162394+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.06,
+   "clv": -0.0375,
+   "final": "PHX 105 - MEM 96",
+   "flat_profit": -1.0
   },
   "401910152:totals:under": {
    "id": "401910152:totals:under",
@@ -8748,9 +8752,11 @@
    "close_fair_p": 0.5,
    "close_price": 1.92,
    "close_at": "2026-12-20T22:58:17.868757+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.405,
+   "clv": -0.04,
+   "final": "UTAH 115 - CLE 119",
+   "flat_profit": 0.92
   },
   "401910154:h2h:home": {
    "id": "401910154:h2h:home",
@@ -8880,9 +8886,9 @@
    "stake_pct": 0.0077,
    "flagged_at": "2026-12-20T19:21:11.162394+00:00",
    "close_line": null,
-   "close_fair_p": 0.3827,
-   "close_price": 2.68,
-   "close_at": "2026-12-20T22:58:17.868757+00:00",
+   "close_fair_p": 0.3689,
+   "close_price": 2.72,
+   "close_at": "2026-12-21T02:08:31.216024+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -8910,9 +8916,11 @@
    "close_fair_p": 0.4987,
    "close_price": 1.92,
    "close_at": "2026-12-20T22:58:17.868757+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.57,
+   "clv": -0.0425,
+   "final": "SAC 107 - MIA 119",
+   "flat_profit": -1.0
   },
   "401910158:spreads:home": {
    "id": "401910158:spreads:home",
@@ -8934,9 +8942,9 @@
    "stake_pct": 0.0099,
    "flagged_at": "2026-12-20T22:52:58.259159+00:00",
    "close_line": 4.5,
-   "close_fair_p": 0.5,
-   "close_price": 1.93,
-   "close_at": "2026-12-20T22:58:17.868757+00:00",
+   "close_fair_p": 0.4915,
+   "close_price": 1.95,
+   "close_at": "2026-12-21T02:08:31.216024+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
