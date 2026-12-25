@@ -1,16 +1,16 @@
 {
  "overall": {
-  "bets": 334,
-  "pending": 5,
-  "wins": 155,
+  "bets": 335,
+  "pending": 6,
+  "wins": 156,
   "losses": 179,
   "pushes": 0,
-  "staked_units": 373.18,
-  "profit_units": -17.0,
-  "roi": -0.0455,
-  "flat_roi": -0.0149,
+  "staked_units": 374.69,
+  "profit_units": -16.23,
+  "roi": -0.0433,
+  "flat_roi": -0.0134,
   "avg_clv": -0.0147,
-  "beat_close_pct": 0.317
+  "beat_close_pct": 0.316
  },
  "by_market": {
   "totals": {
@@ -26,22 +26,9 @@
    "avg_clv": -0.0411,
    "beat_close_pct": 0.1
   },
-  "h2h": {
-   "bets": 160,
-   "pending": 3,
-   "wins": 66,
-   "losses": 94,
-   "pushes": 0,
-   "staked_units": 195.88,
-   "profit_units": -11.11,
-   "roi": -0.0567,
-   "flat_roi": -0.012,
-   "avg_clv": 0.0117,
-   "beat_close_pct": 0.55
-  },
   "spreads": {
    "bets": 64,
-   "pending": 1,
+   "pending": 2,
    "wins": 31,
    "losses": 33,
    "pushes": 0,
@@ -51,6 +38,19 @@
    "flat_roi": -0.0691,
    "avg_clv": -0.0353,
    "beat_close_pct": 0.109
+  },
+  "h2h": {
+   "bets": 161,
+   "pending": 3,
+   "wins": 67,
+   "losses": 94,
+   "pushes": 0,
+   "staked_units": 197.39,
+   "profit_units": -10.34,
+   "roi": -0.0524,
+   "flat_roi": -0.0088,
+   "avg_clv": 0.0115,
+   "beat_close_pct": 0.547
   }
  },
  "picks": [
@@ -73,10 +73,37 @@
    "ev": 0.0458,
    "stake_pct": 0.0108,
    "flagged_at": "2026-12-24T23:51:14.264973+00:00",
-   "close_line": 236.5,
-   "close_fair_p": 0.4947,
-   "close_price": 1.95,
-   "close_at": "2026-12-24T23:51:14.264973+00:00",
+   "close_line": 235.5,
+   "close_fair_p": 0.4994,
+   "close_price": 1.96,
+   "close_at": "2026-12-25T20:35:45.043496+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401909101:spreads:away",
+   "game_id": "401909101",
+   "date": "2026-12-25",
+   "tip": "2026-12-26T03:30:00+00:00",
+   "matchup": "DEN @ GS",
+   "market": "spreads",
+   "side": "away",
+   "label": "DEN -3.5",
+   "line": -3.5,
+   "price": 1.91,
+   "book": "Unibet",
+   "model_p": 0.6534,
+   "blend_p": 0.592,
+   "fair_p": 0.5,
+   "edge": 0.092,
+   "ev": 0.1307,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-25T20:35:45.043496+00:00",
+   "close_line": -3.5,
+   "close_fair_p": 0.5,
+   "close_price": 1.91,
+   "close_at": "2026-12-25T20:35:45.043496+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -101,9 +128,9 @@
    "stake_pct": 0.018,
    "flagged_at": "2026-12-24T23:51:14.264973+00:00",
    "close_line": null,
-   "close_fair_p": 0.6444,
-   "close_price": 1.54,
-   "close_at": "2026-12-24T23:51:14.264973+00:00",
+   "close_fair_p": 0.6173,
+   "close_price": 1.61,
+   "close_at": "2026-12-25T20:35:45.043496+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -127,10 +154,37 @@
    "ev": 0.1468,
    "stake_pct": 0.018,
    "flagged_at": "2026-12-24T23:51:14.264973+00:00",
-   "close_line": -3.5,
-   "close_fair_p": 0.5026,
-   "close_price": 1.94,
-   "close_at": "2026-12-24T23:51:14.264973+00:00",
+   "close_line": -1.5,
+   "close_fair_p": 0.487,
+   "close_price": 2.0,
+   "close_at": "2026-12-25T20:35:45.043496+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401909099:h2h:home",
+   "game_id": "401909099",
+   "date": "2026-12-25",
+   "tip": "2026-12-25T22:00:00+00:00",
+   "matchup": "PHI @ LAL",
+   "market": "h2h",
+   "side": "home",
+   "label": "LAL",
+   "line": null,
+   "price": 1.89,
+   "book": "Betfair",
+   "model_p": 0.6501,
+   "blend_p": 0.5958,
+   "fair_p": 0.5144,
+   "edge": 0.0814,
+   "ev": 0.1261,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-25T20:35:45.043496+00:00",
+   "close_line": null,
+   "close_fair_p": 0.5144,
+   "close_price": 1.89,
+   "close_at": "2026-12-25T20:35:45.043496+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -185,9 +239,11 @@
    "close_fair_p": 0.6506,
    "close_price": 1.51,
    "close_at": "2026-12-24T23:51:14.264973+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.77,
+   "clv": -0.0176,
+   "final": "SA 93 - NY 91",
+   "flat_profit": 0.51
   },
   {
    "id": "401910186:totals:under",
@@ -9876,6 +9932,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-24T23:51:14.264973+00:00",
+ "generated_at": "2026-12-25T20:35:45.043496+00:00",
  "backtest": null
 }
