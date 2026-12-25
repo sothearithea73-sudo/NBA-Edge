@@ -1,16 +1,16 @@
 {
  "overall": {
-  "bets": 335,
-  "pending": 6,
-  "wins": 156,
+  "bets": 336,
+  "pending": 7,
+  "wins": 157,
   "losses": 179,
   "pushes": 0,
-  "staked_units": 374.69,
-  "profit_units": -16.23,
-  "roi": -0.0433,
-  "flat_roi": -0.0134,
+  "staked_units": 376.49,
+  "profit_units": -15.36,
+  "roi": -0.0408,
+  "flat_roi": -0.0119,
   "avg_clv": -0.0147,
-  "beat_close_pct": 0.316
+  "beat_close_pct": 0.315
  },
  "by_market": {
   "totals": {
@@ -28,7 +28,7 @@
   },
   "spreads": {
    "bets": 64,
-   "pending": 2,
+   "pending": 3,
    "wins": 31,
    "losses": 33,
    "pushes": 0,
@@ -40,17 +40,17 @@
    "beat_close_pct": 0.109
   },
   "h2h": {
-   "bets": 161,
+   "bets": 162,
    "pending": 3,
-   "wins": 67,
+   "wins": 68,
    "losses": 94,
    "pushes": 0,
-   "staked_units": 197.39,
-   "profit_units": -10.34,
-   "roi": -0.0524,
-   "flat_roi": -0.0088,
-   "avg_clv": 0.0115,
-   "beat_close_pct": 0.547
+   "staked_units": 199.19,
+   "profit_units": -9.48,
+   "roi": -0.0476,
+   "flat_roi": -0.0057,
+   "avg_clv": 0.0113,
+   "beat_close_pct": 0.543
   }
  },
  "picks": [
@@ -74,9 +74,9 @@
    "stake_pct": 0.0108,
    "flagged_at": "2026-12-24T23:51:14.264973+00:00",
    "close_line": 235.5,
-   "close_fair_p": 0.4994,
+   "close_fair_p": 0.5,
    "close_price": 1.96,
-   "close_at": "2026-12-25T20:35:45.043496+00:00",
+   "close_at": "2026-12-25T23:38:25.231781+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -100,10 +100,37 @@
    "ev": 0.1307,
    "stake_pct": 0.02,
    "flagged_at": "2026-12-25T20:35:45.043496+00:00",
-   "close_line": -3.5,
+   "close_line": -4.5,
    "close_fair_p": 0.5,
-   "close_price": 1.91,
-   "close_at": "2026-12-25T20:35:45.043496+00:00",
+   "close_price": 1.92,
+   "close_at": "2026-12-25T23:38:25.231781+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401909101:h2h:away",
+   "game_id": "401909101",
+   "date": "2026-12-25",
+   "tip": "2026-12-26T03:30:00+00:00",
+   "matchup": "DEN @ GS",
+   "market": "h2h",
+   "side": "away",
+   "label": "DEN",
+   "line": null,
+   "price": 1.6,
+   "book": "Betfair",
+   "model_p": 0.7046,
+   "blend_p": 0.6697,
+   "fair_p": 0.6173,
+   "edge": 0.0524,
+   "ev": 0.0715,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-25T23:38:25.231781+00:00",
+   "close_line": null,
+   "close_fair_p": 0.6173,
+   "close_price": 1.6,
+   "close_at": "2026-12-25T23:38:25.231781+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -129,8 +156,35 @@
    "flagged_at": "2026-12-24T23:51:14.264973+00:00",
    "close_line": null,
    "close_fair_p": 0.6173,
-   "close_price": 1.61,
-   "close_at": "2026-12-25T20:35:45.043496+00:00",
+   "close_price": 1.63,
+   "close_at": "2026-12-25T23:38:25.231781+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401909100:spreads:home",
+   "game_id": "401909100",
+   "date": "2026-12-25",
+   "tip": "2026-12-26T01:00:00+00:00",
+   "matchup": "OKC @ MIN",
+   "market": "spreads",
+   "side": "home",
+   "label": "MIN -4.5",
+   "line": -4.5,
+   "price": 1.95,
+   "book": "TAB",
+   "model_p": 0.6723,
+   "blend_p": 0.6034,
+   "fair_p": 0.5,
+   "edge": 0.1034,
+   "ev": 0.1766,
+   "stake_pct": 0.02,
+   "flagged_at": "2026-12-25T23:38:25.231781+00:00",
+   "close_line": -4.5,
+   "close_fair_p": 0.5,
+   "close_price": 1.95,
+   "close_at": "2026-12-25T23:38:25.231781+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -212,9 +266,11 @@
    "close_fair_p": 0.6643,
    "close_price": 1.48,
    "close_at": "2026-12-24T23:51:14.264973+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "win",
+   "profit_units": 0.864,
+   "clv": -0.0168,
+   "final": "MIA 85 - BOS 131",
+   "flat_profit": 0.48
   },
   {
    "id": "401909097:h2h:away",
@@ -9932,6 +9988,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-25T20:35:45.043496+00:00",
+ "generated_at": "2026-12-25T23:38:25.231781+00:00",
  "backtest": null
 }
