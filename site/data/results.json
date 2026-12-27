@@ -1,16 +1,16 @@
 {
  "overall": {
-  "bets": 344,
-  "pending": 6,
+  "bets": 346,
+  "pending": 4,
   "wins": 161,
-  "losses": 183,
+  "losses": 185,
   "pushes": 0,
-  "staked_units": 390.8,
-  "profit_units": -17.4,
-  "roi": -0.0445,
-  "flat_roi": -0.0134,
-  "avg_clv": -0.0153,
-  "beat_close_pct": 0.314
+  "staked_units": 392.52,
+  "profit_units": -19.12,
+  "roi": -0.0487,
+  "flat_roi": -0.0191,
+  "avg_clv": -0.0155,
+  "beat_close_pct": 0.312
  },
  "by_market": {
   "h2h": {
@@ -27,17 +27,17 @@
    "beat_close_pct": 0.533
   },
   "totals": {
-   "bets": 112,
-   "pending": 4,
+   "bets": 114,
+   "pending": 2,
    "wins": 60,
-   "losses": 52,
+   "losses": 54,
    "pushes": 0,
-   "staked_units": 115.11,
-   "profit_units": 1.18,
-   "roi": 0.0102,
-   "flat_roi": 0.0288,
-   "avg_clv": -0.0406,
-   "beat_close_pct": 0.107
+   "staked_units": 116.83,
+   "profit_units": -0.54,
+   "roi": -0.0046,
+   "flat_roi": 0.0108,
+   "avg_clv": -0.0409,
+   "beat_close_pct": 0.105
   },
   "spreads": {
    "bets": 67,
@@ -74,9 +74,9 @@
    "stake_pct": 0.0139,
    "flagged_at": "2026-12-26T19:26:34.407929+00:00",
    "close_line": null,
-   "close_fair_p": 0.2505,
-   "close_price": 4.2,
-   "close_at": "2026-12-26T23:14:34.312589+00:00",
+   "close_fair_p": 0.2395,
+   "close_price": 4.4,
+   "close_at": "2026-12-27T02:36:30.205169+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -185,9 +185,11 @@
    "close_fair_p": 0.4914,
    "close_price": 1.95,
    "close_at": "2026-12-26T23:14:34.312589+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.69,
+   "clv": -0.0242,
+   "final": "TOR 84 - ORL 94",
+   "flat_profit": -1.0
   },
   {
    "id": "401910190:totals:over",
@@ -212,9 +214,11 @@
    "close_fair_p": 0.4954,
    "close_price": 1.95,
    "close_at": "2026-12-26T23:02:57.512735+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.03,
+   "clv": -0.1008,
+   "final": "NO 110 - BKN 113",
+   "flat_profit": -1.0
   },
   {
    "id": "401910188:totals:over",
@@ -10193,6 +10197,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-26T23:14:34.312589+00:00",
+ "generated_at": "2026-12-27T02:36:30.205169+00:00",
  "backtest": null
 }

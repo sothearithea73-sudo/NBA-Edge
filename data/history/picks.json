@@ -9999,9 +9999,11 @@
    "close_fair_p": 0.4954,
    "close_price": 1.95,
    "close_at": "2026-12-26T23:02:57.512735+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -1.03,
+   "clv": -0.1008,
+   "final": "NO 110 - BKN 113",
+   "flat_profit": -1.0
   },
   "401910191:totals:over": {
    "id": "401910191:totals:over",
@@ -10026,9 +10028,11 @@
    "close_fair_p": 0.4914,
    "close_price": 1.95,
    "close_at": "2026-12-26T23:14:34.312589+00:00",
-   "result": null,
-   "profit_units": null,
-   "clv": null
+   "result": "loss",
+   "profit_units": -0.69,
+   "clv": -0.0242,
+   "final": "TOR 84 - ORL 94",
+   "flat_profit": -1.0
   },
   "401910192:h2h:away": {
    "id": "401910192:h2h:away",
@@ -10104,9 +10108,9 @@
    "stake_pct": 0.0139,
    "flagged_at": "2026-12-26T19:26:34.407929+00:00",
    "close_line": null,
-   "close_fair_p": 0.2505,
-   "close_price": 4.2,
-   "close_at": "2026-12-26T23:14:34.312589+00:00",
+   "close_fair_p": 0.2395,
+   "close_price": 4.4,
+   "close_at": "2026-12-27T02:36:30.205169+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
