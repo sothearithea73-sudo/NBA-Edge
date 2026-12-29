@@ -1,7 +1,7 @@
 {
  "overall": {
   "bets": 364,
-  "pending": 4,
+  "pending": 5,
   "wins": 166,
   "losses": 198,
   "pushes": 0,
@@ -26,6 +26,19 @@
    "avg_clv": -0.0362,
    "beat_close_pct": 0.114
   },
+  "h2h": {
+   "bets": 177,
+   "pending": 2,
+   "wins": 72,
+   "losses": 105,
+   "pushes": 0,
+   "staked_units": 215.67,
+   "profit_units": -15.27,
+   "roi": -0.0708,
+   "flat_roi": -0.0352,
+   "avg_clv": 0.0109,
+   "beat_close_pct": 0.554
+  },
   "totals": {
    "bets": 117,
    "pending": 1,
@@ -38,19 +51,6 @@
    "flat_roi": 0.0011,
    "avg_clv": -0.041,
    "beat_close_pct": 0.103
-  },
-  "h2h": {
-   "bets": 177,
-   "pending": 1,
-   "wins": 72,
-   "losses": 105,
-   "pushes": 0,
-   "staked_units": 215.67,
-   "profit_units": -15.27,
-   "roi": -0.0708,
-   "flat_roi": -0.0352,
-   "avg_clv": 0.0109,
-   "beat_close_pct": 0.554
   }
  },
  "picks": [
@@ -75,8 +75,35 @@
    "flagged_at": "2026-12-29T00:13:41.494495+00:00",
    "close_line": 6.5,
    "close_fair_p": 0.5053,
-   "close_price": 1.9,
-   "close_at": "2026-12-29T00:13:41.494495+00:00",
+   "close_price": 1.95,
+   "close_at": "2026-12-29T02:42:59.915841+00:00",
+   "result": null,
+   "profit_units": null,
+   "clv": null
+  },
+  {
+   "id": "401910210:h2h:away",
+   "game_id": "401910210",
+   "date": "2026-12-28",
+   "tip": "2026-12-29T03:30:00+00:00",
+   "matchup": "MIN @ DEN",
+   "market": "h2h",
+   "side": "away",
+   "label": "MIN",
+   "line": null,
+   "price": 3.2,
+   "book": "Betfair",
+   "model_p": 0.3956,
+   "blend_p": 0.3661,
+   "fair_p": 0.3218,
+   "edge": 0.0442,
+   "ev": 0.1715,
+   "stake_pct": 0.0195,
+   "flagged_at": "2026-12-29T02:42:59.915841+00:00",
+   "close_line": null,
+   "close_fair_p": 0.3218,
+   "close_price": 3.2,
+   "close_at": "2026-12-29T02:42:59.915841+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -10719,6 +10746,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-29T00:13:41.494495+00:00",
+ "generated_at": "2026-12-29T02:42:59.915841+00:00",
  "backtest": null
 }
