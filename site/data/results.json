@@ -74,9 +74,9 @@
    "stake_pct": 0.02,
    "flagged_at": "2026-12-30T01:00:50.738969+00:00",
    "close_line": null,
-   "close_fair_p": 0.2456,
-   "close_price": 4.2,
-   "close_at": "2026-12-30T01:00:50.738969+00:00",
+   "close_fair_p": 0.2433,
+   "close_price": 4.3,
+   "close_at": "2026-12-30T02:43:36.185901+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -101,9 +101,9 @@
    "stake_pct": 0.02,
    "flagged_at": "2026-12-30T01:00:50.738969+00:00",
    "close_line": null,
-   "close_fair_p": 0.2534,
-   "close_price": 4.1,
-   "close_at": "2026-12-30T01:00:50.738969+00:00",
+   "close_fair_p": 0.2063,
+   "close_price": 5.2,
+   "close_at": "2026-12-30T02:43:36.185901+00:00",
    "result": null,
    "profit_units": null,
    "clv": null
@@ -10864,6 +10864,6 @@
    "flat_profit": -1.0
   }
  ],
- "generated_at": "2026-12-30T01:00:50.738969+00:00",
+ "generated_at": "2026-12-30T02:43:36.185901+00:00",
  "backtest": null
 }
